@@ -49,30 +49,24 @@ def draw_pill(d, x, y, text, sz, outline=YELLOW, fg=YELLOW):
     d.text((x + round(sz * 0.85), y + h // 2), text, font=f, fill=fg, anchor="lm")
     return w + round(sz * 1.7)
 
-def draw_metric_card(d, x, y, w, h, label, value, sub, accent):
-    d.rounded_rectangle((x, y, x + w, y + h), radius=22, fill=PANEL, outline=accent, width=4)
-    d.text((x + 28, y + 26), label, font=F(30, bold=False), fill=MUTED, anchor="la")
-    d.text((x + 28, y + 84), value, font=F(68, mono=True), fill=accent, anchor="la")
-    d.text((x + 28, y + h - 32), sub, font=F(28, bold=False), fill=FG, anchor="ls")
-
 def build_wide(W, H, out_name):
     img, d = make_canvas(W, H)
     X0 = 96 if W >= 1800 else 72
-    pw = draw_pill(d, X0, 66, "2026-11-28 · Colab L4 24GB 实测", 32, YELLOW, YELLOW)
+    pw = draw_pill(d, X0, 66, "2026-11-28 · NVIDIA L4 实测", 32, YELLOW, YELLOW)
     draw_pill(d, X0 + pw + 22, 66, "HF 本周热榜 #2", 32, BLUE, BLUE)
     av_sz = 180 if W >= 1800 else 150
     paste_av(img, d, "assets/proc/av_bonsai.png", W - X0 - av_sz, 72, av_sz, 32)
     t1_sz = 104 if W >= 1800 else 82
     d.text((X0, 166), "Ternary Bonsai 2.5 27B", font=F(t1_sz), fill=FG, anchor="la")
-    t2_sz = 72 if W >= 1800 else 58
-    d.text((X0, 294 if W >= 1800 else 274), "8GB 消费卡能跑 27B 智能体？", font=F(t2_sz), fill=YELLOW, anchor="la")
-    d.text((X0, 396 if W >= 1800 else 362), "三量化格式 × 双引擎 × MTP 投机解码 × 显存与长上下文全实测", font=F(36 if W >= 1800 else 30, bold=False), fill=MUTED, anchor="la")
+    t2_sz = 70 if W >= 1800 else 56
+    d.text((X0, 294 if W >= 1800 else 274), "12GB 显卡能跑 128K 智能体？", font=F(t2_sz), fill=YELLOW, anchor="la")
+    d.text((X0, 396 if W >= 1800 else 362), "三量化格式 × 双引擎 × 128K 长上下文 × MTP 投机解码全实测", font=F(36 if W >= 1800 else 29, bold=False), fill=MUTED, anchor="la")
 
     cards = [
         ("PTQ1_0 + MTP 峰值", "91.9", "tok/s · 工具调用 2.61×", GREEN),
-        ("16K 上下文实测显存", "6.86", "GiB · 压进 8GB 消费卡", YELLOW),
-        ("MTP 数学思考 / 编码", "83.4", "tok/s · 等待时间直接腰斩", BLUE),
-        ("16K 长上下文衰减", "-13%", "35.9 → 31.2 tok/s 混合架构", PURPLE),
+        ("128K + MTP 显存", "11.56", "GB · q8 KV 稳压 12GB", YELLOW),
+        ("满载 128K 解码", "21.1", "tok/s · 混合架构长程流畅", BLUE),
+        ("MTP 数学 / 编码", "83.4", "tok/s · 等待时间直接腰斩", PURPLE),
     ]
     gap = 24
     cw = (W - 2 * X0 - 3 * gap) // 4
@@ -89,16 +83,16 @@ def build_wide(W, H, out_name):
 def build_tall(W, H, out_name):
     img, d = make_canvas(W, H)
     X0 = 72
-    draw_pill(d, X0, 68, "2026-11-28 · Colab L4 实测", 30, YELLOW, YELLOW)
+    draw_pill(d, X0, 68, "2026-11-28 · NVIDIA L4 实测", 30, YELLOW, YELLOW)
     paste_av(img, d, "assets/proc/av_bonsai.png", W - X0 - 150, 64, 150, 28)
     d.text((X0, 178), "Ternary Bonsai", font=F(88), fill=FG, anchor="la")
-    d.text((X0, 282), "2.5 27B 消费级实测", font=F(74), fill=YELLOW, anchor="la")
-    d.text((X0, 392), "1.76-bit 三值量化 · 5.93 GB · Apache-2.0", font=F(32, bold=False), fill=MUTED, anchor="la")
+    d.text((X0, 282), "2.5 27B 128K 实测", font=F(74), fill=YELLOW, anchor="la")
+    d.text((X0, 392), "1.76-bit 三值量化 · 5.93 GB · 12GB 消费卡基准", font=F(32, bold=False), fill=MUTED, anchor="la")
 
     cards = [
         ("PTQ1_0 + MTP 工具调用峰值", "91.9 tok/s", "MTP n=3 提速 2.61× · 采纳率 100%", GREEN),
-        ("16K 上下文实测显存", "6.86 GiB", "带 MTP 仅 7.68 GiB · 稳压 8GB 红线", YELLOW),
-        ("16K 长上下文解码衰减", "-13.0%", "75% 线性 + 25% 全注意力混合架构", BLUE),
+        ("128K + MTP 实测显存", "11.56 GB", "q8 KV 省 3.75GB · 稳压 12GB 红线", YELLOW),
+        ("满载 128K 上下文解码", "21.09 tok/s", "75% 线性 + 25% 全注意力混合架构", BLUE),
         ("编码 & 数学思考模式", "81~83 tok/s", "双引擎 × 三打包 × 参数调优全验证", PURPLE),
     ]
     y0 = 490

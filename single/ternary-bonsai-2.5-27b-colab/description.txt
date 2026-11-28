@@ -1,11 +1,11 @@
-8GB 消费卡能跑 27B 智能体？Ternary Bonsai 2.5 27B Colab L4 推理性能全实测（2026-11-28）
+12GB 消费卡能跑 128K 智能体？Ternary Bonsai 2.5 27B 推理性能全实测（2026-11-28）
 
-从本周 Hugging Face 热榜（2026 第 48 周）挑选最适合消费级 GPU 部署的 1.76-bit 三值智能体模型 prism-ml/Ternary-Bonsai-2.5-27B-GGUF（仅 5.93 GB，Apache-2.0），在 Google Colab NVIDIA L4（24GB / 300 GB/s / 72W）上完成部署与系统化推理压测。
+从本周 Hugging Face 热榜（2026 第 48 周）挑选最适合消费级 GPU 部署的 1.76-bit 三值智能体模型 prism-ml/Ternary-Bonsai-2.5-27B-GGUF（仅 5.93 GB，Apache-2.0），在 NVIDIA L4（24GB / 300 GB/s / 72W，Ubuntu 24.04 LTS）上完成部署与 128K 长上下文系统化压测。
 
 实测亮点：
 - 三打包 × 双引擎：PrismML 分支 PTQ1_0 解码 35.40 tok/s，比原版 llama.cpp b12833 跑 Q2_0（27.95 tok/s）快 +26.7%；预填充原版 Q2_0（848.1 tok/s）反超 +4.1%
-- 推理参数调优：4K 深度开启 Flash Attention 使预填充 +16.7%；16K 长上下文解码仅衰减 13%（35.89 → 31.22 tok/s）
-- 8GB 消费卡显存验证：PTQ1_0 + 16K + np=1 仅占 6.86 GiB（带 MTP 仅 7.68 GiB）；32K 下 KV 量化 q8_0 省下 960 MiB 降至 6.94 GiB
+- 128K 智能体长上下文：解码从 35.89（0）→ 31.22（16K）→ 26.27（64K）→ 21.09 tok/s（满载 128K）；4K 深度开启 Flash Attention 使预填充 +16.7%
+- 12GB 消费卡显存验证：128K 默认 f16 KV 占 13.97 GB（超 12GB）；改用 q8_0 KV 降至 10.22 GB（省 3.75 GB），叠加 MTP 也仅 11.56 GB（q4_0 为 9.56 GB）
 - MTP 投机解码：官方参数（n_max=3, p_min=0.1）下工具调用飙至 91.88 tok/s（2.61×，采纳率 100%），数学思考 83.37 tok/s（2.38×），Python 编码 81.61 tok/s（2.29×）；激进参数（n_max=5, p_min=0.05）反而全线倒退 11%–28%
 
 模型地址：https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF

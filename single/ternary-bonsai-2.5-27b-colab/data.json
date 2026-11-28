@@ -1,5 +1,5 @@
 {
-  "title": "Ternary Bonsai 2.5 27B Colab L4 实测",
+  "title": "Ternary Bonsai 2.5 27B L4 128K 实测",
   "date": "2026-11-28",
   "model": {
     "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
@@ -16,12 +16,12 @@
     "hf_rank_dedup": 2
   },
   "hardware": {
-    "platform": "Google Colab (asia-southeast1)",
     "gpu": "NVIDIA L4",
     "arch": "Ada Lovelace (sm_89)",
     "vram_mib": 23034,
     "bandwidth_gbs": 300,
     "tdp_w": 72,
+    "os": "Ubuntu 24.04.4 LTS (Linux 6.6)",
     "driver": "580.82.07",
     "cuda_host": "13.0",
     "cpu": "12 vCPU Intel Xeon 2.20GHz",
@@ -49,24 +49,25 @@
     {"kv": "q4_0", "tg128": 34.79}
   ],
   "exp2_depth": [
-    {"depth": 0,     "label": "0",   "tg128": 35.89},
-    {"depth": 2048,  "label": "2K",  "tg128": 35.07},
-    {"depth": 8192,  "label": "8K",  "tg128": 33.37},
-    {"depth": 16384, "label": "16K", "tg128": 31.22}
+    {"depth": 0,      "label": "0",    "tg128": 35.89},
+    {"depth": 16384,  "label": "16K",  "tg128": 31.22},
+    {"depth": 32768,  "label": "32K",  "tg128": 29.91},
+    {"depth": 65536,  "label": "64K",  "tg128": 26.27},
+    {"depth": 131072, "label": "128K", "tg128": 21.09}
   ],
   "exp2_batch": [
     {"label": "b=512 / ub=256",  "pp2048": 860.27},
     {"label": "b=1024 / ub=512", "pp2048": 837.43},
     {"label": "b=2048 / ub=512", "pp2048": 828.58}
   ],
-  "exp3a_vram": [
-    {"label": "PTQ1_0 · 32K · q4_0 · np=1", "mib": 6592, "gib": 6.44, "fits_8g": true},
-    {"label": "PTQ1_0 · 16K · f16 · np=1",  "mib": 7024, "gib": 6.86, "fits_8g": true},
-    {"label": "PTQ1_0 · 32K · q8_0 · np=1", "mib": 7104, "gib": 6.94, "fits_8g": true},
-    {"label": "PTQ1_0 · 16K · f16 · np=4",  "mib": 7462, "gib": 7.29, "fits_8g": true},
-    {"label": "PTQ1_0+MTP · 16K · np=1",    "mib": 7868, "gib": 7.68, "fits_8g": true},
-    {"label": "PTQ1_0 · 32K · f16 · np=1",  "mib": 8064, "gib": 7.88, "fits_8g": true},
-    {"label": "Q2_0 · 16K · f16 · np=1",    "mib": 8550, "gib": 8.35, "fits_8g": false}
+  "exp3a_vram_128k": [
+    {"label": "PTQ1_0 · 128K · q4_0 · np=1",     "mib": 8416,  "gib": 8.22,  "fits_12g": true},
+    {"label": "PTQ1_0+MTP · 128K · q4_0 · np=1", "mib": 9790,  "gib": 9.56,  "fits_12g": true},
+    {"label": "PTQ1_0 · 64K · f16 · np=1",       "mib": 10144, "gib": 9.91,  "fits_12g": true},
+    {"label": "PTQ1_0 · 128K · q8_0 · np=1",     "mib": 10464, "gib": 10.22, "fits_12g": true},
+    {"label": "PTQ1_0+MTP · 128K · q8_0 · np=1", "mib": 11838, "gib": 11.56, "fits_12g": true},
+    {"label": "Q2_0 · 128K · q8_0 · np=1",       "mib": 11992, "gib": 11.71, "fits_12g": true},
+    {"label": "PTQ1_0 · 128K · f16 · np=1",      "mib": 14304, "gib": 13.97, "fits_12g": false}
   ],
   "exp3b_mtp": [
     {"id": "tool_call",  "name": "工具调用",     "off": 35.26, "n3": 91.88, "n5": 81.33, "acc_n3": 100.0, "acc_n5": 87.5, "speedup": 2.61, "pp_off": 577.7, "pp_n3": 486.1, "wall_off": 2.21, "wall_n3": 1.60},
