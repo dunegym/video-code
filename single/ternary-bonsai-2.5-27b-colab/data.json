@@ -1,0 +1,83 @@
+{
+  "title": "Ternary Bonsai 2.5 27B Colab L4 实测",
+  "date": "2026-11-28",
+  "model": {
+    "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+    "base": "Qwen/Qwen3.8-27B",
+    "params_b": 27.36,
+    "bpw": 1.76,
+    "ptq1_gb": 5.99,
+    "ptq1_mtp_gb": 6.23,
+    "pq2_gb": 7.25,
+    "q2_gb": 7.67,
+    "fp16_gb": 53.8,
+    "license": "Apache-2.0",
+    "hf_rank_raw": 4,
+    "hf_rank_dedup": 2
+  },
+  "hardware": {
+    "platform": "Google Colab (asia-southeast1)",
+    "gpu": "NVIDIA L4",
+    "arch": "Ada Lovelace (sm_89)",
+    "vram_mib": 23034,
+    "bandwidth_gbs": 300,
+    "tdp_w": 72,
+    "driver": "580.82.07",
+    "cuda_host": "13.0",
+    "cpu": "12 vCPU Intel Xeon 2.20GHz",
+    "ram_gb": 52
+  },
+  "engines": {
+    "prism": "PrismML llama.cpp fork (prism-b12232-f702476, CUDA 12.8)",
+    "upstream": "Upstream ggml-org/llama.cpp (b12833, CUDA 12.8)"
+  },
+  "exp1_packings": [
+    {"label": "PrismML PTQ1_0", "engine": "PrismML", "packing": "PTQ1_0", "size_gb": 5.99, "pp512": 850.24, "pp2048": 836.63, "tg128": 35.40, "tg_std": 0.12},
+    {"label": "PrismML PQ2_0",  "engine": "PrismML", "packing": "PQ2_0",  "size_gb": 7.25, "pp512": 803.52, "pp2048": 807.10, "tg128": 30.66, "tg_std": 0.09},
+    {"label": "PrismML Q2_0",   "engine": "PrismML", "packing": "Q2_0",   "size_gb": 7.67, "pp512": 819.30, "pp2048": 814.66, "tg128": 29.22, "tg_std": 0.01},
+    {"label": "Upstream Q2_0",  "engine": "Upstream","packing": "Q2_0",   "size_gb": 7.67, "pp512": 859.78, "pp2048": 848.13, "tg128": 27.95, "tg_std": 0.01}
+  ],
+  "exp2_fa": {
+    "d0_off":   {"pp2048": 817.51, "tg128": 35.30},
+    "d0_on":    {"pp2048": 843.61, "tg128": 36.06},
+    "d4k_off":  {"pp2048": 709.89, "tg128": 33.28},
+    "d4k_on":   {"pp2048": 828.26, "tg128": 34.44}
+  },
+  "exp2_kv_d4k": [
+    {"kv": "f16",  "tg128": 34.26},
+    {"kv": "q8_0", "tg128": 34.50},
+    {"kv": "q4_0", "tg128": 34.79}
+  ],
+  "exp2_depth": [
+    {"depth": 0,     "label": "0",   "tg128": 35.89},
+    {"depth": 2048,  "label": "2K",  "tg128": 35.07},
+    {"depth": 8192,  "label": "8K",  "tg128": 33.37},
+    {"depth": 16384, "label": "16K", "tg128": 31.22}
+  ],
+  "exp2_batch": [
+    {"label": "b=512 / ub=256",  "pp2048": 860.27},
+    {"label": "b=1024 / ub=512", "pp2048": 837.43},
+    {"label": "b=2048 / ub=512", "pp2048": 828.58}
+  ],
+  "exp3a_vram": [
+    {"label": "PTQ1_0 · 32K · q4_0 · np=1", "mib": 6592, "gib": 6.44, "fits_8g": true},
+    {"label": "PTQ1_0 · 16K · f16 · np=1",  "mib": 7024, "gib": 6.86, "fits_8g": true},
+    {"label": "PTQ1_0 · 32K · q8_0 · np=1", "mib": 7104, "gib": 6.94, "fits_8g": true},
+    {"label": "PTQ1_0 · 16K · f16 · np=4",  "mib": 7462, "gib": 7.29, "fits_8g": true},
+    {"label": "PTQ1_0+MTP · 16K · np=1",    "mib": 7868, "gib": 7.68, "fits_8g": true},
+    {"label": "PTQ1_0 · 32K · f16 · np=1",  "mib": 8064, "gib": 7.88, "fits_8g": true},
+    {"label": "Q2_0 · 16K · f16 · np=1",    "mib": 8550, "gib": 8.35, "fits_8g": false}
+  ],
+  "exp3b_mtp": [
+    {"id": "tool_call",  "name": "工具调用",     "off": 35.26, "n3": 91.88, "n5": 81.33, "acc_n3": 100.0, "acc_n5": 87.5, "speedup": 2.61, "pp_off": 577.7, "pp_n3": 486.1, "wall_off": 2.21, "wall_n3": 1.60},
+    {"id": "math_think", "name": "数学思考模式", "off": 35.00, "n3": 83.37, "n5": 72.50, "acc_n3": 84.9,  "acc_n5": 77.7, "speedup": 2.38, "pp_off": 418.9, "pp_n3": 331.1, "wall_off": 22.50, "wall_n3": 9.84},
+    {"id": "coding",     "name": "Python 编码",  "off": 35.70, "n3": 81.61, "n5": 67.74, "acc_n3": 82.9,  "acc_n5": 70.7, "speedup": 2.29, "pp_off": 181.3, "pp_n3": 126.0, "wall_off": 14.66, "wall_n3": 6.77},
+    {"id": "zh_explain", "name": "中文技术问答", "off": 35.70, "n3": 55.84, "n5": 40.19, "acc_n3": 44.8,  "acc_n5": 34.0, "speedup": 1.56, "pp_off": 260.1, "pp_n3": 209.4, "wall_off": 4.47, "wall_n3": 3.08}
+  ],
+  "quality": [
+    {"title": "工具调用 (Tool Call)", "status": "PASS", "detail": "准确命中 query_gpu_price，参数 L4 / asia-southeast1 完全正确，耗时 1.60s"},
+    {"title": "Python 编码 (LRU Cache)", "status": "PASS", "detail": "手写双向链表 + 哈希表 O(1) 实现，使用 __slots__，耗时从 14.66s 降至 6.77s"},
+    {"title": "数学推理 (Thinking Medium)", "status": "PASS", "detail": "准确推导出 274,000（f16）与 548,000（q8_0）上下文上限，耗时减半"},
+    {"title": "中文技术总结", "status": "NOTE", "detail": "结构清晰、逻辑自洽，但将权重体积错写成 4.7GB（实际 5.93GB），事实数字仍需核对"}
+  ]
+}
