@@ -35,7 +35,7 @@ TONES_ALL = [
     "DeepSWE/Deep S W E", "GenEval/Gen Eval", "BizGenEval/Biz Gen Eval",
     "PQ2_0/P Q two zero", "CUDA/Cuda",
     "L4/L (si4)", "RTX/R T X", "4060/(si4)(ling2)(liu4)(ling2)", "4070/(si4)(ling2)(qi1)(ling2)",
-    "Ti/T I", "LTS/L T S", "Xeon/(zhi4)(qiang2)",
+    "Ti/T I", "LTS/L T S", "Xeon/(zhi4)(qiang2)", "llama.cpp/llama C P P",
     "GB/G B", "MB/M B", "GiB/G B", "MiB/M B", "KB/K B", "TB/T B",
     "Flash Attention/Flash Attention",
     "KV/K V", "GGUF/G G U F", "LRU/L R U", "VRAM/V RAM",

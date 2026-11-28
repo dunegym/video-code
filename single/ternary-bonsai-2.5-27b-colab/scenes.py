@@ -232,7 +232,7 @@ class S2_Packings(BaseScene):
         self.play_t(FadeIn(lcard, shift=UP * 0.15), run_time=0.7)
         self.wait_to(self.cue(2))
         self.play_t(FadeIn(icard[0]), FadeIn(icard[1]), run_time=0.6)
-        self.wait_to(self.cue(3))
+        self.wait_to(self.cue(4))
         self.play_t(FadeIn(rcard, shift=UP * 0.15), FadeIn(icard[2]), run_time=0.7)
         self.finish()
 
