@@ -74,110 +74,112 @@
   ]
  },
  "S1_Setup": {
-  "total": 49.9,
+  "total": 48.3,
   "cues": [
    {
     "text": "测试环境为 NVIDIA L4 单卡，24 GB 显存、Ada Lovelace 架构、每秒三百 GB 显存带宽、七十二瓦功耗，性能画像贴近 RTX 4060 Ti 到 4070 这一档消费卡。",
     "start": 0.25,
-    "end": 13.6
+    "end": 13.07
    },
    {
     "text": "宿主机配置 12 核 Xeon 处理器与 52 GB 内存，操作系统为 Ubuntu 24.04 LTS、Linux 6.6 内核，驱动支持到 CUDA 13.0。",
-    "start": 13.98,
-    "end": 25.59
+    "start": 13.45,
+    "end": 23.99
    },
    {
     "text": "我们同时装入 Prism ML 自定义分支和上游原版 llama.cpp，拉下 PTQ1_0、PQ2_0、Q2_0 和带 MTP 草稿头的四个 GGUF 权重。顺带提醒：在 CUDA 13 宿主机跑 CUDA 12.8 预编译包，既要补齐 cudart 12.8，也要保留系统驱动库路径，避免悄悄回退到纯 CPU。",
-    "start": 25.97,
-    "end": 49.25
+    "start": 24.37,
+    "end": 47.65
    }
   ],
   "subs": [
    {
     "text": "测试环境为 NVIDIA L4 单卡",
     "start": 0.25,
-    "end": 2.672
+    "end": 2.553
    },
    {
     "text": "24 GB 显存、Ada Lovelace 架构、每秒三百 GB 显存带宽、七十二瓦功耗",
-    "start": 2.672,
-    "end": 8.662
+    "start": 2.553,
+    "end": 8.912
    },
    {
     "text": "性能画像贴近 RTX 4060 Ti 到 4070 这一档消费卡",
-    "start": 8.662,
-    "end": 13.98
+    "start": 8.912,
+    "end": 13.45
    },
    {
     "text": "宿主机配置 12 核 Xeon 处理器与 52 GB 内存",
-    "start": 13.98,
-    "end": 18.693
+    "start": 13.45,
+    "end": 17.253
    },
    {
     "text": "操作系统为 Ubuntu 24.04 LTS、Linux 6.6 内核",
-    "start": 18.693,
-    "end": 23.273
+    "start": 17.253,
+    "end": 22.113
    },
    {
     "text": "驱动支持到 CUDA 13.0",
-    "start": 23.273,
-    "end": 25.97
+    "start": 22.113,
+    "end": 24.37
    },
    {
     "text": "我们同时装入 Prism ML 自定义分支和上游原版 llama.cpp",
-    "start": 25.97,
-    "end": 31.392
+    "start": 24.37,
+    "end": 29.793
    },
    {
     "text": "拉下 PTQ1_0、PQ2_0、Q2_0 和带 MTP 草稿头的四个 GGUF 权重",
-    "start": 31.392,
-    "end": 37.312
+    "start": 29.793,
+    "end": 35.712
    },
    {
     "text": "顺带提醒",
-    "start": 37.312,
-    "end": 38.352
+    "start": 35.712,
+    "end": 36.752
    },
    {
     "text": "在 CUDA 13 宿主机跑 CUDA 12.8 预编译包",
-    "start": 38.352,
-    "end": 42.543
+    "start": 36.752,
+    "end": 40.943
    },
    {
     "text": "既要补齐 cudart 12.8",
-    "start": 42.543,
-    "end": 44.593
+    "start": 40.943,
+    "end": 42.992
    },
    {
     "text": "也要保留系统驱动库路径",
-    "start": 44.593,
-    "end": 47.242
+    "start": 42.992,
+    "end": 45.642
    },
    {
     "text": "避免悄悄回退到纯 CPU",
-    "start": 47.242,
-    "end": 49.25
+    "start": 45.642,
+    "end": 47.65
    }
   ],
   "tones": [
-   "Ada Lovelace/Ada Love lace",
+   "4060/(si4)(ling2)(liu4)(ling2)",
+   "4070/(si4)(ling2)(qi1)(ling2)",
    "CUDA/Cuda",
    "GB/G B",
    "GGUF/G G U F",
-   "L4/L four",
-   "Linux/Li nux",
+   "L4/L (si4)",
+   "LTS/L T S",
    "MTP/M T P",
    "PQ2_0/P Q two zero",
    "PTQ1_0/P T Q one zero",
    "Prism ML/Prism M L",
    "Q2_0/Q two zero",
-   "Ubuntu/U bun tu",
-   "Xeon/Zhee on",
+   "RTX/R T X",
+   "Ti/T I",
+   "Xeon/(zhi4)(qiang2)",
    "cudart/cuda R T"
   ]
  },
  "S2_Packings": {
-  "total": 55.47,
+  "total": 55.1,
   "cues": [
    {
     "text": "第一组实验直接对比三种打包格式和两套推理引擎，五轮复测的标准差都压在零点一 token 以内。",
@@ -192,12 +194,12 @@
    {
     "text": "原因很纯粹：单路解码完全卡在显存带宽上。L4 理论带宽上限大约每秒五十 token，PTQ1_0 跑到 35.4 已经吃满七成有效带宽，权重从 7.67 GB 压到 5.99 GB，省下的每一份带宽都直接换成了速度。",
     "start": 21.68,
-    "end": 39.29
+    "end": 38.92
    },
    {
     "text": "不过预填充反过来：在同一个 Q2_0 文件上，最新的上游原版 b12833 跑到每秒 848 token，反超 Prism ML 分支 4.1%。如果只看兼容性和长提示吞吐，原版已经足够能打。",
-    "start": 39.67,
-    "end": 54.82
+    "start": 39.3,
+    "end": 54.45
    }
   ],
   "subs": [
@@ -234,57 +236,57 @@
    {
     "text": "原因很纯粹：单路解码完全卡在显存带宽上",
     "start": 21.68,
-    "end": 25.572
+    "end": 25.492
    },
    {
     "text": "L4 理论带宽上限大约每秒五十 token",
-    "start": 25.572,
-    "end": 29.032
+    "start": 25.492,
+    "end": 28.752
    },
    {
     "text": "PTQ1_0 跑到 35.4 已经吃满七成有效带宽",
-    "start": 29.032,
-    "end": 33.343
+    "start": 28.752,
+    "end": 32.653
    },
    {
     "text": "权重从 7.67 GB 压到 5.99 GB",
-    "start": 33.343,
-    "end": 36.233
+    "start": 32.653,
+    "end": 35.822
    },
    {
     "text": "省下的每一份带宽都直接换成了速度",
-    "start": 36.233,
-    "end": 39.67
+    "start": 35.822,
+    "end": 39.3
    },
    {
     "text": "不过预填充反过来：在同一个 Q2_0 文件上",
-    "start": 39.67,
-    "end": 42.983
+    "start": 39.3,
+    "end": 42.613
    },
    {
     "text": "最新的上游原版 b12833 跑到每秒 848 token",
-    "start": 42.983,
-    "end": 47.663
+    "start": 42.613,
+    "end": 47.293
    },
    {
     "text": "反超 Prism ML 分支 4.1%",
-    "start": 47.663,
-    "end": 50.373
+    "start": 47.293,
+    "end": 50.003
    },
    {
     "text": "如果只看兼容性和长提示吞吐",
-    "start": 50.373,
-    "end": 53.203
+    "start": 50.003,
+    "end": 52.833
    },
    {
     "text": "原版已经足够能打",
-    "start": 53.203,
-    "end": 54.82
+    "start": 52.833,
+    "end": 54.45
    }
   ],
   "tones": [
    "GB/G B",
-   "L4/L four",
+   "L4/L (si4)",
    "PQ2_0/P Q two zero",
    "PTQ1_0/P T Q one zero",
    "Prism ML/Prism M L",
@@ -731,76 +733,76 @@
   ]
  },
  "S7_Outro": {
-  "total": 39.27,
+  "total": 39.29,
   "cues": [
    {
     "text": "综合整轮 L4 实测，Ternary Bonsai 2.5 27B 确实是目前 12 GB 消费卡上极少数能扛住 128K 智能体上下文、还能跑出八九十 token 每秒的 27B 模型。",
     "start": 0.25,
-    "end": 12.41
+    "end": 12.43
    },
    {
     "text": "消费级部署直接抄这份推荐配置：Prism ML 分支配 PTQ1_0 MTP 权重，开启 Flash Attention、128K 上下文、单并发、q8 或 q4 KV 缓存，再配上三步零点一阈值的 MTP 草稿参数。",
-    "start": 12.79,
-    "end": 28.1
+    "start": 12.81,
+    "end": 28.12
    },
    {
     "text": "显存稳压在十到十一点五 GB，128K 深度下依然流畅可用，常规任务速度翻倍。所有实测脚本与原始数据都已整理进仓库，下期见。",
-    "start": 28.48,
-    "end": 38.62
+    "start": 28.5,
+    "end": 38.64
    }
   ],
   "subs": [
    {
     "text": "综合整轮 L4 实测",
     "start": 0.25,
-    "end": 1.833
+    "end": 1.802
    },
    {
     "text": "Ternary Bonsai 2.5 27B 确实是目前 12 GB 消费卡上极少数能扛住 128K 智能体上下文、还能跑出八九十 token 每秒的 27B 模型",
-    "start": 1.833,
-    "end": 12.79
+    "start": 1.802,
+    "end": 12.81
    },
    {
     "text": "消费级部署直接抄这份推荐配置",
-    "start": 12.79,
-    "end": 15.183
+    "start": 12.81,
+    "end": 15.203
    },
    {
     "text": "Prism ML 分支配 PTQ1_0 MTP 权重",
-    "start": 15.183,
-    "end": 18.623
+    "start": 15.203,
+    "end": 18.642
    },
    {
     "text": "开启 Flash Attention、128K 上下文、单并发、q8 或 q4 KV 缓存",
-    "start": 18.623,
-    "end": 24.653
+    "start": 18.642,
+    "end": 24.672
    },
    {
     "text": "再配上三步零点一阈值的 MTP 草稿参数",
-    "start": 24.653,
-    "end": 28.48
+    "start": 24.672,
+    "end": 28.5
    },
    {
     "text": "显存稳压在十到十一点五 GB",
-    "start": 28.48,
-    "end": 30.803
+    "start": 28.5,
+    "end": 30.822
    },
    {
     "text": "128K 深度下依然流畅可用，常规任务速度翻倍",
-    "start": 30.803,
-    "end": 34.623
+    "start": 30.822,
+    "end": 34.642
    },
    {
     "text": "所有实测脚本与原始数据都已整理进仓库，下期见",
-    "start": 34.623,
-    "end": 38.62
+    "start": 34.642,
+    "end": 38.64
    }
   ],
   "tones": [
    "Flash Attention/Flash Attention",
    "GB/G B",
    "KV/K V",
-   "L4/L four",
+   "L4/L (si4)",
    "MTP/M T P",
    "PTQ1_0/P T Q one zero",
    "Prism ML/Prism M L",
