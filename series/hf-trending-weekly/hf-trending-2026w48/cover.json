@@ -1,0 +1,25 @@
+{
+  "brand": "Hugging Face",
+  "title_suffix": "本周热榜",
+  "top": "Top 5",
+  "date": "2026 · 第 48 周 · 11月28日",
+  "sub1": "去限制视频 · 三值 27B 智能体 · 48kHz 人声分离 · 8.1M CPU OCR · 自回归文生图",
+  "sub2": "跳过近两周熟面孔，看顺延上来的五张新面孔",
+  "metric": "likes",
+  "metric_label": "点赞",
+  "metric_prefix": "",
+  "descs": {
+    "sulphur": "MiniMax H3 视频微调与校正器",
+    "bonsai": "1.76-bit 三值 27B，仅 5.93 GB",
+    "inworld": "48 kHz 离线与实时人声分离",
+    "ocria": "8.1M 纯 CPU/WASM 文档解析",
+    "nemotron": "30B-A3B 自回归文生图（非商用）"
+  },
+  "avatars": {
+    "sulphur": "assets/proc/av_sulphur.png",
+    "bonsai": "assets/proc/av_bonsai.png",
+    "inworld": "assets/proc/av_inworld.png",
+    "ocria": "assets/proc/av_ocria.png",
+    "nemotron": "assets/proc/av_nemotron.png"
+  }
+}
