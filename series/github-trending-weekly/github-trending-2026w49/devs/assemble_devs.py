@@ -51,11 +51,38 @@ def ts_srt(t):
     ms = int(round(t * 1000))
     return f"{ms // 3600000:02d}:{ms // 60000 % 60:02d}:{ms // 1000 % 60:02d},{ms % 1000:03d}"
 
+def vw(s: str) -> float:
+    return sum(1.0 if ord(c) > 0x2E80 else 0.55 for c in s)
+
+def wrap_sub(s: str, maxw: float = 28.0) -> str:
+    if vw(s) <= maxw:
+        return s
+    half = vw(s) / 2.0
+    best_i, best_d = None, 1e9
+    cur = 0.0
+    for i, ch in enumerate(s):
+        cur += 1.0 if ord(ch) > 0x2E80 else 0.55
+        if ch in "、，；：" and 4 < i < len(s) - 4:
+            d = abs(cur - half)
+            if d < best_d:
+                best_d, best_i = d, i + 1
+    if best_i is None:
+        cur = 0.0
+        for i, ch in enumerate(s):
+            cur += 1.0 if ord(ch) > 0x2E80 else 0.55
+            if ch == " " and 4 < i < len(s) - 4:
+                d = abs(cur - half)
+                if d < best_d:
+                    best_d, best_i = d, i + 1
+    if best_i is not None:
+        return s[:best_i].rstrip() + "\n" + s[best_i:].lstrip()
+    return s
+
 ev = []
 off = 0.0
 for s in ORDER:
     for c in tm[s]["subs"]:
-        ev.append((off + c["start"], off + c["end"], c["text"].rstrip("、，。；：")))
+        ev.append((off + c["start"], off + c["end"], wrap_sub(c["text"].rstrip("、，。；："))))
     off += tm[s]["total"]
 
 sub_font = "Microsoft YaHei" if os.name == "nt" else "Noto Sans CJK SC"
@@ -74,7 +101,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """
 base = "github_trending_devs_w49"
 pathlib.Path(base + ".ass").write_text(
-    head + "".join(f"Dialogue: 0,{ts_ass(a)},{ts_ass(b)},Sub,,0,0,0,,{t}\n" for a, b, t in ev),
+    head + "".join(f"Dialogue: 0,{ts_ass(a)},{ts_ass(b)},Sub,,0,0,0,,{t.replace(chr(10), r'\N')}\n" for a, b, t in ev),
     encoding="utf-8",
 )
 pathlib.Path(base + ".srt").write_text(
