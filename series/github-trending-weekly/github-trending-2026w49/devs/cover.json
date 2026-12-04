@@ -1,0 +1,19 @@
+{
+ "brand": "GitHub",
+ "title_suffix": "周热榜开发者",
+ "top": "Top 5",
+ "date": "2026 · 第 49 周 · 12月4日",
+ "sub1": "AI 终端总控 · 25MB 百库客户端 · Logseq 记忆 · 私有云 MCP · 离线框架",
+ "sub2": "认识本周最热五位开发者，拆解他们凭此上榜的代表项目",
+ "metric": "total",
+ "metric_label": "代表仓星",
+ "metric_prefix": "",
+ "desc_key": "short",
+ "descs_wide": {
+  "cc-switch-cli": "SaladDay · AI终端总控",
+  "dbx": "t8y2 · 25MB百库客户端",
+  "pi-logseq": "Tienson Qin · Logseq创始人",
+  "nextcloud-mcp-server": "Chris Coutinho · 私有云MCP",
+  "PraisonAI": "Mervin Praison · 离线框架"
+ }
+}

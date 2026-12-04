@@ -1,0 +1,208 @@
+{
+  "snapshot_bj": "2026-12-04T17:02:50.809737+08:00",
+  "snapshot_pst": "2026-12-04T01:02:50.809737-08:00",
+  "url": "https://github.com/trending/developers?since=weekly",
+  "count": 25,
+  "items": [
+    {
+      "page_rank": 1,
+      "login": "SaladDay",
+      "name": "SaladDay",
+      "popular_repo": "SaladDay/cc-switch-cli",
+      "popular_repo_desc": "⭐️ A cross-platform CLI All-in-One assistant tool for Claude Code, Codex & Gemini CLI.",
+      "avatar_url": "https://avatars.githubusercontent.com/u/92240037?s=96&v=4"
+    },
+    {
+      "page_rank": 2,
+      "login": "t8y2",
+      "name": "t8y2",
+      "popular_repo": "t8y2/dbx",
+      "popular_repo_desc": "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, a…",
+      "avatar_url": "https://avatars.githubusercontent.com/u/77960507?s=96&v=4"
+    },
+    {
+      "page_rank": 3,
+      "login": "tiensonqin",
+      "name": "Tienson Qin",
+      "popular_repo": "tiensonqin/pi-logseq",
+      "popular_repo_desc": "",
+      "avatar_url": "https://avatars.githubusercontent.com/u/479169?s=96&v=4"
+    },
+    {
+      "page_rank": 4,
+      "login": "cbcoutinho",
+      "name": "Chris Coutinho",
+      "popular_repo": "cbcoutinho/nextcloud-mcp-server",
+      "popular_repo_desc": "Nextcloud MCP Server",
+      "avatar_url": "https://avatars.githubusercontent.com/u/12901868?s=96&v=4"
+    },
+    {
+      "page_rank": 5,
+      "login": "MervinPraison",
+      "name": "Mervin Praison",
+      "popular_repo": "MervinPraison/PraisonAI",
+      "popular_repo_desc": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that …",
+      "avatar_url": "https://avatars.githubusercontent.com/u/454862?s=96&v=4"
+    },
+    {
+      "page_rank": 6,
+      "login": "DouweM",
+      "name": "Douwe Maan",
+      "popular_repo": "DouweM/ai-harness-course",
+      "popular_repo_desc": "Harness engineering with Pydantic AI: an interactive course",
+      "avatar_url": "https://avatars.githubusercontent.com/u/159434?s=96&v=4"
+    },
+    {
+      "page_rank": 7,
+      "login": "jackulau",
+      "name": "Jack Lau",
+      "popular_repo": "jackulau/coding.sh",
+      "popular_repo_desc": "Open-source, local-first observability and evals for AI agents: see what Claude Code, Codex, Cursor and others did and what it cost.",
+      "avatar_url": "https://avatars.githubusercontent.com/u/72348727?s=96&v=4"
+    },
+    {
+      "page_rank": 8,
+      "login": "ccch1mneyyy",
+      "name": "Chimney",
+      "popular_repo": "ccch1mneyyy/dsh-Go",
+      "popular_repo_desc": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+      "avatar_url": "https://avatars.githubusercontent.com/u/268149062?s=96&v=4"
+    },
+    {
+      "page_rank": 9,
+      "login": "mxsm",
+      "name": "mxsm",
+      "popular_repo": "mxsm/rocketmq-rust",
+      "popular_repo_desc": "🚀 Apache RocketMQ built in Rust 🦀 — faster, safer, and more memory-efficient. Powering high-performance messaging for the AI era, with AI…",
+      "avatar_url": "https://avatars.githubusercontent.com/u/15797831?s=96&v=4"
+    },
+    {
+      "page_rank": 10,
+      "login": "code-yeongyu",
+      "name": "YeonGyu-Kim",
+      "popular_repo": "code-yeongyu/oh-my-openagent",
+      "popular_repo_desc": "OmO: Just type \"mass ulw\" keyword with your prompt. Now you are the master of graph engineering.",
+      "avatar_url": "https://avatars.githubusercontent.com/u/11153873?s=96&v=4"
+    },
+    {
+      "page_rank": 11,
+      "login": "mvanhorn",
+      "name": "Matt Van Horn",
+      "popular_repo": "mvanhorn/last30days-skill",
+      "popular_repo_desc": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sou…",
+      "avatar_url": "https://avatars.githubusercontent.com/u/455140?s=96&v=4"
+    },
+    {
+      "page_rank": 12,
+      "login": "hannesrudolph",
+      "name": "Hannes Rudolph",
+      "popular_repo": "hannesrudolph/imessage-query-fastmcp-mcp-server",
+      "popular_repo_desc": "An MCP server that provides safe access to your iMessage database through Model Context Protocol (MCP). This server is built with the Fas…",
+      "avatar_url": "https://avatars.githubusercontent.com/u/49103247?s=96&v=4"
+    },
+    {
+      "page_rank": 13,
+      "login": "tobi",
+      "name": "Tobias Lütke",
+      "popular_repo": "tobi/qmd",
+      "popular_repo_desc": "mini cli search engine for your docs, knowledge bases, meeting notes, whatever. Tracking current sota approaches while being all local",
+      "avatar_url": "https://avatars.githubusercontent.com/u/347?s=96&v=4"
+    },
+    {
+      "page_rank": 14,
+      "login": "hypery11",
+      "name": "hypery11",
+      "popular_repo": "hypery11/flipper-tesla-fsd",
+      "popular_repo_desc": "Tesla Mod — Flipper Zero & ESP32. Nag killer, FSD region unlock, track mode, BMS dashboard, blind spot alert, high beam strobe, CAN captu…",
+      "avatar_url": "https://avatars.githubusercontent.com/u/4160414?s=96&v=4"
+    },
+    {
+      "page_rank": 15,
+      "login": "odykyi",
+      "name": "odykyi",
+      "popular_repo": "odykyi/gh-skills",
+      "popular_repo_desc": "Agent Skills that run the GitHub pull request lifecycle for AI coding agents: issue-linked PRs, review, feedback loops, safe merges — bui…",
+      "avatar_url": "https://avatars.githubusercontent.com/u/24225497?s=96&v=4"
+    },
+    {
+      "page_rank": 16,
+      "login": "yairm210",
+      "name": "Yair Morgenstern",
+      "popular_repo": "yairm210/Unciv",
+      "popular_repo_desc": "Open-source Android/Desktop remake of Civ V",
+      "avatar_url": "https://avatars.githubusercontent.com/u/8366208?s=96&v=4"
+    },
+    {
+      "page_rank": 17,
+      "login": "Deicyde",
+      "name": "Jack McCarthy",
+      "popular_repo": "Deicyde/diophantine-z-q",
+      "popular_repo_desc": "WIP Lean 4 formalization of Elliot Glazer's 'Z is Diophantine in Q' Manuscript",
+      "avatar_url": "https://avatars.githubusercontent.com/u/37917934?s=96&v=4"
+    },
+    {
+      "page_rank": 18,
+      "login": "p-e-w",
+      "name": "Philipp Emanuel Weidmann",
+      "popular_repo": "p-e-w/heretic",
+      "popular_repo_desc": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+      "avatar_url": "https://avatars.githubusercontent.com/u/2702526?s=96&v=4"
+    },
+    {
+      "page_rank": 19,
+      "login": "colbymchenry",
+      "name": "Colby Mchenry",
+      "popular_repo": "colbymchenry/codegraph",
+      "popular_repo_desc": "Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilo…",
+      "avatar_url": "https://avatars.githubusercontent.com/u/18431132?s=96&v=4"
+    },
+    {
+      "page_rank": 20,
+      "login": "yetone",
+      "name": "yetone",
+      "popular_repo": "yetone/magpie",
+      "popular_repo_desc": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Cod…",
+      "avatar_url": "https://avatars.githubusercontent.com/u/1206493?s=96&v=4"
+    },
+    {
+      "page_rank": 21,
+      "login": "deepcoldy",
+      "name": "DeepCold",
+      "popular_repo": "deepcoldy/botmux",
+      "popular_repo_desc": "Bridge Feishu/Lark to AI coding CLIs — Claude Code, Codex, Antigravity, Grok, Pi, OpenCode… every DM, group or topic spawns its own live-…",
+      "avatar_url": "https://avatars.githubusercontent.com/u/10922642?s=96&v=4"
+    },
+    {
+      "page_rank": 22,
+      "login": "TimeToBuildBob",
+      "name": "Bob",
+      "popular_repo": "",
+      "popular_repo_desc": "",
+      "avatar_url": "https://avatars.githubusercontent.com/u/189876176?s=96&v=4"
+    },
+    {
+      "page_rank": 23,
+      "login": "rasbt",
+      "name": "Sebastian Raschka",
+      "popular_repo": "rasbt/LLMs-from-scratch",
+      "popular_repo_desc": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
+      "avatar_url": "https://avatars.githubusercontent.com/u/5618407?s=96&v=4"
+    },
+    {
+      "page_rank": 24,
+      "login": "gtsteffaniak",
+      "name": "Graham Steffaniak",
+      "popular_repo": "gtsteffaniak/filebrowser",
+      "popular_repo_desc": "📂 Web File Browser",
+      "avatar_url": "https://avatars.githubusercontent.com/u/42989099?s=96&v=4"
+    },
+    {
+      "page_rank": 25,
+      "login": "zhayujie",
+      "name": "zhayujie",
+      "popular_repo": "zhayujie/CowAgent",
+      "popular_repo_desc": "Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agen…",
+      "avatar_url": "https://avatars.githubusercontent.com/u/26161723?s=96&v=4"
+    }
+  ]
+}

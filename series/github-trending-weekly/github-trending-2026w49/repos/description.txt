@@ -1,0 +1,18 @@
+GitHub 周热榜项目 Top 5（2026 年第 49 周 · 12月4日）｜总榜前五全部聚焦智能体工程边界：从混合代码审查、自带沙盒的个人代理，到评测剪枝的网页指南、设计技能库与本地评审工作台
+
+#5 alibaba/open-code-review：确定性流水线与隔离代理拆分的混合代码审查工具
+https://github.com/alibaba/open-code-review
+
+#4 n8n-io/nod：自带沙盒工作区与常驻浏览器的本地个人智能体（Research Preview）
+https://github.com/n8n-io/nod
+
+#3 GoogleChrome/modern-web-guidance-src：离线混合检索加闭环评测剪枝的现代网页指南源码仓
+https://github.com/GoogleChrome/modern-web-guidance-src
+
+#2 google-labs-code/stitch-skills：面向 Google Stitch 的三组模块化开放设计技能库（非 Google 官方产品）
+https://github.com/google-labs-code/stitch-skills
+
+#1 backnotprop/plannotator：让人在本地浏览器对计划、代码与网页批注并回传智能体的评审工作台
+https://github.com/backnotprop/plannotator
+
+数据来源：GitHub Trending 项目周榜（https://github.com/trending?since=weekly），名次按页面原序取前五。

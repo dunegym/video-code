@@ -1,0 +1,168 @@
+{
+  "snapshot_bj": "2026-12-04T17:02:50.809737+08:00",
+  "snapshot_pst": "2026-12-04T01:02:50.809737-08:00",
+  "url": "https://github.com/trending?since=weekly",
+  "count": 16,
+  "items": [
+    {
+      "page_rank": 1,
+      "repo": "backnotprop/plannotator",
+      "owner": "backnotprop",
+      "name": "plannotator",
+      "language": "TypeScript",
+      "total_stars": 16427,
+      "week_stars": 1153,
+      "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click."
+    },
+    {
+      "page_rank": 2,
+      "repo": "google-labs-code/stitch-skills",
+      "owner": "google-labs-code",
+      "name": "stitch-skills",
+      "language": "TypeScript",
+      "total_stars": 16314,
+      "week_stars": 2852,
+      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor."
+    },
+    {
+      "page_rank": 3,
+      "repo": "GoogleChrome/modern-web-guidance-src",
+      "owner": "GoogleChrome",
+      "name": "modern-web-guidance-src",
+      "language": "TypeScript",
+      "total_stars": 12570,
+      "week_stars": 1319,
+      "description": "Keep your coding agent up to date with the latest web best practices"
+    },
+    {
+      "page_rank": 4,
+      "repo": "n8n-io/nod",
+      "owner": "n8n-io",
+      "name": "nod",
+      "language": "TypeScript",
+      "total_stars": 6651,
+      "week_stars": 2652,
+      "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n."
+    },
+    {
+      "page_rank": 5,
+      "repo": "alibaba/open-code-review",
+      "owner": "alibaba",
+      "name": "open-code-review",
+      "language": "Go",
+      "total_stars": 58141,
+      "week_stars": 1511,
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible."
+    },
+    {
+      "page_rank": 6,
+      "repo": "mvanhorn/last30days-skill",
+      "owner": "mvanhorn",
+      "name": "last30days-skill",
+      "language": "Python",
+      "total_stars": 80447,
+      "week_stars": 4623,
+      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources."
+    },
+    {
+      "page_rank": 7,
+      "repo": "ChromeDevTools/chrome-devtools-mcp",
+      "owner": "ChromeDevTools",
+      "name": "chrome-devtools-mcp",
+      "language": "TypeScript",
+      "total_stars": 60429,
+      "week_stars": 933,
+      "description": "Chrome DevTools for coding agents"
+    },
+    {
+      "page_rank": 8,
+      "repo": "tradermonty/claude-trading-skills",
+      "owner": "tradermonty",
+      "name": "claude-trading-skills",
+      "language": "Python",
+      "total_stars": 9696,
+      "week_stars": 1089,
+      "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development."
+    },
+    {
+      "page_rank": 9,
+      "repo": "ag-ui-protocol/ag-ui",
+      "owner": "ag-ui-protocol",
+      "name": "ag-ui",
+      "language": "TypeScript",
+      "total_stars": 22595,
+      "week_stars": 753,
+      "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications."
+    },
+    {
+      "page_rank": 10,
+      "repo": "meta/astryx",
+      "owner": "meta",
+      "name": "astryx",
+      "language": "TypeScript",
+      "total_stars": 34818,
+      "week_stars": 1409,
+      "description": "An open source design system that's fully customizable and agent ready"
+    },
+    {
+      "page_rank": 11,
+      "repo": "pookjw/HermesEnabler",
+      "owner": "pookjw",
+      "name": "HermesEnabler",
+      "language": "Objective-C",
+      "total_stars": 2791,
+      "week_stars": 248,
+      "description": "Enable Hermès Watch Faces on any Apple Watch devices"
+    },
+    {
+      "page_rank": 12,
+      "repo": "we-promise/sure",
+      "owner": "we-promise",
+      "name": "sure",
+      "language": "Ruby",
+      "total_stars": 19062,
+      "week_stars": 929,
+      "description": "The personal finance app for everyone (by everyone)"
+    },
+    {
+      "page_rank": 13,
+      "repo": "obsidianmd/obsidian-skills",
+      "owner": "obsidianmd",
+      "name": "obsidian-skills",
+      "language": "Shell",
+      "total_stars": 56182,
+      "week_stars": 2175,
+      "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas."
+    },
+    {
+      "page_rank": 14,
+      "repo": "dream-num/univer",
+      "owner": "dream-num",
+      "name": "univer",
+      "language": "TypeScript",
+      "total_stars": 32526,
+      "week_stars": 675,
+      "description": "Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core."
+    },
+    {
+      "page_rank": 15,
+      "repo": "kajisho5/ffmpeg-skill",
+      "owner": "kajisho5",
+      "name": "ffmpeg-skill",
+      "language": "Python",
+      "total_stars": 14124,
+      "week_stars": 2577,
+      "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys."
+    },
+    {
+      "page_rank": 16,
+      "repo": "jiwoochris/artex-global",
+      "owner": "jiwoochris",
+      "name": "artex-global",
+      "language": "Go",
+      "total_stars": 5896,
+      "week_stars": 658,
+      "description": "Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0)"
+    }
+  ]
+}

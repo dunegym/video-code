@@ -1,0 +1,23 @@
+GitHub 周热榜开发者 Top 5（2026 年第 49 周 · 12月4日）｜五位不同背景的开源作者：离线私有智能体、Nextcloud 私有云接入、Logseq 创始人记忆实验、25MB 百库原生客户端与 AI 终端总控台
+
+#5 Mervin Praison / @MervinPraison — 代表项目 MervinPraison/PraisonAI：面向本机离线与强监管场景的五层智能体框架
+开发者：https://github.com/MervinPraison
+项目：https://github.com/MervinPraison/PraisonAI
+
+#4 Chris Coutinho / @cbcoutinho — 代表项目 cbcoutinho/nextcloud-mcp-server：通过 Login Flow v2 为 Nextcloud 接入 110+ 工具的独立 MCP 服务
+开发者：https://github.com/cbcoutinho
+项目：https://github.com/cbcoutinho/nextcloud-mcp-server
+
+#3 Tienson Qin / @tiensonqin — 代表项目 tiensonqin/pi-logseq：Logseq 创始人把 pi 智能体会话与低成本长期记忆写进 Logseq 图库的 ClojureScript 扩展
+开发者：https://github.com/tiensonqin
+项目：https://github.com/tiensonqin/pi-logseq
+
+#2 t8y2 / @t8y2 — 代表项目 t8y2/dbx：25MB 单二进制覆盖 100+ 数据库与消息中间件、自带原生 MCP 的跨平台客户端
+开发者：https://github.com/t8y2
+项目：https://github.com/t8y2/dbx
+
+#1 SaladDay / @SaladDay — 代表项目 SaladDay/cc-switch-cli：用 Rust 统一调度七款 AI 终端工具、支持分窗口启动与跨商共享会话的 CLI/TUI 总控台
+开发者：https://github.com/SaladDay
+项目：https://github.com/SaladDay/cc-switch-cli
+
+数据来源：GitHub Trending 开发者周榜（https://github.com/trending/developers?since=weekly），名次按页面原序取前五，介绍每位开发者上榜的代表项目。

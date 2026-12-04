@@ -1,0 +1,74 @@
+{
+ "_meta": {
+  "source": "https://github.com/trending?since=weekly",
+  "captured": "2026-12-04 17:02:50 +0800 (Asia/Shanghai)",
+  "order": "trending repos page order (no category filter)",
+  "timezone": "Asia/Shanghai",
+  "week": 49
+ },
+ "pn": {
+  "rank": 1,
+  "owner": "backnotprop",
+  "repo": "plannotator",
+  "week": 1153,
+  "total": 16427,
+  "language": "TypeScript",
+  "license": "Apache-2.0",
+  "created": "2025-12-28",
+  "latest": "v0.29.18",
+  "what": "给人盯智能体的本地评审工作台",
+  "short": "智能体评审工作台"
+ },
+ "st": {
+  "rank": 2,
+  "owner": "google-labs-code",
+  "repo": "stitch-skills",
+  "week": 2852,
+  "total": 16314,
+  "language": "TypeScript",
+  "license": "Apache-2.0",
+  "created": "2026-01-16",
+  "latest": "v1.0",
+  "what": "对接 Google Stitch 的开放技能库",
+  "short": "Stitch 设计技能库"
+ },
+ "mw": {
+  "rank": 3,
+  "owner": "GoogleChrome",
+  "repo": "modern-web-guidance-src",
+  "week": 1319,
+  "total": 12570,
+  "language": "TypeScript",
+  "license": "Apache-2.0",
+  "created": "2026-01-27",
+  "latest": "audit-data",
+  "what": "给编码智能体的现代网页指南与评测仓",
+  "short": "现代网页指南评测仓"
+ },
+ "nod": {
+  "rank": 4,
+  "owner": "n8n-io",
+  "repo": "nod",
+  "week": 2652,
+  "total": 6651,
+  "language": "TypeScript",
+  "license": "Apache-2.0",
+  "created": "2026-09-25",
+  "latest": "nod-v0.10.8",
+  "what": "自带沙盒工作区与浏览器的个人智能体",
+  "short": "自带电脑个人智能体"
+ },
+ "ocr": {
+  "rank": 5,
+  "owner": "alibaba",
+  "repo": "open-code-review",
+  "week": 1511,
+  "total": 58141,
+  "language": "Go",
+  "license": "Apache-2.0",
+  "created": "2026-05-18",
+  "latest": "v1.14.9",
+  "what": "确定性流水线加代理的代码审查",
+  "short": "混合架构代码审查"
+ }
+}
