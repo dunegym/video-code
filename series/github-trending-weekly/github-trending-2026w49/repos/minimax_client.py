@@ -46,6 +46,15 @@ TONES_ALL = [
     "CCS-HQ/C C S H Q", "pi-from-scratch/pi from scratch",
     "Claude Code/Claude Code", "Codex/Codex", "OpenCode/Open Code",
     "WebDAV/Web DAV", "musl/muscle", "Rust/Rust",
+    "ChromeDevTools/Chrome DevTools", "chrome-devtools-mcp/chrome devtools M C P",
+    "Puppeteer/Puppeteer", "CrUX/C r U X", "LCP/L C P",
+    "tradermonty/trader monty", "claude-trading-skills/claude trading skills",
+    "YAML/Y A M L", "CSV/C S V", "ETF/E T F",
+    "AG-UI/A G U I", "A2A/A two A", "A2UI/A two U I", "LangChain/Lang Chain",
+    "CrewAI/Crew A I", "Pydantic/Pydantic", "ADK/A D K",
+    "Obsidian/Obsidian", "obsidian-skills/obsidian skills", "Defuddle/De fuddle", "Knap/Knap",
+    "FFmpeg/F F mpeg", "ffmpeg-skill/F F mpeg skill", "SPEC/spec", "ffprobe/F F probe",
+    "去重/(qu4)(chong2)", "一笔带过/(yi4)(bi3)(dai4)(guo4)",
 ]
 
 

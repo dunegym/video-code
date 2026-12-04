@@ -3,17 +3,17 @@
  "title_suffix": "周热榜项目",
  "top": "Top 5",
  "date": "2026 · 第 49 周 · 12月4日",
- "sub1": "评审工作台 · 设计技能 · 网页指南 · 个人智能体 · 代码审查",
- "sub2": "总榜前五按原序拆解：工程边界、安全护栏与最新迭代",
+ "sub1": "浏览器调试 · 交易风控 · AG-UI 1.0 · Obsidian 技能 · 本地剪辑",
+ "sub2": "跳过近两周已讲熟面孔，按页面原序顺延拆解五张新面孔",
  "metric": "week",
  "metric_label": "本周",
  "metric_prefix": "+",
  "desc_key": "short",
  "descs_wide": {
-  "plannotator": "智能体评审工作台",
-  "stitch-skills": "Stitch 设计技能库",
-  "modern-web-guidance-src": "现代网页指南评测仓",
-  "nod": "自带电脑个人智能体",
-  "open-code-review": "混合架构代码审查"
+  "chrome-devtools-mcp": "浏览器调试与性能 MCP",
+  "claude-trading-skills": "交易复盘与风控技能库",
+  "ag-ui": "智能体前端交互协议 1.0",
+  "obsidian-skills": "Obsidian 官方技能包",
+  "ffmpeg-skill": "本地 FFmpeg 剪辑引擎"
  }
 }

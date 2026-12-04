@@ -113,3 +113,33 @@
 1. **自报数据标注**：`n8n-io/nod` 的 98% 完成率与 0 次不安全动作、`alibaba/open-code-review` 的 200 PR 对比、以及 `PraisonAI` 的 200 万+下载与 600+ 发版均来自各自项目 README 或官方页面自报，非第三方独立基准评测。
 2. **开发者榜代表项目说明**：`tiensonqin/pi-logseq` 快照时仅 4 星、15 forks，系 GitHub 开发者周榜页面展示的 Popular repo，如实呈现并补充作者作为 Logseq 创始人的公开背景，不臆测排名算法内部权重。
 3. **跨周续热说明**：本期项目周榜前五与第 48 周 Agent/AI 前五条目相同；本期严格依项目总榜原序取材，聚焦 12 月初最新发版动态与架构拆解。
+
+
+---
+
+## 往期去重与顺延修订记录（2026-12-04 补录）
+
+按新增的**近两周往期去重规则**（跳过 w47、w48 已详细介绍的项目，按页面原序顺延）：
+
+### 项目周榜去重映射（`repos/` 重跑）
+- **近两周已讲并跳过（片头一笔带过，共 10 项）**：
+  - `#1 backnotprop/plannotator`（w47/w48 已讲）
+  - `#2 google-labs-code/stitch-skills`（w47/w48 已讲）
+  - `#3 GoogleChrome/modern-web-guidance-src`（w47/w48 已讲）
+  - `#4 n8n-io/nod`（w48 已讲）
+  - `#5 alibaba/open-code-review`（w47/w48 已讲）
+  - `#6 mvanhorn/last30days-skill`（w47 已讲）
+  - `#10 meta/astryx`（w47/w48 已讲）
+  - `#11 pookjw/HermesEnabler`（w47/w48 已讲）
+  - `#12 we-promise/sure`（w47/w48 已讲）
+  - `#14 dream-num/univer`（w47/w48 已讲）
+- **去重顺延后入选前五**：
+  1. **#1（原榜 #7）`ChromeDevTools/chrome-devtools-mcp`**（TypeScript，Apache-2.0，本周 +933 / 总 60,429★，最新 `v1.15.0`）：Chrome 官方开源的浏览器调试与性能 MCP 服务兼独立 CLI，集成 Puppeteer、DevTools Trace、CrUX 真实体验与 7 项专项技能。
+  2. **#2（原榜 #8）`tradermonty/claude-trading-skills`**（Python，MIT，本周 +1,089 / 总 9,696★）：个人投资结构化复盘与风控技能库，YAML 严格校验工作流 + 零付费 API 五技能起步路径，明确非自动下单机器人。
+  3. **#3（原榜 #9）`ag-ui-protocol/ag-ui`**（TypeScript，MIT，本周 +753 / 总 22,595★，最新 `v1.0`）：面向人机交互的双向事件协议，与 MCP / A2A 互补，1.0 规范已冻结并自动生成 TS/Python/.NET SDK。
+  4. **#4（原榜 #13）`obsidianmd/obsidian-skills`**（Shell，MIT，本周 +2,175 / 总 56,182★，最新 `1.2.3`）：Obsidian 官方开放技能包，含 Markdown / Bases / JSON Canvas / CLI / Headless / Defuddle / Knap 七大模块。
+  5. **#5（原榜 #15）`kajisho5/ffmpeg-skill`**（Python，MIT，本周 +2,577 / 总 14,124★，最新 `v4.40.6`）：本地 FFmpeg 视频剪辑与自检引擎，41 工具 + 运行期自生执行契约 SPEC + 离线 HTML 审片页。
+- **顺延下一名**：`#16 jiwoochris/artex-global`。
+
+### 开发者周榜核对（`devs/` 保持不变）
+- w47、w48 未制作开发者榜，且本周前五开发者（`SaladDay`、`t8y2`、`tiensonqin`、`cbcoutinho`、`MervinPraison`）及其代表项目均未在近两周介绍过，零重合，保留原成片与封面不变。

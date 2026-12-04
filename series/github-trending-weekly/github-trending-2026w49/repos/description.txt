@@ -1,18 +1,18 @@
-GitHub 周热榜项目 Top 5（2026 年第 49 周 · 12月4日）｜总榜前五全部聚焦智能体工程边界：从混合代码审查、自带沙盒的个人代理，到评测剪枝的网页指南、设计技能库与本地评审工作台
+GitHub 周热榜项目 Top 5（2026 年第 49 周 · 12 月 4 日）｜跳过近两周已讲熟面孔，顺延拆解浏览器调试、交易风控工作流、AG-UI 1.0 协议、Obsidian 官方技能与本地 FFmpeg 剪辑引擎。
 
-#5 alibaba/open-code-review：确定性流水线与隔离代理拆分的混合代码审查工具
-https://github.com/alibaba/open-code-review
+#5 kajisho5/ffmpeg-skill（原榜 #15，本周 +2,577★）：给编码智能体的本地 FFmpeg 剪辑与自检引擎，41 个结构化工具加运行期自生契约 SPEC，先探测再剪辑再核验。
+https://github.com/kajisho5/ffmpeg-skill
 
-#4 n8n-io/nod：自带沙盒工作区与常驻浏览器的本地个人智能体（Research Preview）
-https://github.com/n8n-io/nod
+#4 obsidianmd/obsidian-skills（原榜 #13，本周 +2,175★）：Obsidian 官方开放技能包，覆盖 Markdown、Bases、JSON Canvas、无头同步以及 Defuddle 网页净提取与 Knap 批量模板。
+https://github.com/obsidianmd/obsidian-skills
 
-#3 GoogleChrome/modern-web-guidance-src：离线混合检索加闭环评测剪枝的现代网页指南源码仓
-https://github.com/GoogleChrome/modern-web-guidance-src
+#3 ag-ui-protocol/ag-ui（原榜 #9，本周 +753★）：连接任意智能体与用户前端应用的双向事件协议，1.0 规范已冻结，与 MCP、A2A 组成互补协议栈。
+https://github.com/ag-ui-protocol/ag-ui
 
-#2 google-labs-code/stitch-skills：面向 Google Stitch 的三组模块化开放设计技能库（非 Google 官方产品）
-https://github.com/google-labs-code/stitch-skills
+#2 tradermonty/claude-trading-skills（原榜 #8，本周 +1,089★）：面向个人投资者的结构化交易复盘与风控技能库，坚持人工拍板而非自动下单，并提供零付费 API 起步路径。
+https://github.com/tradermonty/claude-trading-skills
 
-#1 backnotprop/plannotator：让人在本地浏览器对计划、代码与网页批注并回传智能体的评审工作台
-https://github.com/backnotprop/plannotator
+#1 ChromeDevTools/chrome-devtools-mcp（原榜 #7，本周 +933★）：Chrome 官方开源的浏览器调试与性能 MCP 服务兼独立 CLI，打通 Puppeteer 自动化、DevTools 性能追踪与 CrUX 真实用户指标。
+https://github.com/ChromeDevTools/chrome-devtools-mcp
 
-数据来源：GitHub Trending 项目周榜（https://github.com/trending?since=weekly），名次按页面原序取前五。
+数据来源：GitHub Trending 项目周榜（https://github.com/trending?since=weekly），抓取日期 2026-12-04，名次为按页面原序跳过近两周（w47–w48）已详细介绍项目（#1–#6、#10–#12、#14）后的前五。
