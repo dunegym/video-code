@@ -10,7 +10,7 @@ import numpy as np
 import av
 
 from script import SCENES, ORDER
-from minimax_client import synthesize_sentence, tones_for, VOICE, SPEED, MODEL
+from minimax_client import synthesize_sentence, tones_for, to_tts_text, VOICE, SPEED, MODEL
 
 ROOT = pathlib.Path(__file__).resolve().parent
 os.chdir(ROOT)
@@ -138,7 +138,8 @@ def do_scene(scene: str, sents: list, force: bool = False):
         stem = AUD / f"{scene}_s{idx}"
         flac = stem.with_suffix(".flac")
         meta_p = stem.with_suffix(".meta.json")
-        tones = tones_for(sent)
+        tts_text = to_tts_text(sent)
+        tones = tones_for(tts_text)
         scene_tones.extend(tones)
 
         cached = flac.exists() and meta_p.exists()
@@ -146,6 +147,7 @@ def do_scene(scene: str, sents: list, force: bool = False):
             m = json.loads(meta_p.read_text(encoding="utf-8"))
             cached = (
                 m.get("text") == sent
+                and m.get("tts_text") == tts_text
                 and m.get("tones") == tones
                 and m.get("voice") == VOICE
                 and m.get("speed") == SPEED
@@ -153,9 +155,9 @@ def do_scene(scene: str, sents: list, force: bool = False):
             )
         if force or not cached:
             info, _ = synthesize_sentence(sent, flac)
-            meta = {"model": MODEL, "voice": VOICE, "speed": SPEED, "text": sent, "tones": tones, "info": info}
+            meta = {"model": MODEL, "voice": VOICE, "speed": SPEED, "text": sent, "tts_text": tts_text, "tones": tones, "info": info}
             meta_p.write_text(json.dumps(meta, ensure_ascii=False, indent=2), encoding="utf-8")
-            print(f"  synth {stem.name} ({len(sent)} chars)")
+            print(f"  synth {stem.name} ({len(sent)} chars) -> {tts_text[:40]}")
         else:
             print(f"  cached {stem.name}")
 
