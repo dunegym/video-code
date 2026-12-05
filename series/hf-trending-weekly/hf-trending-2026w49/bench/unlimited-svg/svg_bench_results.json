@@ -1,0 +1,98 @@
+{
+  "env": {
+    "gpu": "NVIDIA L4, 23034 MiB, 580.82.07, 72.00 W, 8.9",
+    "os": "PRETTY_NAME=\"Ubuntu 24.04.4 LTS\"",
+    "cpu": "Model name:                              Intel(R) Xeon(R) CPU @ 2.20GHz",
+    "nproc": 12,
+    "ram": "Mem:            52Gi       2.8Gi        41Gi       2.5Mi       9.3Gi        50Gi",
+    "torch": "2.14.1+cu130 (CUDA 13.0)"
+  },
+  "load_time_s": 54.12,
+  "idle_vram_mib": 6684,
+  "runs": [
+    {
+      "image": "diagram",
+      "resolution": 1024,
+      "temperature": 0.0,
+      "elapsed_s": 36.56,
+      "output_tokens": 730,
+      "tok_per_s": 19.97,
+      "peak_alloc_mib": 6928.5,
+      "peak_reserved_mib": 7124.0,
+      "nvidia_smi_mib": 7374,
+      "valid_svg": true,
+      "svg_elements": 19,
+      "svg_chars": 1911
+    },
+    {
+      "image": "diagram",
+      "resolution": 2048,
+      "temperature": 0.0,
+      "elapsed_s": 20.47,
+      "output_tokens": 498,
+      "tok_per_s": 24.33,
+      "peak_alloc_mib": 12971.4,
+      "peak_reserved_mib": 13446.0,
+      "nvidia_smi_mib": 13696,
+      "valid_svg": true,
+      "svg_elements": 16,
+      "svg_chars": 1328
+    },
+    {
+      "image": "chart",
+      "resolution": 2048,
+      "temperature": 0.0,
+      "elapsed_s": 9.99,
+      "output_tokens": 237,
+      "tok_per_s": 23.73,
+      "peak_alloc_mib": 12971.4,
+      "peak_reserved_mib": 13446.0,
+      "nvidia_smi_mib": 13696,
+      "valid_svg": true,
+      "svg_elements": 11,
+      "svg_chars": 603
+    },
+    {
+      "image": "chart",
+      "resolution": 2048,
+      "temperature": 0.2,
+      "elapsed_s": 9.95,
+      "output_tokens": 233,
+      "tok_per_s": 23.42,
+      "peak_alloc_mib": 12971.4,
+      "peak_reserved_mib": 13446.0,
+      "nvidia_smi_mib": 13696,
+      "valid_svg": true,
+      "svg_elements": 11,
+      "svg_chars": 595
+    },
+    {
+      "image": "scene",
+      "resolution": 2048,
+      "temperature": 0.0,
+      "elapsed_s": 9.87,
+      "output_tokens": 234,
+      "tok_per_s": 23.7,
+      "peak_alloc_mib": 12971.4,
+      "peak_reserved_mib": 13446.0,
+      "nvidia_smi_mib": 13696,
+      "valid_svg": true,
+      "svg_elements": 13,
+      "svg_chars": 646
+    },
+    {
+      "image": "scene",
+      "resolution": 2048,
+      "temperature": 0.6,
+      "elapsed_s": 10.16,
+      "output_tokens": 234,
+      "tok_per_s": 23.02,
+      "peak_alloc_mib": 12971.4,
+      "peak_reserved_mib": 13446.0,
+      "nvidia_smi_mib": 13696,
+      "valid_svg": true,
+      "svg_elements": 13,
+      "svg_chars": 646
+    }
+  ]
+}

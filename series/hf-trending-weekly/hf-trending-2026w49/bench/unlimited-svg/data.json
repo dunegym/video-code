@@ -1,0 +1,20 @@
+{
+  "model_id": "baidu/Unlimited-SVG",
+  "date": "2026-12-05",
+  "week": 49,
+  "hardware": {
+    "gpu": "NVIDIA L4 (23,034 MiB, Ada sm_89, 300 GB/s, 72W)",
+    "cpu": "12 核 Intel Xeon @ 2.20GHz · 52 GiB RAM",
+    "os": "Ubuntu 24.04.4 LTS · CUDA 13.0 · PyTorch 2.14.1",
+    "engine": "Transformers 4.46.3 (BF16 eager, trust_remote_code)"
+  },
+  "idle_vram_gib": 6.53,
+  "runs": [
+    {"label": "架构图 1024² (T=0.0)", "res": 1024, "temp": 0.0, "elapsed_s": 36.56, "tokens": 730, "tps": 19.97, "vram_gib": 7.20, "elems": 19, "valid": true},
+    {"label": "架构图 2048² (T=0.0)", "res": 2048, "temp": 0.0, "elapsed_s": 20.47, "tokens": 498, "tps": 24.33, "vram_gib": 13.38, "elems": 16, "valid": true},
+    {"label": "柱状图 2048² (T=0.0)", "res": 2048, "temp": 0.0, "elapsed_s": 9.99, "tokens": 237, "tps": 23.73, "vram_gib": 13.38, "elems": 11, "valid": true},
+    {"label": "柱状图 2048² (T=0.2)", "res": 2048, "temp": 0.2, "elapsed_s": 9.95, "tokens": 233, "tps": 23.42, "vram_gib": 13.38, "elems": 11, "valid": true},
+    {"label": "风景图 2048² (T=0.0)", "res": 2048, "temp": 0.0, "elapsed_s": 9.87, "tokens": 234, "tps": 23.70, "vram_gib": 13.38, "elems": 13, "valid": true},
+    {"label": "风景图 2048² (T=0.6)", "res": 2048, "temp": 0.6, "elapsed_s": 10.16, "tokens": 234, "tps": 23.02, "vram_gib": 13.38, "elems": 13, "valid": true}
+  ]
+}

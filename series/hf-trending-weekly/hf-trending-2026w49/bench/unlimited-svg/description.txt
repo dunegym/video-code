@@ -1,0 +1,11 @@
+消费级显卡能跑 Unlimited-SVG？baidu/Unlimited-SVG 推理性能全实测（2026-12-05）
+
+从本周 Hugging Face 热榜（2026 年第 49 周）挑选适合本地部署的 baidu/Unlimited-SVG，在 NVIDIA L4（23,034 MiB 显存 / 12 核 Xeon / 52 GiB 内存 / Ubuntu 24.04.4 LTS / CUDA 13.0）上完成部署与系统化推理压测。
+
+实测亮点：
+- 分辨率与显存红线：1024×1024 峰值显存仅 7.20 GiB（稳压 8 GB 显卡）；官方默认 2048×2048 峰值跃升至 13.38 GiB（越过 12 GB，需 16 GB 显卡）
+- 速度与吞吐：Transformers BF16 原生推理稳定 23.0–24.3 tok/s，柱状图/风景图约 10 秒出图；架构图 2048 模式比 1024 少输出 32% 冗余 token、耗时减半（20.47s vs 36.56s）
+- 依赖与安全踩坑：必须锁死 transformers==4.46.3 + huggingface_hub==0.36.0，新版 5.x 会直接报错；自定义代码含 eval 需隔离运行
+- 效果抽检：6/6 组测试 100% 通过严格 XML 校验，结构干净可直接编辑
+
+模型地址：https://huggingface.co/baidu/Unlimited-SVG
