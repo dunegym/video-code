@@ -1,0 +1,169 @@
+{
+  "env": {
+    "gpu": "NVIDIA L4, 23034 MiB, 580.82.07, 72.00 W, 8.9",
+    "os": "PRETTY_NAME=\"Ubuntu 24.04.4 LTS\"",
+    "cpu": "Model name:                              Intel(R) Xeon(R) CPU @ 2.20GHz",
+    "nproc": 12,
+    "ram": "Mem:            52Gi       3.0Gi        32Gi       2.5Mi        17Gi        50Gi",
+    "torch": "2.14.1+cu130 (CUDA 13.0)"
+  },
+  "variants": [
+    {
+      "name": "BF16",
+      "load_s": 28.82,
+      "idle_vram_mib": 8232
+    }
+  ],
+  "runs": [
+    {
+      "tag": "BF16_512_x1_c4",
+      "input_size": 512,
+      "output_size": 512,
+      "scale": 1,
+      "creativity": 4,
+      "times_s": [
+        2.102,
+        2.099
+      ],
+      "median_s": 2.102,
+      "peak_alloc_mib": 11211.8,
+      "peak_reserved_mib": 12448.0,
+      "nvidia_smi_mib": 12696
+    },
+    {
+      "tag": "BF16_512_x2_c4",
+      "input_size": 512,
+      "output_size": 1024,
+      "scale": 2,
+      "creativity": 4,
+      "times_s": [
+        2.121,
+        2.12
+      ],
+      "median_s": 2.121,
+      "peak_alloc_mib": 11211.8,
+      "peak_reserved_mib": 12448.0,
+      "nvidia_smi_mib": 12696
+    },
+    {
+      "tag": "BF16_512_x4_c4",
+      "input_size": 512,
+      "output_size": 2048,
+      "scale": 4,
+      "creativity": 4,
+      "times_s": [
+        18.934,
+        19.002
+      ],
+      "median_s": 19.002,
+      "peak_alloc_mib": 11275.8,
+      "peak_reserved_mib": 12448.0,
+      "nvidia_smi_mib": 12696
+    },
+    {
+      "tag": "BF16_1024_x1_c4",
+      "input_size": 1024,
+      "output_size": 1024,
+      "scale": 1,
+      "creativity": 4,
+      "times_s": [
+        2.147,
+        2.143
+      ],
+      "median_s": 2.147,
+      "peak_alloc_mib": 11211.8,
+      "peak_reserved_mib": 12448.0,
+      "nvidia_smi_mib": 12696
+    },
+    {
+      "tag": "BF16_1024_x2_c4",
+      "input_size": 1024,
+      "output_size": 2048,
+      "scale": 2,
+      "creativity": 4,
+      "times_s": [
+        19.11,
+        19.189
+      ],
+      "median_s": 19.189,
+      "peak_alloc_mib": 11275.8,
+      "peak_reserved_mib": 12448.0,
+      "nvidia_smi_mib": 12696
+    },
+    {
+      "tag": "BF16_1024_x4_c4",
+      "input_size": 1024,
+      "output_size": 4096,
+      "scale": 4,
+      "creativity": 4,
+      "times_s": [
+        53.705,
+        53.987
+      ],
+      "median_s": 53.987,
+      "peak_alloc_mib": 11467.8,
+      "peak_reserved_mib": 12448.0,
+      "nvidia_smi_mib": 12696
+    },
+    {
+      "tag": "BF16_512_x2_c0",
+      "input_size": 512,
+      "output_size": 1024,
+      "scale": 2,
+      "creativity": 0,
+      "times_s": [
+        2.183,
+        2.183
+      ],
+      "median_s": 2.183,
+      "peak_alloc_mib": 11211.8,
+      "peak_reserved_mib": 12448.0,
+      "nvidia_smi_mib": 12696
+    },
+    {
+      "tag": "BF16_512_x2_c8",
+      "input_size": 512,
+      "output_size": 1024,
+      "scale": 2,
+      "creativity": 8,
+      "times_s": [
+        2.178,
+        2.181
+      ],
+      "median_s": 2.181,
+      "peak_alloc_mib": 11211.8,
+      "peak_reserved_mib": 12448.0,
+      "nvidia_smi_mib": 12696
+    },
+    {
+      "tag": "BF16_compiled_1024_x1_c4",
+      "input_size": 1024,
+      "output_size": 1024,
+      "scale": 1,
+      "creativity": 4,
+      "times_s": [
+        1.871,
+        1.76
+      ],
+      "median_s": 1.871,
+      "peak_alloc_mib": 11211.8,
+      "peak_reserved_mib": 12822.0,
+      "nvidia_smi_mib": 13096
+    },
+    {
+      "tag": "BF16_compiled_1024_x2_c4",
+      "input_size": 1024,
+      "output_size": 2048,
+      "scale": 2,
+      "creativity": 4,
+      "times_s": [
+        15.606,
+        15.641
+      ],
+      "median_s": 15.641,
+      "peak_alloc_mib": 11275.8,
+      "peak_reserved_mib": 12822.0,
+      "nvidia_smi_mib": 13096
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "model_id": "kandinskylab/Kandinsky-ImageSR-2.0",
+  "date": "2026-12-05",
+  "week": 49,
+  "hardware": {
+    "gpu": "NVIDIA L4 (23,034 MiB, Ada sm_89, 300 GB/s, 72W)",
+    "cpu": "12 核 Intel Xeon @ 2.20GHz · 52 GiB RAM",
+    "os": "Ubuntu 24.04.4 LTS · CUDA 13.0 · PyTorch 2.14.1",
+    "runtime": "kandinsky-image-sr 1.1.1 (BF16 eager + torch.compile)"
+  },
+  "idle_vram_gib": 8.04,
+  "eager_vram_gib": 12.40,
+  "compiled_vram_gib": 12.79,
+  "runs": [
+    {"label": "512 → 512 (×1)", "s": 2.10, "vram_gib": 12.40},
+    {"label": "512 → 1024 (×2)", "s": 2.12, "vram_gib": 12.40},
+    {"label": "1024 → 1024 (×1)", "s": 2.15, "vram_gib": 12.40},
+    {"label": "512 → 2048 (×4)", "s": 19.00, "vram_gib": 12.40},
+    {"label": "1024 → 2048 (×2)", "s": 19.19, "vram_gib": 12.40},
+    {"label": "1024 → 4096 (×4)", "s": 53.99, "vram_gib": 12.40}
+  ],
+  "compile_cmp": {
+    "x1_eager": 2.15, "x1_compiled": 1.76,
+    "x2_eager": 19.19, "x2_compiled": 15.61
+  },
+  "creativity_cmp": {"c0": 2.18, "c4": 2.12, "c8": 2.18}
+}
