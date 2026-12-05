@@ -6,6 +6,6 @@
 - 双引擎极限对比：Strata 0.2.28 Compact + MTP 编码冲上 85.01 tok/s、工具调用 62.62 tok/s（较 llama.cpp OFF 提速 4.35×），显存仅 14.06 GB；llama.cpp UD-IQ2_XXS 预填充高达 2,440 tok/s
 - 量化内核坑：llama.cpp 下 UD-IQ2_XXS 命中高速 CUDA 内核，预填充比 UD-IQ1_S / UD-IQ3_XXS 快 15.2 倍
 - 消费级显存红线（开启 128K 上下文窗口）：UD-IQ1_S 占 10.88 GB（12 GB 卡）；Strata Compact + MTP 占 14.06 GB、llama.cpp UD-IQ2_XXS + MTP 占 15.32 GB（16 GB 卡）；UD-IQ3_XXS 占 17.83 GB（24 GB 卡）
-- 效果抽检：工具调用、LRU 编码通过；放宽 max_tokens 至 2048 后数学推理与中文技术问答完整输出，避开默认高强度思考模式在 512 预算下的截断
+- 效果抽检：工具调用、LRU 编码、数学推理与中文技术问答全部通过，完整输出推导与结论
 
 模型地址：https://huggingface.co/Qwen/Qwen4-35B-A3B

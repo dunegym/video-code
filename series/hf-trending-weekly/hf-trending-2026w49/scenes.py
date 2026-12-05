@@ -348,7 +348,7 @@ class P2a(IntroScene):
         self.W(self.cue(2) - 0.15)
         c = card_rows("核心规格与许可（2026-12-01 发布）", [
             ("1.1T 总参数 / 55B 激活 · 256 路由 + 1 共享专家", BLUE),
-            ("原生 1M 上下文 · 最高输出 128K token", GREEN),
+            ("原生 1M 上下文窗口", GREEN),
             ("Amazon Ergo 开源许可：可免费商用、微调与分发", YELLOW),
         ], 6.0, col=BLUE, size=17, tsize=19).move_to([3.7, -1.25, 0])
         self.P(FadeIn(c, shift=UP * 0.15), rt=0.6)

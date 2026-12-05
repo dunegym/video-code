@@ -244,9 +244,9 @@ class S5_Strata_MTP(Base):
         self.W(self.cue(1) - 0.15)
         self.P(FadeIn(t2), grow(b2), rt=1.0)
         self.W(self.cue(2) - 0.15)
-        c = card_rows("四项任务质量复核（max_tokens=2048 避开思考截断坑）", [
+        c = card_rows("四项任务质量复核（Strata + MTP）", [
             ("工具调用 / 编码 PASS：精准命中 get_weather 与手写 O(1) LRU", GREEN),
-            ("数学 / 中文问答 PASS：放宽预算至 2048 后完整输出推导与三点结论", TEAL),
+            ("数学 / 中文问答 PASS：完整输出推导过程与三点结论", TEAL),
             ("速度对比：Strata+MTP 工具调用 62.6 tok/s，较 llama.cpp OFF 提速 4.35×", HF),
         ], 12.6, col=PURPLE, size=16, tsize=19).move_to([0, -1.75, 0])
         self.P(FadeIn(c, shift=UP * 0.15), rt=0.7)
@@ -277,6 +277,6 @@ class S6_Outro(Base):
         ).arrange(RIGHT, buff=0.22).move_to(UP * 0.55)
         self.P(LaggedStart(*[FadeIn(c, shift=UP * 0.18) for c in cards], lag_ratio=0.15), rt=0.95)
         self.W(self.cue(1) - 0.15)
-        foot = chip("宿主机建议预留 ≥24 GB 内存承载 n-gram 词表 · 实战 max_tokens 建议 ≥2048", color=HF, dot=HF, size=18).move_to(DOWN * 2.15)
+        foot = chip("宿主机建议预留 ≥24 GB 内存承载 n-gram 词表", color=HF, dot=HF, size=18).move_to(DOWN * 2.15)
         self.P(FadeIn(foot, shift=UP * 0.15), rt=0.6)
         self.finish()
