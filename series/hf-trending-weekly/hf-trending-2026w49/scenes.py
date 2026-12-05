@@ -613,8 +613,8 @@ class S6_Outro(Base):
         cards.arrange(RIGHT, buff=0.16).move_to(UP * 0.15)
         self.P(LaggedStart(*[FadeIn(c, shift=UP * 0.2) for c in cards], lag_ratio=0.12), rt=1.0)
 
-        self.W(self.cue(2) - 0.15)
-        foot = chip("接下来 4 期实测预告：Qwen4-35B-A3B · Unlimited-SVG · Kandinsky ImageSR 2.0 · Granite Docling V2 2B", color=HF, dot=HF, size=18, fg=FG).move_to(DOWN * 2.35)
+        self.W(self.cue(1) - 0.15)
+        foot = chip("四款消费级单卡可落地：Qwen4-35B-A3B · Unlimited-SVG · Kandinsky ImageSR 2.0 · Granite Docling V2 2B", color=HF, dot=HF, size=18, fg=FG).move_to(DOWN * 2.35)
         fit(foot, 13.0)
         self.P(FadeIn(foot, shift=UP * 0.15), rt=0.6)
         self.finish()
