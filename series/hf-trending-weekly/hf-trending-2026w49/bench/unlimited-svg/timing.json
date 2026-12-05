@@ -40,7 +40,7 @@
   ]
  },
  "S1_Hardware": {
-  "total": 35.84,
+  "total": 35.72,
   "cues": [
    {
     "text": "测试环境：NVIDIA L4 24 GB 显卡，搭配 12 核 Intel Xeon 处理器与 52 GB 内存，系统为 Ubuntu 24.04 LTS 与 CUDA 13.0。",
@@ -50,12 +50,12 @@
    {
     "text": "部署阶段踩到第一个版本坑：Unlimited-SVG 使用自定义模型代码，必须严格锁定 Transformers 4.46.3 和 huggingface_hub 0.36.0，直接用新版 Transformers 5.x 会触发导入报错。",
     "start": 11.86,
-    "end": 26.43
+    "end": 26.31
    },
    {
     "text": "权重加载进显卡后的静默显存为 6.53 GB，对应 3.3B 总参数和 0.5B 激活的 DeepSeek-OCR MoE 底座。",
-    "start": 26.81,
-    "end": 35.19
+    "start": 26.69,
+    "end": 35.07
    }
   ],
   "subs": [
@@ -77,37 +77,37 @@
    {
     "text": "部署阶段踩到第一个版本坑",
     "start": 11.86,
-    "end": 14.083
+    "end": 14.063
    },
    {
     "text": "Unlimited-SVG 使用自定义模型代码",
-    "start": 14.083,
-    "end": 16.983
+    "start": 14.063,
+    "end": 17.023
    },
    {
     "text": "必须严格锁定 Transformers 4.46.3",
-    "start": 16.983,
-    "end": 20.023
+    "start": 17.023,
+    "end": 19.962
    },
    {
     "text": "和 huggingface_hub 0.36.0",
-    "start": 20.023,
-    "end": 22.523
+    "start": 19.962,
+    "end": 22.433
    },
    {
     "text": "直接用新版 Transformers 5.x 会触发导入报错",
-    "start": 22.523,
-    "end": 26.81
+    "start": 22.433,
+    "end": 26.69
    },
    {
     "text": "权重加载进显卡后的静默显存为 6.53 GB",
-    "start": 26.81,
-    "end": 30.203
+    "start": 26.69,
+    "end": 30.083
    },
    {
     "text": "对应 3.3B 总参数和 0.5B 激活的 DeepSeek-OCR MoE 底座",
-    "start": 30.203,
-    "end": 35.19
+    "start": 30.083,
+    "end": 35.07
    }
   ],
   "tones": [
@@ -362,7 +362,7 @@
   "tones": []
  },
  "S5_Outro": {
-  "total": 20.63,
+  "total": 20.82,
   "cues": [
    {
     "text": "总结配置：8 GB 到 12 GB 显卡把 base_size 设为 1024，峰值 7.20 GB 稳跑；16 GB 以上显卡再开 2048 全局模式，峰值 13.38 GB，结构更精炼。",
@@ -372,7 +372,7 @@
    {
     "text": "独立虚拟环境锁死 Transformers 4.46.3 即可复现。本期实测到此结束。",
     "start": 14.03,
-    "end": 19.98
+    "end": 20.17
    }
   ],
   "subs": [
@@ -404,12 +404,12 @@
    {
     "text": "独立虚拟环境锁死 Transformers 4.46.3 即可复现",
     "start": 14.03,
-    "end": 18.383
+    "end": 18.523
    },
    {
     "text": "本期实测到此结束",
-    "start": 18.383,
-    "end": 19.98
+    "start": 18.523,
+    "end": 20.17
    }
   ],
   "tones": [
