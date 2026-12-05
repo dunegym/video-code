@@ -1,0 +1,111 @@
+{
+  "meta": {
+    "year": 2026,
+    "week": 49,
+    "date_cn": "2026 年 12 月 5 日",
+    "snapshot_bj": "2026-12-05 17:01:47",
+    "snapshot_pst": "2026-12-05 01:01:47",
+    "api_url": "https://huggingface.co/api/models?sort=trendingScore&limit=40&full=true"
+  },
+  "skipped_recent": [
+    {
+      "repo": "thinkingmachines/Inkling-2-Mini",
+      "raw_rank": 5,
+      "likes": 3982,
+      "downloads_30d": 326255,
+      "trendingScore": 757,
+      "covered_in": "w47 #1",
+      "merged_derivatives": [
+        "unsloth/Inkling-2-Mini-GGUF (#21)",
+        "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF (#25)"
+      ]
+    },
+    {
+      "repo": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "raw_rank": 6,
+      "likes": 1250,
+      "downloads_30d": 1053547,
+      "trendingScore": 486,
+      "covered_in": "w48 #2",
+      "merged_derivatives": []
+    }
+  ],
+  "next_in_line": [
+    {"raw_rank": 9, "repo": "google/cellgemma-e4b", "likes": 529, "trendingScore": 373},
+    {"raw_rank": 12, "repo": "google/medgemma-2-26B-A4B-it", "likes": 291, "trendingScore": 231},
+    {"raw_rank": 13, "repo": "alesha-pro/Looped-Qwen3.8-Flash-Next", "likes": 308, "trendingScore": 216},
+    {"raw_rank": 15, "repo": "openbmb/MiniCPM5-15B-A2.5B", "likes": 678, "trendingScore": 188}
+  ],
+  "items": {
+    "qwen4": {
+      "rank": 1,
+      "trending_position": 1,
+      "repo": "Qwen/Qwen4-35B-A3B",
+      "name": "Qwen4-35B-A3B",
+      "pipeline_tag": "image-text-to-text",
+      "license": "apache-2.0",
+      "likes": 4605,
+      "downloads_30d": 33535,
+      "trendingScore": 4157,
+      "merged_count": 7,
+      "likers_recent_pct": 18.9,
+      "local_bench": true
+    },
+    "ergo": {
+      "rank": 2,
+      "trending_position": 2,
+      "repo": "Amazon-FMR/Ergo",
+      "name": "Ergo",
+      "pipeline_tag": "text-generation",
+      "license": "Amazon Ergo Open-Weights",
+      "likes": 2278,
+      "downloads_30d": 17772,
+      "trendingScore": 1876,
+      "merged_count": 1,
+      "likers_recent_pct": 25.8,
+      "local_bench": false
+    },
+    "svg": {
+      "rank": 3,
+      "trending_position": 3,
+      "repo": "baidu/Unlimited-SVG",
+      "name": "Unlimited-SVG",
+      "pipeline_tag": "image-text-to-text",
+      "license": "mit",
+      "likes": 1844,
+      "downloads_30d": 23118,
+      "trendingScore": 1533,
+      "merged_count": 0,
+      "likers_recent_pct": 18.4,
+      "local_bench": true
+    },
+    "kandinsky": {
+      "rank": 4,
+      "trending_position": 7,
+      "repo": "kandinskylab/Kandinsky-ImageSR-2.0",
+      "name": "Kandinsky-ImageSR-2.0",
+      "pipeline_tag": "image-to-image",
+      "license": "mit",
+      "likes": 729,
+      "downloads_30d": 8980,
+      "trendingScore": 436,
+      "merged_count": 0,
+      "likers_recent_pct": 22.4,
+      "local_bench": true
+    },
+    "docling": {
+      "rank": 5,
+      "trending_position": 8,
+      "repo": "ibm-granite/granite-docling-v2-2b",
+      "name": "granite-docling-v2-2b",
+      "pipeline_tag": "image-text-to-text",
+      "license": "apache-2.0",
+      "likes": 517,
+      "downloads_30d": 9540,
+      "trendingScore": 400,
+      "merged_count": 0,
+      "likers_recent_pct": 25.9,
+      "local_bench": true
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "brand": "Hugging Face",
+  "title_suffix": "本周热榜",
+  "top": "Top 5",
+  "date": "2026 · 第 49 周 · 12月5日",
+  "sub1": "Qwen4 1M混合注意 · 亚马逊1.1T开源 · 0.5B图转SVG · 无提示词超分 · IBM 2B文档解析",
+  "sub2": "跳过近两周熟面孔，拆解本周五大新开源模型架构与实测亮点",
+  "metric": "likes",
+  "metric_label": "点赞",
+  "metric_prefix": "",
+  "descs": {
+    "qwen4": "35B-A3B 混合注意 · 1M 上下文",
+    "ergo": "亚马逊 1.1T-A55B 代码智能体开源",
+    "svg": "0.5B 激活图转可编辑 SVG（MIT）",
+    "kandinsky": "无提示词 ×1/×2/×4 扩散超分（MIT）",
+    "docling": "2.2B 端到端 DocLang 文档解析"
+  },
+  "avatars": {
+    "qwen4": "assets/proc/av_qwen4.png",
+    "ergo": "assets/proc/av_ergo.png",
+    "svg": "assets/proc/av_svg.png",
+    "kandinsky": "assets/proc/av_kandinsky.png",
+    "docling": "assets/proc/av_docling.png"
+  }
+}
