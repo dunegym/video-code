@@ -1,10 +1,10 @@
 消费级显卡能跑 Kandinsky ImageSR 2.0？kandinskylab/Kandinsky-ImageSR-2.0 推理性能全实测（2026-12-05）
 
-从本周 Hugging Face 热榜（2026 年第 49 周）挑选适合本地部署的 kandinskylab/Kandinsky-ImageSR-2.0，在 NVIDIA L4（23,034 MiB 显存 / 12 核 Xeon / 52 GiB 内存 / Ubuntu 24.04.4 LTS / CUDA 13.0）上完成部署与系统化推理压测。
+从本周 Hugging Face 热榜（2026 年第 49 周）挑选适合本地部署的 kandinskylab/Kandinsky-ImageSR-2.0，在 NVIDIA L4（24 GB 显存 / 12 核 Xeon / 52 GB 内存 / Ubuntu 24.04.4 LTS / CUDA 13.0）上完成部署与系统化推理压测。
 
 实测亮点：
 - 滑窗缩放耗时：输出 ≤1024² 均约 2.1s；输出 2048² 约 19.1s；1024→4096 (×4) 4K 耗时 53.99s
-- 4K 恒定显存红线：得益于 1024² 单瓦片滑窗，从 512 到 4K 总显存全程锁定 12.40 GiB（16 GB 卡稳跑 BF16；8–12 GB 卡选官方 GGUF/INT8/W4A8）
+- 4K 恒定显存红线：得益于 1024² 单瓦片滑窗，从 512 到 4K 总显存全程锁定 12.40 GB（16 GB 卡稳跑 BF16；8–12 GB 卡选官方 GGUF/INT8/W4A8）
 - 编译加速与创造力开销：torch.compile 带来 18%–18.7% 提速（2048² 从 19.19s 降至 15.61s）；Creativity 0/4/8 切换零额外耗时
 - 实操建议：文字与编号图用 Creativity 0–2 保真，人像与风景用 4–6 补细节
 

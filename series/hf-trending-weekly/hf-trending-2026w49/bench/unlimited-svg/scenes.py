@@ -110,8 +110,8 @@ class S0_Intro(Base):
         self.P(FadeIn(top, shift=UP * 0.2), FadeIn(date), rt=0.8)
         self.W(self.cue(1) - 0.15)
         cards = VGroup(
-            stat_card("7.20 GiB", "1024² 实测显存峰值", 3.0, 1.55, GREEN, 34, 16, "8 GB 消费卡稳跑"),
-            stat_card("13.38 GiB", "2048² 实测显存峰值", 3.0, 1.55, HF, 34, 16, "越过 12GB · 需 16GB"),
+            stat_card("7.20 GB", "1024² 实测显存峰值", 3.0, 1.55, GREEN, 34, 16, "8 GB 消费卡稳跑"),
+            stat_card("13.38 GB", "2048² 实测显存峰值", 3.0, 1.55, HF, 34, 16, "越过 12GB · 需 16GB"),
             stat_card("24.3", "BF16 解码 tok/s", 3.0, 1.55, TEAL, 38, 16, "图表/风景 ~10 秒出图"),
             stat_card("100%", "XML 严格校验通过", 3.0, 1.55, BLUE, 38, 16, "6/6 组可直接编辑"),
         ).arrange(RIGHT, buff=0.22).move_to(DOWN * 1.15)
@@ -124,10 +124,10 @@ class S1_Hardware(Base):
     def construct(self):
         self.head("硬件画像 · 依赖锁版本与静默显存", BLUE)
         c1 = card_rows("测试硬件与系统环境", [
-            ("GPU：NVIDIA L4（23,034 MiB，Ada sm_89，72W TDP）", HF),
-            ("CPU / 内存：12 核 Intel Xeon @ 2.20GHz · 52 GiB RAM", BLUE),
+            ("GPU：NVIDIA L4（24 GB 显存）", HF),
+            ("CPU / 内存：12 核 Intel Xeon @ 2.20GHz · 52 GB RAM", BLUE),
             ("系统：Ubuntu 24.04.4 LTS · CUDA 13.0 · PyTorch 2.14.1", TEAL),
-            ("静默显存：6.53 GiB（6,684 MiB，BF16 完整权重）", GREEN),
+            ("静默显存：6.53 GB（BF16 完整权重）", GREEN),
         ], 6.4, col=BLUE, size=16, tsize=20).move_to([-3.45, 0.8, 0])
         self.P(FadeIn(c1, shift=RIGHT * 0.18), rt=0.7)
         self.W(self.cue(1) - 0.15)
@@ -145,12 +145,12 @@ class S2_Resolution_VRAM(Base):
     key = "S2_Resolution_VRAM"
     def construct(self):
         self.head("1024² vs 2048²：显存红线与速度反转", HF)
-        t1 = T("实测总显存占用（nvidia-smi，GiB）", 19, HF, weight=BOLD).move_to([-3.55, 2.45, 0])
+        t1 = T("实测总显存占用（nvidia-smi，GB）", 19, HF, weight=BOLD).move_to([-3.55, 2.45, 0])
         b1 = hbars([
             ("BF16 空载加载", 6.53, MUTED),
             ("1024×1024 推理峰值", 7.20, GREEN),
             ("2048×2048 推理峰值", 13.38, ORANGE),
-        ], 16.0, bw=3.4, lw=2.6, size=16, h=0.38, gap=0.22, fmt="{:.2f} GiB").move_to([-3.65, 1.05, 0])
+        ], 16.0, bw=3.4, lw=2.6, size=16, h=0.38, gap=0.22, fmt="{:.2f} GB").move_to([-3.65, 1.05, 0])
 
         t2 = T("同一张架构图耗时与输出量对比", 19, TEAL, weight=BOLD).move_to([3.55, 2.45, 0])
         b2 = hbars([
@@ -161,8 +161,8 @@ class S2_Resolution_VRAM(Base):
 
         self.W(self.cue(2) - 0.15)
         box_sum = card_rows("关键工程结论：分辨率决定显存档位", [
-            ("1024² 视觉激活开销仅 +0.67 GiB → 总占 7.20 GiB（8 GB 消费卡稳跑）", GREEN),
-            ("2048² 无切片激活暴涨 +6.85 GiB → 总占 13.38 GiB（越过 12 GB，需 16 GB 卡）", ORANGE),
+            ("1024² 视觉激活开销仅 +0.67 GB → 总占 7.20 GB（8 GB 消费卡稳跑）", GREEN),
+            ("2048² 无切片激活暴涨 +6.85 GB → 总占 13.38 GB（越过 12 GB，需 16 GB 卡）", ORANGE),
             ("但 2048² 看清细线后冗余路径大减（730→498 tok），耗时反降 44%", BLUE),
         ], 12.6, col=HF, size=17, tsize=20).move_to([0, -1.65, 0])
         self.P(FadeIn(box_sum, shift=UP * 0.15), rt=0.7)
@@ -222,12 +222,12 @@ class S5_Outro(Base):
         cards = VGroup(
             card_rows("8 GB / 12 GB 消费卡", [
                 ("分辨率：base_size=1024", GREEN),
-                ("实测显存峰值：7.20 GiB", HF),
+                ("实测显存峰值：7.20 GB", HF),
                 ("适合：图标、Logo 与中等复杂度图表", FG),
             ], 6.0, col=GREEN, size=17, tsize=21),
             card_rows("16 GB+ 消费卡（推荐）", [
                 ("分辨率：官方默认 2048×2048", BLUE),
-                ("实测显存峰值：13.38 GiB", HF),
+                ("实测显存峰值：13.38 GB", HF),
                 ("结构更精简、出图反而更快（~10–20s）", FG),
             ], 6.0, col=BLUE, size=17, tsize=21),
         ).arrange(RIGHT, buff=0.4).move_to(UP * 0.55)

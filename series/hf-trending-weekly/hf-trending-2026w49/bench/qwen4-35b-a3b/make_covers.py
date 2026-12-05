@@ -55,9 +55,9 @@ def build_wide(W, H, out_name):
     d.text((X0, 296 if W >= 1800 else 274), "开启 128K 窗口极限实测", font=F(68 if W >= 1800 else 54), fill=YELLOW, anchor="la")
     d.text((X0, 396 if W >= 1800 else 362), "Strata + MTP 飙至 85 tok/s × llama.cpp 2,440 预填充 × 显存红线", font=F(34 if W >= 1800 else 27, bold=False), fill=MUTED, anchor="la")
     cards = [
-        ("Strata+MTP 编码", "85.0", "tok/s · 14.06 GiB", GREEN),
+        ("Strata+MTP 编码", "85.0", "tok/s · 14.06 GB", GREEN),
         ("llama.cpp 预填充", "2,440", "tok/s · IQ2_XXS", BLUE),
-        ("128K 最低显存", "10.88", "GiB · 稳压 12GB", YELLOW),
+        ("128K 最低显存", "10.88", "GB · 稳压 12GB", YELLOW),
         ("Strata 工具调用", "62.6", "tok/s · 提速 4.35×", PURPLE),
     ]
     gap = 24
@@ -80,9 +80,9 @@ def build_tall(W, H, out_name):
     d.text((X0, 282), "双引擎极限实测", font=F(72), fill=YELLOW, anchor="la")
     d.text((X0, 392), "原生 1M · 开启 128K 窗口 · llama.cpp vs Strata", font=F(30, bold=False), fill=MUTED, anchor="la")
     cards = [
-        ("Strata + MTP 编码上限", "85.01 tok/s", "14.06 GiB 显存稳压 16GB 单卡", GREEN),
+        ("Strata + MTP 编码上限", "85.01 tok/s", "14.06 GB 显存稳压 16GB 单卡", GREEN),
         ("llama.cpp IQ2_XXS 预填充", "2,440 tok/s", "比 IQ1_S / IQ3_XXS 快 15.2×", BLUE),
-        ("开启 128K 窗口最低显存", "10.88 GiB", "UD-IQ1_S + q8_0 稳压 12GB 卡", YELLOW),
+        ("开启 128K 窗口最低显存", "10.88 GB", "UD-IQ1_S + q8_0 稳压 12GB 卡", YELLOW),
         ("Strata + MTP 工具调用", "62.62 tok/s", "较 llama.cpp OFF 提速 4.35×", PURPLE),
     ]
     y0, ch, gap = 490, 195, 26

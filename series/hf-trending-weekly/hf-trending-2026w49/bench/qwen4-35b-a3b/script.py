@@ -5,8 +5,8 @@ SCENES = {
         "它拥有原生 1M 上下文窗口，这次在开启 128K 上下文窗口的情况下，系统对比 llama.cpp 与 Strata 双引擎的速度上限、显存红线与 MTP 投机加速。",
     ],
     "S1_Hardware": [
-        "测试环境：NVIDIA L4 显卡，23,034 MiB 显存，Ada Lovelace 架构，300 GB 每秒带宽，72 瓦功耗墙；12 核 Intel Xeon 处理器与 52 GiB 内存，Ubuntu 24.04 LTS 与 CUDA 13.0。",
-        "我们同时实测两套引擎：现场编译的最新版 llama.cpp CUDA sm_89，以及专门针对 Qwen4 稀疏专家优化的 Strata 0.2.28。",
+        "测试环境：NVIDIA L4 24 GB 显卡，搭配 12 核 Intel Xeon 处理器与 52 GB 内存，系统为 Ubuntu 24.04 LTS 与 CUDA 13.0。",
+        "我们同时实测两套引擎：现场编译的最新版 llama.cpp，以及专门针对 Qwen4 稀疏专家优化的 Strata 0.2.28。",
         "两套方案都把 20B n-gram 词表放在主机内存查表，不挤占显卡显存，让消费级单卡得以承接 35B MoE 主干。",
     ],
     "S2_Quants": [
@@ -20,9 +20,9 @@ SCENES = {
         "在开启 128K 上下文窗口的情况下，实测 0 到 128K 深度衰减：解码从 69.04 降至 16K 的 46.98，128K 深度依然稳守每秒 29.54 token。",
     ],
     "S4_VRAM": [
-        "看开启 128K 上下文窗口时的实测显存红线：llama.cpp 下 UD-IQ1_S 配 q8 缓存仅占 10.88 GiB，稳压 12 GB 显卡。",
-        "UD-IQ2_XXS 配 q8 缓存占 12.86 GiB，挂上 2.01 GB 的 MTP 草稿头共 15.32 GiB；而 Strata Compact 配 int8 缓存和内置 MTP，总显存只要 14.06 GiB，比 llama.cpp 还省了 1.26 GiB，轻松压进 16 GB 单卡。",
-        "24 GB 显卡则可直接上 17.83 GiB 的 UD-IQ3_XXS。",
+        "看开启 128K 上下文窗口时的实测显存红线：llama.cpp 下 UD-IQ1_S 配 q8 缓存仅占 10.88 GB，稳压 12 GB 显卡。",
+        "UD-IQ2_XXS 配 q8 缓存占 12.86 GB，挂上 2.01 GB 的 MTP 草稿头共 15.32 GB；而 Strata Compact 配 int8 缓存和内置 MTP，总显存只要 14.06 GB，比 llama.cpp 还省了 1.26 GB，轻松压进 16 GB 单卡。",
+        "24 GB 显卡则可直接上 17.83 GB 的 UD-IQ3_XXS。",
     ],
     "S5_Strata_MTP": [
         "把两套引擎拉到极限上限同台对比：llama.cpp 开启 MTP n_max=3 后，工具调用从 14.38 提到 37.35 token 每秒，Python 编码从 50.1 提到 63.5。",
@@ -30,7 +30,7 @@ SCENES = {
         "质量抽检方面，工具调用精准命中 get_weather，编码手写 O(1) LRU 通过；把输出上限放宽到 2048 后，数学与中文问答也完整输出了推导和结论，避开了此前 512 预算被默认高强度思考吃光的截断坑。",
     ],
     "S6_Outro": [
-        "总结消费级选型：12 GB 显存用 llama.cpp 跑 UD-IQ1_S，10.88 GiB 稳开 128K 上下文窗口；16 GB 显卡追求极限解码速度直接上 Strata Compact 加 MTP，14.06 GiB 显存跑到 85 token 每秒。",
+        "总结消费级选型：12 GB 显存用 llama.cpp 跑 UD-IQ1_S，10.88 GB 稳开 128K 上下文窗口；16 GB 显卡追求极限解码速度直接上 Strata Compact 加 MTP，14.06 GB 显存跑到 85 token 每秒。",
         "如果需要极速长文档预填充，llama.cpp 的 UD-IQ2_XXS 依然保持 2,440 token 每秒优势；记得预留 24 GB 以上主机内存承载 n-gram 词表。本期实测到此结束。",
     ],
 }

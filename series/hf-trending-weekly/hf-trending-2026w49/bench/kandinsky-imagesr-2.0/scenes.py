@@ -112,7 +112,7 @@ class S0_Intro(Base):
         cards = VGroup(
             stat_card("1.76s", "1024² ×1 编译耗时", 3.0, 1.55, GREEN, 38, 16, "torch.compile -18%"),
             stat_card("15.61s", "2048² ×2 编译耗时", 3.0, 1.55, BLUE, 36, 16, "较 Eager 提速 18.7%"),
-            stat_card("12.40 GiB", "512 → 4K 恒定显存", 3.0, 1.55, HF, 34, 16, "单瓦片滑窗不爆卡"),
+            stat_card("12.40 GB", "512 → 4K 恒定显存", 3.0, 1.55, HF, 34, 16, "单瓦片滑窗不爆卡"),
             stat_card("0 开销", "Creativity 0/4/8", 3.0, 1.55, PURPLE, 36, 16, "改档位不降速"),
         ).arrange(RIGHT, buff=0.22).move_to(DOWN * 1.15)
         self.P(LaggedStart(*[FadeIn(c, shift=UP * 0.2) for c in cards], lag_ratio=0.14), rt=1.0)
@@ -124,15 +124,15 @@ class S1_Hardware(Base):
     def construct(self):
         self.head("硬件画像 · 零文本烘焙与开箱运行时", BLUE)
         c1 = card_rows("测试硬件与系统环境", [
-            ("GPU：NVIDIA L4（23,034 MiB，Ada sm_89，72W TDP）", HF),
-            ("CPU / 内存：12 核 Intel Xeon @ 2.20GHz · 52 GiB RAM", BLUE),
+            ("GPU：NVIDIA L4（24 GB 显存）", HF),
+            ("CPU / 内存：12 核 Intel Xeon @ 2.20GHz · 52 GB RAM", BLUE),
             ("系统：Ubuntu 24.04.4 LTS · CUDA 13.0 · PyTorch 2.14.1", TEAL),
             ("运行时：kandinsky-image-sr 1.1.1（开箱即用）", GREEN),
         ], 6.4, col=BLUE, size=16, tsize=20).move_to([-3.45, 0.8, 0])
         self.P(FadeIn(c1, shift=RIGHT * 0.18), rt=0.7)
         self.W(self.cue(1) - 0.15)
         c2 = card_rows("无提示词架构带来的显存红利", [
-            ("DiT 主干 7.39 GiB + FLUX.1 schnell VAE = 8.04 GiB 空载", PURPLE),
+            ("DiT 主干 7.39 GB + FLUX.1 schnell VAE = 8.04 GB 空载", PURPLE),
             ("零文本条件与 26 步视觉调制全部预烘焙进权重", HF),
             ("无需加载 T5 / CLIP 文本编码器，28.8 秒完成冷加载", GREEN),
         ], 6.2, col=PURPLE, size=16, tsize=20).move_to([3.55, 0.8, 0])
@@ -181,8 +181,8 @@ class S3_VRAM_Compile(Base):
         self.P(FadeIn(c_cr, shift=UP * 0.15), rt=0.6)
 
         c_vram = card_rows("消费级显存红线（全程恒定不随 4K 暴涨）", [
-            ("512² / 1024² / 2048² / 4096²：PyTorch 峰值均 11.0–11.2 GiB", GREEN),
-            ("nvidia-smi 总显存：Eager 12.40 GiB / Compiled 12.79 GiB", HF),
+            ("512² / 1024² / 2048² / 4096²：PyTorch 峰值均 11.0–11.2 GB", GREEN),
+            ("nvidia-smi 总显存：Eager 12.40 GB / Compiled 12.79 GB", HF),
             ("16 GB 消费卡：满血 BF16 + torch.compile 稳出 4K", BLUE),
             ("8–12 GB 消费卡：切官方 GGUF Q8_0 / INT8 / W4A8 ConvRot", ORANGE),
         ], 6.2, col=HF, size=16, tsize=19).move_to([3.55, 0.45, 0])
@@ -197,7 +197,7 @@ class S4_Outro(Base):
         self.P(FadeIn(t, shift=DOWN * 0.15), rt=0.6)
         cards = VGroup(
             card_rows("显存选型建议", [
-                ("16 GB+ 卡：BF16 + torch.compile（12.79 GiB）", GREEN),
+                ("16 GB+ 卡：BF16 + torch.compile（12.79 GB）", GREEN),
                 ("8–12 GB 卡：官方 GGUF Q8_0 / INT8 / W4A8", BLUE),
                 ("ComfyUI：comfy node registry-install kandinsky-imagesr", TEAL),
             ], 6.1, col=GREEN, size=16, tsize=20),
@@ -209,6 +209,6 @@ class S4_Outro(Base):
         ).arrange(RIGHT, buff=0.35).move_to(UP * 0.45)
         self.P(LaggedStart(*[FadeIn(c, shift=UP * 0.18) for c in cards], lag_ratio=0.18), rt=0.9)
         self.W(self.cue(1) - 0.15)
-        foot = chip("16 GB 卡 BF16 + torch.compile 稳出 4K（12.79 GiB）· 8–12 GB 卡选官方量化", color=HF, dot=HF, size=18).move_to(DOWN * 2.2)
+        foot = chip("16 GB 卡 BF16 + torch.compile 稳出 4K（12.79 GB）· 8–12 GB 卡选官方量化", color=HF, dot=HF, size=18).move_to(DOWN * 2.2)
         self.P(FadeIn(foot, shift=UP * 0.15), rt=0.6)
         self.finish()

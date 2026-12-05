@@ -111,7 +111,7 @@ class S0_Intro(Base):
         self.W(self.cue(1) - 0.15)
         cards = VGroup(
             stat_card("7.64", "vLLM Batch=32 页/秒", 3.0, 1.55, GREEN, 38, 16, "1,528.8 tok/s（50×）"),
-            stat_card("5.15 GiB", "BF16 单页最低显存", 3.0, 1.55, BLUE, 34, 16, "6 GB / 8 GB 卡稳跑"),
+            stat_card("5.15 GB", "BF16 单页最低显存", 3.0, 1.55, BLUE, 34, 16, "6 GB / 8 GB 卡稳跑"),
             stat_card("2.59×", "[<table>] 按需抽表", 3.0, 1.55, HF, 38, 16, "3.90s · 省 66% token"),
             stat_card("6 / 6", "DocLang 严格通过", 3.0, 1.55, TEAL, 38, 16, "表格零误差转 Markdown"),
         ).arrange(RIGHT, buff=0.22).move_to(DOWN * 1.15)
@@ -124,10 +124,10 @@ class S1_Hardware(Base):
     def construct(self):
         self.head("硬件画像 · 依赖要求与关键解码坑", BLUE)
         c1 = card_rows("测试硬件与系统环境", [
-            ("GPU：NVIDIA L4（23,034 MiB，Ada sm_89，72W TDP）", HF),
-            ("CPU / 内存：12 核 Intel Xeon @ 2.20GHz · 52 GiB RAM", BLUE),
+            ("GPU：NVIDIA L4（24 GB 显存）", HF),
+            ("CPU / 内存：12 核 Intel Xeon @ 2.20GHz · 52 GB RAM", BLUE),
             ("系统：Ubuntu 24.04.4 LTS · CUDA 13.0 · PyTorch 2.14.1", TEAL),
-            ("空载显存：5.13 GiB（5,248 MiB，BF16 完整权重）", GREEN),
+            ("空载显存：5.13 GB（BF16 完整权重）", GREEN),
         ], 6.4, col=BLUE, size=16, tsize=20).move_to([-3.45, 0.8, 0])
         self.P(FadeIn(c1, shift=RIGHT * 0.18), rt=0.7)
         self.W(self.cue(2) - 0.15)
@@ -217,7 +217,7 @@ class S4_Quality_Outro(Base):
         ], 6.2, col=ORANGE, size=16, tsize=19).move_to([3.55, 0.95, 0])
         self.P(FadeIn(c2, shift=LEFT * 0.2), rt=0.7)
         self.W(self.cue(1) - 0.15)
-        foot = chip("6–8 GB 卡选 Transformers (5.15 GiB) · 16 GB+ 批量转 PDF 选 vLLM (7.64 页/秒)", color=HF, dot=HF, size=18).move_to([0, -2.35, 0])
+        foot = chip("6–8 GB 卡选 Transformers (5.15 GB) · 16 GB+ 批量转 PDF 选 vLLM (7.64 页/秒)", color=HF, dot=HF, size=18).move_to([0, -2.35, 0])
         fit(foot, 13.0)
         self.P(FadeIn(foot, shift=UP * 0.15), rt=0.6)
         self.finish()

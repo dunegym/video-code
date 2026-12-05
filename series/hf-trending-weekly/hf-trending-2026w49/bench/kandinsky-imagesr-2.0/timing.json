@@ -36,79 +36,68 @@
   ]
  },
  "S1_Hardware": {
-  "total": 36.43,
+  "total": 30.91,
   "cues": [
    {
-    "text": "测试环境：NVIDIA L4 显卡，23,034 MiB 显存，Ada Lovelace 架构，72 瓦功耗墙；12 核 Intel Xeon 处理器配 52 GiB 内存，Ubuntu 24.04 LTS 与 CUDA 13.0。",
+    "text": "测试环境：NVIDIA L4 24 GB 显卡，搭配 12 核 Intel Xeon 处理器与 52 GB 内存，系统为 Ubuntu 24.04 LTS 与 CUDA 13.0。",
     "start": 0.25,
-    "end": 15.97
+    "end": 11.12
    },
    {
-    "text": "安装官方 kandinsky-image-sr 1.1.1 运行时即可开箱推理，BF16 主干加 FLUX.1 schnell VAE 加载耗时 28.8 秒，静默显存 8.04 GiB。",
-    "start": 16.35,
-    "end": 29.22
+    "text": "安装官方 kandinsky-image-sr 1.1.1 运行时即可开箱推理，BF16 主干加 FLUX.1 schnell VAE 加载耗时 28.8 秒，静默显存 8.04 GB。",
+    "start": 11.5,
+    "end": 23.7
    },
    {
     "text": "零文本条件和 26 步视觉调制全部提前烘焙进权重里，无需加载大体积文本编码器。",
-    "start": 29.6,
-    "end": 35.78
+    "start": 24.08,
+    "end": 30.26
    }
   ],
   "subs": [
    {
-    "text": "测试环境：NVIDIA L4 显卡",
+    "text": "测试环境：NVIDIA L4 24 GB 显卡",
     "start": 0.25,
-    "end": 2.812
+    "end": 3.232
    },
    {
-    "text": "23,034 MiB 显存，Ada Lovelace 架构",
-    "start": 2.812,
-    "end": 6.753
+    "text": "搭配 12 核 Intel Xeon 处理器与 52 GB 内存",
+    "start": 3.232,
+    "end": 7.282
    },
    {
-    "text": "72 瓦功耗墙",
-    "start": 6.753,
-    "end": 8.232
-   },
-   {
-    "text": "12 核 Intel Xeon 处理器配 52 GiB 内存",
-    "start": 8.232,
-    "end": 12.463
-   },
-   {
-    "text": "Ubuntu 24.04 LTS 与 CUDA 13.0",
-    "start": 12.463,
-    "end": 16.35
+    "text": "系统为 Ubuntu 24.04 LTS 与 CUDA 13.0",
+    "start": 7.282,
+    "end": 11.5
    },
    {
     "text": "安装官方 kandinsky-image-sr 1.1.1 运行时即可开箱推理",
-    "start": 16.35,
-    "end": 21.783
+    "start": 11.5,
+    "end": 17.093
    },
    {
     "text": "BF16 主干加 FLUX.1 schnell VAE 加载耗时 28.8 秒",
-    "start": 21.783,
-    "end": 26.903
+    "start": 17.093,
+    "end": 21.593
    },
    {
-    "text": "静默显存 8.04 GiB",
-    "start": 26.903,
-    "end": 29.6
+    "text": "静默显存 8.04 GB",
+    "start": 21.593,
+    "end": 24.08
    },
    {
     "text": "零文本条件和 26 步视觉调制全部提前烘焙进权重里",
-    "start": 29.6,
-    "end": 33.593
+    "start": 24.08,
+    "end": 28.072
    },
    {
     "text": "无需加载大体积文本编码器",
-    "start": 33.593,
-    "end": 35.78
+    "start": 28.072,
+    "end": 30.26
    }
   ],
   "tones": [
-   "GiB/G i B",
-   "MiB/M i B"
+   "GB/G B"
   ]
  },
  "S2_Scale_Latency": {
@@ -197,167 +186,165 @@
   ]
  },
  "S3_VRAM_Compile": {
-  "total": 48.54,
+  "total": 49.32,
   "cues": [
    {
-    "text": "也正因为逐块滑窗，从 512 输出拉到 4096 4K 输出，PyTorch 峰值显存始终锁在 11.0 到 11.2 GiB，nvidia-smi 总显存全程固定在 12.40 GiB。",
+    "text": "也正因为逐块滑窗，从 512 输出拉到 4096 4K 输出，PyTorch 峰值显存始终锁在 11.0 到 11.2 GB，nvidia-smi 总显存全程固定在 12.40 GB。",
     "start": 0.25,
-    "end": 13.58
+    "end": 13.95
    },
    {
-    "text": "这个数字只比 12 GB 显卡多出 0.4 GiB，所以 16 GB 消费卡可满血跑 BF16 4K 超分；8 到 12 GB 显卡则建议切官方 GGUF Q8_0、INT8 或 W4A8 ConvRot 量化版。",
-    "start": 13.96,
-    "end": 27.8
+    "text": "这个数字只比 12 GB 显卡多出 0.4 GB，所以 16 GB 消费卡可满血跑 BF16 4K 超分；8 到 12 GB 显卡则建议切官方 GGUF Q8_0、INT8 或 W4A8 ConvRot 量化版。",
+    "start": 14.33,
+    "end": 29.12
    },
    {
-    "text": "调优方面，创造力滑块在 0、4、8 三档间切换耗时均为 2.12 到 2.18 秒，零额外开销；给 DiT 主干开启 torch.compile 后，1024 1 倍降至 1.76 秒，2 倍降至 15.61 秒，提速近 19%，仅多占 0.39 GiB 显存。",
-    "start": 28.18,
-    "end": 47.89
+    "text": "调优方面，创造力滑块在 0、4、8 三档间切换耗时均为 2.12 到 2.18 秒，零额外开销；给 DiT 主干开启 torch.compile 后，1024 1 倍降至 1.76 秒，2 倍降至 15.61 秒，提速近 19%，仅多占 0.39 GB 显存。",
+    "start": 29.5,
+    "end": 48.67
    }
   ],
   "subs": [
    {
     "text": "也正因为逐块滑窗",
     "start": 0.25,
-    "end": 1.782
+    "end": 2.152
    },
    {
     "text": "从 512 输出拉到 4096 4K 输出",
-    "start": 1.782,
-    "end": 5.053
+    "start": 2.152,
+    "end": 5.412
    },
    {
-    "text": "PyTorch 峰值显存始终锁在 11.0 到 11.2 GiB",
-    "start": 5.053,
-    "end": 9.553
+    "text": "PyTorch 峰值显存始终锁在 11.0 到 11.2 GB",
+    "start": 5.412,
+    "end": 9.852
    },
    {
-    "text": "nvidia-smi 总显存全程固定在 12.40 GiB",
-    "start": 9.553,
-    "end": 13.96
+    "text": "nvidia-smi 总显存全程固定在 12.40 GB",
+    "start": 9.852,
+    "end": 14.33
    },
    {
-    "text": "这个数字只比 12 GB 显卡多出 0.4 GiB",
-    "start": 13.96,
-    "end": 17.352
+    "text": "这个数字只比 12 GB 显卡多出 0.4 GB",
+    "start": 14.33,
+    "end": 17.843
    },
    {
     "text": "所以 16 GB 消费卡可满血跑 BF16 4K 超分",
-    "start": 17.352,
-    "end": 21.233
+    "start": 17.843,
+    "end": 22.102
    },
    {
     "text": "8 到 12 GB 显卡则建议切官方 GGUF Q8_0、",
-    "start": 21.233,
-    "end": 24.983
+    "start": 22.102,
+    "end": 26.023
    },
    {
     "text": "INT8 或 W4A8 ConvRot 量化版",
-    "start": 24.983,
-    "end": 28.18
+    "start": 26.023,
+    "end": 29.5
    },
    {
     "text": "调优方面",
-    "start": 28.18,
-    "end": 28.922
+    "start": 29.5,
+    "end": 30.282
    },
    {
     "text": "创造力滑块在 0、4、8 三档间切换耗时均为 2.12 到 2.18 秒",
-    "start": 28.922,
-    "end": 34.992
+    "start": 30.282,
+    "end": 36.482
    },
    {
     "text": "零额外开销",
-    "start": 34.992,
-    "end": 36.263
+    "start": 36.482,
+    "end": 37.262
    },
    {
     "text": "给 DiT 主干开启 torch.compile 后",
-    "start": 36.263,
-    "end": 39.703
+    "start": 37.262,
+    "end": 40.932
    },
    {
     "text": "1024 1 倍降至 1.76 秒",
-    "start": 39.703,
-    "end": 42.023
+    "start": 40.932,
+    "end": 43.312
    },
    {
     "text": "2 倍降至 15.61 秒，提速近 19%",
-    "start": 42.023,
-    "end": 45.642
+    "start": 43.312,
+    "end": 46.532
    },
    {
-    "text": "仅多占 0.39 GiB 显存",
-    "start": 45.642,
-    "end": 47.89
+    "text": "仅多占 0.39 GB 显存",
+    "start": 46.532,
+    "end": 48.67
    }
   ],
   "tones": [
    "GB/G B",
-   "GiB/G i B",
    "超分/(chao1)(fen1)",
    "量化/(liang4)(hua4)"
   ]
  },
  "S4_Outro": {
-  "total": 22.69,
+  "total": 22.04,
   "cues": [
    {
-    "text": "总结配置：16 GB 显卡用 BF16 加 torch.compile，2K 放大 15.6 秒、4K 稳在 12.8 GiB；8 到 12 GB 显卡选官方量化包或 ComfyUI 节点。",
+    "text": "总结配置：16 GB 显卡用 BF16 加 torch.compile，2K 放大 15.6 秒、4K 稳在 12.8 GB；8 到 12 GB 显卡选官方量化包或 ComfyUI 节点。",
     "start": 0.25,
-    "end": 12.76
+    "end": 12.11
    },
    {
     "text": "创造力参数记住口诀：文字与编号图用 0 到 2 档保真，人像与风景用 4 到 6 档补纹理。本期实测到此结束。",
-    "start": 13.14,
-    "end": 22.04
+    "start": 12.49,
+    "end": 21.39
    }
   ],
   "subs": [
    {
     "text": "总结配置",
     "start": 0.25,
-    "end": 1.203
+    "end": 1.163
    },
    {
     "text": "16 GB 显卡用 BF16 加 torch.compile",
-    "start": 1.203,
-    "end": 4.812
+    "start": 1.163,
+    "end": 4.643
    },
    {
-    "text": "2K 放大 15.6 秒、4K 稳在 12.8 GiB",
-    "start": 4.812,
-    "end": 8.562
+    "text": "2K 放大 15.6 秒、4K 稳在 12.8 GB",
+    "start": 4.643,
+    "end": 8.152
    },
    {
     "text": "8 到 12 GB 显卡选官方量化包或 ComfyUI 节点",
-    "start": 8.562,
-    "end": 13.14
+    "start": 8.152,
+    "end": 12.49
    },
    {
     "text": "创造力参数记住口诀",
-    "start": 13.14,
-    "end": 14.933
+    "start": 12.49,
+    "end": 14.283
    },
    {
     "text": "文字与编号图用 0 到 2 档保真",
-    "start": 14.933,
-    "end": 17.683
+    "start": 14.283,
+    "end": 17.032
    },
    {
     "text": "人像与风景用 4 到 6 档补纹理",
-    "start": 17.683,
-    "end": 20.422
+    "start": 17.032,
+    "end": 19.773
    },
    {
     "text": "本期实测到此结束",
-    "start": 20.422,
-    "end": 22.04
+    "start": 19.773,
+    "end": 21.39
    }
   ],
   "tones": [
    "GB/G B",
-   "GiB/G i B",
    "量化/(liang4)(hua4)"
   ]
  }

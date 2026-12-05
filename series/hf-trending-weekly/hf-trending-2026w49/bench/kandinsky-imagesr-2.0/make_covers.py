@@ -57,7 +57,7 @@ def build_wide(W, H, out_name):
     cards = [
         ("1024² ×1 增强", "1.76s", "编译提速 -18%", GREEN),
         ("2048² ×2 放大", "15.6s", "编译提速 -18.7%", BLUE),
-        ("4K 恒定总显存", "12.40", "GiB · 全程不爆卡", YELLOW),
+        ("4K 恒定总显存", "12.40", "GB · 全程不爆卡", YELLOW),
         ("创造力 0/4/8", "+0.0s", "改档位零额外开销", PURPLE),
     ]
     gap = 24
@@ -80,7 +80,7 @@ def build_tall(W, H, out_name):
     d.text((X0, 282), "ImageSR 2.0 实测", font=F(72), fill=YELLOW, anchor="la")
     d.text((X0, 392), "8.13 GB · 无提示词扩散超分 · MIT 开源", font=F(32, bold=False), fill=MUTED, anchor="la")
     cards = [
-        ("512→4K 全程恒定显存", "12.40 GiB", "单瓦片滑窗 · 16GB 卡稳出 4K", YELLOW),
+        ("512→4K 全程恒定显存", "12.40 GB", "单瓦片滑窗 · 16GB 卡稳出 4K", YELLOW),
         ("1024² ×1 增强耗时", "1.76 秒", "torch.compile 提速 18%", GREEN),
         ("1024→2048 ×2 放大", "15.61 秒", "编译前 19.19s → 提速 18.7%", BLUE),
         ("1024→4096 ×4 超分", "53.99 秒", "72W 显卡零 OOM 完成 4K", PURPLE),

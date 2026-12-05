@@ -110,9 +110,9 @@ class S0_Intro(Base):
         self.P(FadeIn(top, shift=UP * 0.2), FadeIn(date), rt=0.8)
         self.W(self.cue(1) - 0.15)
         cards = VGroup(
-            stat_card("85.0", "Strata+MTP 编码 tok/s", 3.0, 1.55, GREEN, 38, 16, "14.06 GiB 稳压 16GB"),
+            stat_card("85.0", "Strata+MTP 编码 tok/s", 3.0, 1.55, GREEN, 38, 16, "14.06 GB 稳压 16GB"),
             stat_card("2,440", "llama.cpp 预填充 tok/s", 3.0, 1.55, BLUE, 36, 16, "UD-IQ2_XXS 高速内核"),
-            stat_card("10.88 GiB", "128K 窗口最低显存", 3.0, 1.55, HF, 34, 16, "UD-IQ1_S 稳压 12GB"),
+            stat_card("10.88 GB", "128K 窗口最低显存", 3.0, 1.55, HF, 34, 16, "UD-IQ1_S 稳压 12GB"),
             stat_card("62.6", "Strata+MTP 工具调用", 3.0, 1.55, PURPLE, 38, 16, "较 llama.cpp 提速 4.35×"),
         ).arrange(RIGHT, buff=0.22).move_to(DOWN * 1.15)
         self.P(LaggedStart(*[FadeIn(c, shift=UP * 0.2) for c in cards], lag_ratio=0.14), rt=1.0)
@@ -124,10 +124,10 @@ class S1_Hardware(Base):
     def construct(self):
         self.head("硬件画像 · 双引擎与内存卸载架构", BLUE)
         c1 = card_rows("测试硬件与系统环境", [
-            ("GPU：NVIDIA L4（23,034 MiB，Ada sm_89，300 GB/s，72W TDP）", HF),
-            ("CPU / 内存：12 核 Intel Xeon @ 2.20GHz · 52 GiB RAM", BLUE),
+            ("GPU：NVIDIA L4（24 GB 显存）", HF),
+            ("CPU / 内存：12 核 Intel Xeon @ 2.20GHz · 52 GB RAM", BLUE),
             ("系统：Ubuntu 24.04.4 LTS · Linux 6.6 · CUDA 13.0", TEAL),
-            ("对比引擎：llama.cpp 1.1.1-dev (0a06981) vs Strata 0.2.28", GREEN),
+            ("对比引擎：llama.cpp vs Strata 0.2.28", GREEN),
         ], 6.4, col=BLUE, size=16, tsize=20).move_to([-3.45, 0.85, 0])
         self.P(FadeIn(c1, shift=RIGHT * 0.18), rt=0.7)
         self.W(self.cue(2) - 0.15)
@@ -204,7 +204,7 @@ class S4_VRAM(Base):
     key = "S4_VRAM"
     def construct(self):
         self.head("开启 128K 上下文窗口 · 实测显存红线（nvidia-smi）", HF)
-        t = T("各引擎/量化开启 128K（131,072）窗口总显存（GiB）", 20, FG, weight=BOLD).move_to([0, 2.55, 0])
+        t = T("各引擎/量化开启 128K（131,072）窗口总显存（GB）", 20, FG, weight=BOLD).move_to([0, 2.55, 0])
         bars = hbars([
             ("llama.cpp UD-IQ1_S · q8（12GB 稳过）", 10.88, GREEN),
             ("llama.cpp UD-IQ2_XXS · q4（12GB 边缘）", 12.07, ORANGE),
@@ -212,10 +212,10 @@ class S4_VRAM(Base):
             ("Strata Compact · int8 + MTP（16GB 首选）", 14.06, HF),
             ("llama.cpp UD-IQ2_XXS · q8 + MTP", 15.32, TEAL),
             ("llama.cpp UD-IQ3_XXS · q8（24GB 档）", 17.83, PURPLE),
-        ], 20.0, bw=5.4, lw=5.0, size=17, h=0.35, gap=0.18, fmt="{:.2f} GiB").move_to([0.2, 0.35, 0])
+        ], 20.0, bw=5.4, lw=5.0, size=17, h=0.35, gap=0.18, fmt="{:.2f} GB").move_to([0.2, 0.35, 0])
         self.P(FadeIn(t), grow(bars), rt=1.1)
         self.W(self.cue(1) - 0.15)
-        foot = chip("Strata Compact + MTP 仅 14.06 GiB，比 llama.cpp + MTP (15.32 GiB) 还省 1.26 GiB", color=HF, dot=HF, size=17).move_to([0, -2.55, 0])
+        foot = chip("Strata Compact + MTP 仅 14.06 GB，比 llama.cpp + MTP (15.32 GB) 还省 1.26 GB", color=HF, dot=HF, size=17).move_to([0, -2.55, 0])
         fit(foot, 13.0)
         self.P(FadeIn(foot, shift=UP * 0.15), rt=0.6)
         self.finish()
@@ -262,17 +262,17 @@ class S6_Outro(Base):
             card_rows("12 GB 显卡", [
                 ("引擎：llama.cpp UD-IQ1_S", BLUE),
                 ("128K 窗口 + q8_0 缓存", FG),
-                ("实测显存：10.88 GiB", GREEN),
+                ("实测显存：10.88 GB", GREEN),
             ], 4.1, col=BLUE, size=16, tsize=20),
             card_rows("16 GB 显卡极限解码（首选）", [
                 ("引擎：Strata Compact + MTP", HF),
                 ("128K 窗口 + int8 KV", FG),
-                ("14.06 GiB · 编码 85.0 tok/s", GREEN),
+                ("14.06 GB · 编码 85.0 tok/s", GREEN),
             ], 4.3, col=HF, size=16, tsize=20),
             card_rows("16 GB 极速预填充", [
                 ("引擎：llama.cpp UD-IQ2_XXS", TEAL),
                 ("128K 窗口 + MTP Q8_0", FG),
-                ("15.32 GiB · 预填充 2,440", GREEN),
+                ("15.32 GB · 预填充 2,440", GREEN),
             ], 4.1, col=TEAL, size=16, tsize=20),
         ).arrange(RIGHT, buff=0.22).move_to(UP * 0.55)
         self.P(LaggedStart(*[FadeIn(c, shift=UP * 0.18) for c in cards], lag_ratio=0.15), rt=0.95)

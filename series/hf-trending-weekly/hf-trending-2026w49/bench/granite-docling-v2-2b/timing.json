@@ -40,74 +40,63 @@
   ]
  },
  "S1_Hardware": {
-  "total": 31.95,
+  "total": 27.8,
   "cues": [
    {
-    "text": "测试环境：NVIDIA L4 显卡，23,034 MiB 显存，Ada Lovelace 架构，72 瓦功耗墙；12 核 Intel Xeon 处理器配 52 GiB 内存，Ubuntu 24.04 LTS 与 CUDA 13.0。",
+    "text": "测试环境：NVIDIA L4 24 GB 显卡，搭配 12 核 Intel Xeon 处理器与 52 GB 内存，系统为 Ubuntu 24.04 LTS 与 CUDA 13.0。",
     "start": 0.25,
-    "end": 16.42
+    "end": 12.47
    },
    {
-    "text": "部署依赖 Transformers 5.23 以上与 docling-core，BF16 空载显存只有 5.13 GiB。",
-    "start": 16.8,
-    "end": 23.3
+    "text": "部署依赖 Transformers 5.23 以上与 docling-core，BF16 空载显存只有 5.13 GB。",
+    "start": 12.85,
+    "end": 19.15
    },
    {
     "text": "解码时务必显式传入 skip_special_tokens 等于 False，否则 DocLang 的结构标签和 512 网格坐标会被全部洗掉。",
-    "start": 23.68,
-    "end": 31.3
+    "start": 19.53,
+    "end": 27.15
    }
   ],
   "subs": [
    {
-    "text": "测试环境：NVIDIA L4 显卡",
+    "text": "测试环境：NVIDIA L4 24 GB 显卡",
     "start": 0.25,
-    "end": 2.893
+    "end": 3.752
    },
    {
-    "text": "23,034 MiB 显存，Ada Lovelace 架构",
-    "start": 2.893,
-    "end": 6.782
+    "text": "搭配 12 核 Intel Xeon 处理器与 52 GB 内存",
+    "start": 3.752,
+    "end": 8.093
    },
    {
-    "text": "72 瓦功耗墙",
-    "start": 6.782,
-    "end": 8.312
-   },
-   {
-    "text": "12 核 Intel Xeon 处理器配 52 GiB 内存",
-    "start": 8.312,
-    "end": 12.863
-   },
-   {
-    "text": "Ubuntu 24.04 LTS 与 CUDA 13.0",
-    "start": 12.863,
-    "end": 16.8
+    "text": "系统为 Ubuntu 24.04 LTS 与 CUDA 13.0",
+    "start": 8.093,
+    "end": 12.85
    },
    {
     "text": "部署依赖 Transformers 5.23 以上与 docling-core",
-    "start": 16.8,
-    "end": 20.962
+    "start": 12.85,
+    "end": 16.953
    },
    {
-    "text": "BF16 空载显存只有 5.13 GiB",
-    "start": 20.962,
-    "end": 23.68
+    "text": "BF16 空载显存只有 5.13 GB",
+    "start": 16.953,
+    "end": 19.53
    },
    {
     "text": "解码时务必显式传入 skip_special_tokens 等于 False",
-    "start": 23.68,
-    "end": 27.532
+    "start": 19.53,
+    "end": 23.383
    },
    {
     "text": "否则 DocLang 的结构标签和 512 网格坐标会被全部洗掉",
-    "start": 27.532,
-    "end": 31.3
+    "start": 23.383,
+    "end": 27.15
    }
   ],
   "tones": [
-   "GiB/G i B",
-   "MiB/M i B",
+   "GB/G B",
    "只有/(zhi3)(you3)"
   ]
  },
@@ -190,92 +179,92 @@
   "tones": []
  },
  "S3_Batch_vLLM": {
-  "total": 45.1,
+  "total": 45.91,
   "cues": [
    {
-    "text": "看引擎与批处理的极限吞吐：Transformers 下单页占 5.15 GiB，4 页并发仅涨到 5.31 GiB，吞吐从每秒 0.15 页提到 0.52 页、总速率 102.8 token 每秒。",
+    "text": "看引擎与批处理的极限吞吐：Transformers 下单页占 5.15 GB，4 页并发仅涨到 5.31 GB，吞吐从每秒 0.15 页提到 0.52 页、总速率 102.8 token 每秒。",
     "start": 0.25,
-    "end": 13.59
+    "end": 14.4
    },
    {
     "text": "换上 vLLM 引擎后吞吐彻底释放：单页就达到每秒 0.33 页、66.8 token 每秒；8 页并发跃升到每秒 2.45 页；32 页并发更是冲上每秒 7.64 页、总解码 1,528.8 token 每秒，比 Transformers 单页暴涨 50 倍。",
-    "start": 13.97,
-    "end": 33.24
+    "start": 14.78,
+    "end": 34.05
    },
    {
     "text": "实测也验证了一个细节：PyPI 稳定版 vLLM 暂未合并 MTP 投机接口，开启 MTP 需按官方说明安装 vLLM nightly 预发布版。",
-    "start": 33.62,
-    "end": 44.45
+    "start": 34.43,
+    "end": 45.26
    }
   ],
   "subs": [
    {
     "text": "看引擎与批处理的极限吞吐",
     "start": 0.25,
-    "end": 2.643
+    "end": 2.812
    },
    {
-    "text": "Transformers 下单页占 5.15 GiB",
-    "start": 2.643,
-    "end": 5.713
+    "text": "Transformers 下单页占 5.15 GB",
+    "start": 2.812,
+    "end": 6.122
    },
    {
-    "text": "4 页并发仅涨到 5.31 GiB",
-    "start": 5.713,
-    "end": 7.843
+    "text": "4 页并发仅涨到 5.31 GB",
+    "start": 6.122,
+    "end": 8.543
    },
    {
     "text": "吞吐从每秒 0.15 页提到 0.52 页、总速率 102.8 token 每秒",
-    "start": 7.843,
-    "end": 13.97
+    "start": 8.543,
+    "end": 14.78
    },
    {
     "text": "换上 vLLM 引擎后吞吐彻底释放",
-    "start": 13.97,
-    "end": 17.073
+    "start": 14.78,
+    "end": 17.883
    },
    {
     "text": "单页就达到每秒 0.33 页、66.8 token 每秒",
-    "start": 17.073,
-    "end": 21.172
+    "start": 17.883,
+    "end": 21.983
    },
    {
     "text": "8 页并发跃升到每秒 2.45 页",
-    "start": 21.172,
-    "end": 23.992
+    "start": 21.983,
+    "end": 24.803
    },
    {
     "text": "32 页并发更是冲上每秒 7.64 页、总解码 1,528.8 token 每秒",
-    "start": 23.992,
-    "end": 29.753
+    "start": 24.803,
+    "end": 30.562
    },
    {
     "text": "比 Transformers 单页暴涨 50 倍",
-    "start": 29.753,
-    "end": 33.62
+    "start": 30.562,
+    "end": 34.43
    },
    {
     "text": "实测也验证了一个细节",
-    "start": 33.62,
-    "end": 35.303
+    "start": 34.43,
+    "end": 36.112
    },
    {
     "text": "PyPI 稳定版 vLLM 暂未合并 MTP 投机接口",
-    "start": 35.303,
-    "end": 39.633
+    "start": 36.112,
+    "end": 40.443
    },
    {
     "text": "开启 MTP 需按官方说明安装 vLLM nightly 预发布版",
-    "start": 39.633,
-    "end": 44.45
+    "start": 40.443,
+    "end": 45.26
    }
   ],
   "tones": [
-   "GiB/G i B"
+   "GB/G B"
   ]
  },
  "S4_Quality_Outro": {
-  "total": 30.04,
+  "total": 30.85,
   "cues": [
    {
     "text": "质量抽检方面，6 组输出全部通过 docling-core 无损转成 Markdown，财务表格的营收与同比增长率 100% 精准；同时记录了两处小瑕疵：代码页漏掉一处小数点，纯文本模式多补了一个 s。",
@@ -283,9 +272,9 @@
     "end": 15.78
    },
    {
-    "text": "选型建议很清晰：6 到 8 GB 显卡用 Transformers 跑 5.15 GiB 轻量部署；16 GB 以上显卡批量转 PDF 直接上 vLLM，轻松跑到每秒 7.6 页。本期实测到此结束。",
+    "text": "选型建议很清晰：6 到 8 GB 显卡用 Transformers 跑 5.15 GB 轻量部署；16 GB 以上显卡批量转 PDF 直接上 vLLM，轻松跑到每秒 7.6 页。本期实测到此结束。",
     "start": 16.16,
-    "end": 29.39
+    "end": 30.2
    }
   ],
   "subs": [
@@ -317,27 +306,26 @@
    {
     "text": "选型建议很清晰",
     "start": 16.16,
-    "end": 17.532
+    "end": 17.672
    },
    {
-    "text": "6 到 8 GB 显卡用 Transformers 跑 5.15 GiB 轻量部署",
-    "start": 17.532,
-    "end": 21.852
+    "text": "6 到 8 GB 显卡用 Transformers 跑 5.15 GB 轻量部署",
+    "start": 17.672,
+    "end": 22.293
    },
    {
     "text": "16 GB 以上显卡批量转 PDF 直接上 vLLM",
-    "start": 21.852,
-    "end": 25.812
+    "start": 22.293,
+    "end": 26.483
    },
    {
     "text": "轻松跑到每秒 7.6 页。本期实测到此结束",
-    "start": 25.812,
-    "end": 29.39
+    "start": 26.483,
+    "end": 30.2
    }
   ],
   "tones": [
-   "GB/G B",
-   "GiB/G i B"
+   "GB/G B"
   ]
  }
 }

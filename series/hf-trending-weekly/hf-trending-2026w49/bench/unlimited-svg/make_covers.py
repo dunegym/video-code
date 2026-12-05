@@ -55,8 +55,8 @@ def build_wide(W, H, out_name):
     d.text((X0, 296 if W >= 1800 else 274), "8GB 能跑 2048 图转矢量？", font=F(68 if W >= 1800 else 54), fill=YELLOW, anchor="la")
     d.text((X0, 396 if W >= 1800 else 362), "0.5B 激活 MoE × 1024/2048 显存红线 × 三类图像与温度全实测", font=F(34 if W >= 1800 else 27, bold=False), fill=MUTED, anchor="la")
     cards = [
-        ("1024² 实测峰值", "7.20", "GiB · 8GB 显卡稳跑", GREEN),
-        ("2048² 实测峰值", "13.38", "GiB · 需 16GB 显存", YELLOW),
+        ("1024² 实测峰值", "7.20", "GB · 8GB 显卡稳跑", GREEN),
+        ("2048² 实测峰值", "13.38", "GB · 需 16GB 显存", YELLOW),
         ("BF16 解码速率", "24.3", "tok/s · 10 秒出图表", TEAL),
         ("XML 严格校验", "100%", "6/6 组有效可编辑", BLUE),
     ]
@@ -80,8 +80,8 @@ def build_tall(W, H, out_name):
     d.text((X0, 282), "图转矢量显存实测", font=F(72), fill=YELLOW, anchor="la")
     d.text((X0, 392), "6.69 GB · 0.5B 激活 MoE · MIT 开源", font=F(32, bold=False), fill=MUTED, anchor="la")
     cards = [
-        ("1024×1024 峰值显存", "7.20 GiB", "8GB 消费级显卡可离线部署", GREEN),
-        ("2048×2048 官方默认", "13.38 GiB", "越过 12GB 红线 · 需 16GB 卡", YELLOW),
+        ("1024×1024 峰值显存", "7.20 GB", "8GB 消费级显卡可离线部署", GREEN),
+        ("2048×2048 官方默认", "13.38 GB", "越过 12GB 红线 · 需 16GB 卡", YELLOW),
         ("图表 / 风景出图耗时", "~10.0 秒", "23–24.3 tok/s 稳定解码", TEAL),
         ("架构图 2048 vs 1024", "快 1.79×", "498 vs 730 tokens 更精炼", BLUE),
     ]
