@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
-"""Qwen4-35B-A3B 实测三尺寸封面生成器（16:9 / 4:3 / 3:4）。"""
-import os
+"""Qwen4-35B-A3B 实测三尺寸封面生成器（含 Strata+MTP 上限与 128K 窗口口径）。"""
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 BG, PANEL, BORDER = "#0D1117", "#161B22", "#30363D"
@@ -40,8 +39,7 @@ def paste_av(img, d, path, x, y, size, r=28):
 def draw_pill(d, x, y, text, sz, outline=YELLOW, fg=YELLOW):
     f = F(sz)
     b = d.textbbox((0, 0), text, font=f)
-    w = b[2] - b[0]
-    h = round(sz * 1.9)
+    w, h = b[2] - b[0], round(sz * 1.9)
     d.rounded_rectangle((x, y, x + w + round(sz * 1.7), y + h), radius=h // 2, fill=PANEL, outline=outline, width=3)
     d.text((x + round(sz * 0.85), y + h // 2), text, font=f, fill=fg, anchor="lm")
     return w + round(sz * 1.7)
@@ -50,28 +48,26 @@ def build_wide(W, H, out_name):
     img, d = make_canvas(W, H)
     X0 = 96 if W >= 1800 else 72
     pw = draw_pill(d, X0, 66, "2026-12-05 · NVIDIA L4 实测", 32, YELLOW, YELLOW)
-    draw_pill(d, X0 + pw + 22, 66, "HF 本周热榜 #1", 32, BLUE, BLUE)
+    draw_pill(d, X0 + pw + 22, 66, "llama.cpp vs Strata", 32, BLUE, BLUE)
     av_sz = 180 if W >= 1800 else 150
     paste_av(img, d, AV, W - X0 - av_sz, 72, av_sz, 32)
     d.text((X0, 166), "Qwen4-35B-A3B", font=F(108 if W >= 1800 else 86), fill=FG, anchor="la")
-    d.text((X0, 296 if W >= 1800 else 274), "12–16GB 显卡跑满 128K 实测", font=F(68 if W >= 1800 else 54), fill=YELLOW, anchor="la")
-    d.text((X0, 396 if W >= 1800 else 362), "三档量化内核坑 × 128K 混合注意衰减 × 显存红线 × MTP 投机解码", font=F(34 if W >= 1800 else 27, bold=False), fill=MUTED, anchor="la")
-
+    d.text((X0, 296 if W >= 1800 else 274), "开启 128K 窗口极限实测", font=F(68 if W >= 1800 else 54), fill=YELLOW, anchor="la")
+    d.text((X0, 396 if W >= 1800 else 362), "Strata + MTP 飙至 85 tok/s × llama.cpp 2,440 预填充 × 显存红线", font=F(34 if W >= 1800 else 27, bold=False), fill=MUTED, anchor="la")
     cards = [
-        ("IQ2_XXS 峰值解码", "71.2", "tok/s · 预填充 2,440", GREEN),
-        ("128K + MTP 显存", "15.32", "GiB · 稳压 16GB 单卡", YELLOW),
-        ("满载 128K 解码", "29.5", "tok/s · 混合注意流畅", BLUE),
-        ("MTP 工具调用", "2.60×", "提速 · 12GB 压进 10.9G", PURPLE),
+        ("Strata+MTP 编码", "85.0", "tok/s · 14.06 GiB", GREEN),
+        ("llama.cpp 预填充", "2,440", "tok/s · IQ2_XXS", BLUE),
+        ("128K 最低显存", "10.88", "GiB · 稳压 12GB", YELLOW),
+        ("Strata 工具调用", "62.6", "tok/s · 提速 4.35×", PURPLE),
     ]
     gap = 24
     cw = (W - 2 * X0 - 3 * gap) // 4
-    ch = 290
-    y0 = H - ch - 90
+    ch, y0 = 290, H - 380
     for i, (lab, val, sub, acc) in enumerate(cards):
         cx = X0 + i * (cw + gap)
         d.rounded_rectangle((cx, y0, cx + cw, y0 + ch), radius=22, fill=PANEL, outline=acc, width=4)
         d.text((cx + 24, y0 + 28), lab, font=F(26 if W >= 1800 else 22, bold=False), fill=MUTED, anchor="la")
-        d.text((cx + 24, y0 + 96), val, font=F(74 if W >= 1800 else 60, mono=True), fill=acc, anchor="la")
+        d.text((cx + 24, y0 + 96), val, font=F(72 if W >= 1800 else 58, mono=True), fill=acc, anchor="la")
         d.text((cx + 24, y0 + ch - 30), sub, font=F(24 if W >= 1800 else 20, bold=False), fill=FG, anchor="ls")
     img.save(out_name)
 
@@ -81,13 +77,13 @@ def build_tall(W, H, out_name):
     draw_pill(d, X0, 68, "2026-12-05 · NVIDIA L4 实测", 30, YELLOW, YELLOW)
     paste_av(img, d, AV, W - X0 - 150, 64, 150, 28)
     d.text((X0, 178), "Qwen4-35B-A3B", font=F(88), fill=FG, anchor="la")
-    d.text((X0, 282), "128K 消费卡实测", font=F(72), fill=YELLOW, anchor="la")
-    d.text((X0, 392), "三档 GGUF · 混合稀疏注意 · MTP 投机加速", font=F(32, bold=False), fill=MUTED, anchor="la")
+    d.text((X0, 282), "双引擎极限实测", font=F(72), fill=YELLOW, anchor="la")
+    d.text((X0, 392), "原生 1M · 开启 128K 窗口 · llama.cpp vs Strata", font=F(30, bold=False), fill=MUTED, anchor="la")
     cards = [
-        ("UD-IQ2_XXS 解码 / 预填充", "71.2 / 2440", "tok/s · 命中高速 CUDA 内核", GREEN),
-        ("128K + MTP 实测显存", "15.32 GiB", "16GB 稳跑 · IQ1_S 仅 10.88 GiB", YELLOW),
-        ("满载 128K 上下文解码", "29.54 tok/s", "3×DeltaNet + 1×稀疏注意", BLUE),
-        ("MTP 投机加速 (n_max=3)", "2.60× 提速", "工具调用 14.4 → 37.4 tok/s", PURPLE),
+        ("Strata + MTP 编码上限", "85.01 tok/s", "14.06 GiB 显存稳压 16GB 单卡", GREEN),
+        ("llama.cpp IQ2_XXS 预填充", "2,440 tok/s", "比 IQ1_S / IQ3_XXS 快 15.2×", BLUE),
+        ("开启 128K 窗口最低显存", "10.88 GiB", "UD-IQ1_S + q8_0 稳压 12GB 卡", YELLOW),
+        ("Strata + MTP 工具调用", "62.62 tok/s", "较 llama.cpp OFF 提速 4.35×", PURPLE),
     ]
     y0, ch, gap = 490, 195, 26
     for i, (lab, val, sub, acc) in enumerate(cards):

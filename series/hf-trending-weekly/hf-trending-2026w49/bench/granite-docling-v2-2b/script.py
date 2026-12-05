@@ -1,31 +1,29 @@
-"""ibm-granite/granite-docling-v2-2b 实机性能压测旁白脚本。"""
+"""ibm-granite/granite-docling-v2-2b 实测旁白脚本（含 vLLM 7.64 页/秒上限对比、中文读音校准、首尾简略独立）。"""
 SCENES = {
     "S0_Intro": [
-        "12月5日，本周压轴实测：Hugging Face 热榜第五名，IBM 开源的 Granite Docling V2 2B 文档解析模型。",
-        "2.2B 参数整包只要 5.38 GB，按 Apache 2.0 开源；它原生输出自研的 DocLang 结构化标记语言，8 GB 甚至 6 GB 消费级显卡到底能不能跑出实用吞吐？",
-        "我们直接上机实测显存红线、四档按需提示词提速、多页批处理扩展以及真实表格和代码页的解析质量。",
+        "12月5日，实测 IBM 开源的 Granite Docling V2 2B 文档解析模型。",
+        "整包 5.38 GB、Apache 2.0 协议，来看它在 Transformers 与 vLLM 双引擎下的显存红线、按需抽表提速与批量吞吐上限。",
     ],
     "S1_Hardware": [
-        "测试环境沿用同一套基准：NVIDIA L4 显卡，23,034 MiB 显存，Ada Lovelace 架构，72 瓦功耗墙；12 核 Intel 至强处理器配 52 GiB 内存，Ubuntu 24.04 LTS 与 CUDA 13.0。",
-        "部署依赖最新版 Transformers 5.23 以上与 docling-core，BF16 权重冷加载 37.4 秒，空载显存只有 5.13 GiB。",
-        "推理阶段最容易踩的坑是解码参数：务必显式传入 skip_special_tokens 等于 False，否则 DocLang 的结构标签和 512 网格坐标会被全部洗掉，只剩一团裸文本。",
+        "测试环境：NVIDIA L4 显卡，23,034 MiB 显存，Ada Lovelace 架构，72 瓦功耗墙；12 核 Intel Xeon 处理器配 52 GiB 内存，Ubuntu 24.04 LTS 与 CUDA 13.0。",
+        "部署依赖 Transformers 5.23 以上与 docling-core，BF16 空载显存只有 5.13 GiB。",
+        "解码时务必显式传入 skip_special_tokens 等于 False，否则 DocLang 的结构标签和 512 网格坐标会被全部洗掉。",
     ],
     "S2_Prompts_Pages": [
-        "先看三类文档页面的全页解析：在 Transformers 原生 BF16 下，解码速率非常平稳，落在每秒 28.4 到 29.0 token；代码页 4.09 秒，财务表格页 6.86 秒，信息最密的综合报告页 10.09 秒。",
-        "真正体现 DocLang 设计功力的是方括号按需提示词：同一张综合报告页，全页输出需要 288 个 token、耗时 10.09 秒。",
-        "只提取纯文本和坐标降到 195 个 token、7.08 秒；去掉坐标只要纯文本降到 147 个 token、5.44 秒；如果只抽表格，更是直接砍到 98 个 token、3.90 秒，提速 2.59 倍，省掉三分之二的无效解码。",
+        "在 Transformers 原生 BF16 下，全页解码稳定在每秒 28.4 到 29.0 token；代码页 4.09 秒，财务表格页 6.86 秒，综合报告页 10.09 秒。",
+        "利用 DocLang 方括号按需提示词可以大幅剪枝：同一张综合报告页，全页输出 288 个 token、耗时 10.09 秒。",
+        "只取纯文本和坐标降到 195 个 token、7.08 秒；纯文本降到 147 个 token、5.44 秒；仅抽表格砍到 98 个 token、3.90 秒，提速 2.59 倍，省掉 66% 无效解码。",
     ],
-    "S3_Batch_VRAM": [
-        "再看最亮眼的批处理扩展与显存红线：单页推理时，nvidia-smi 总显存只有 5.15 GiB，连 6 GB 入门笔记本显卡都能稳跑。",
-        "当我们把批处理拉到四页并发时，总吞吐从每秒 0.15 页直接跃升到 0.52 页、总速率冲上每秒 102.8 token，整整提速 3.47 倍，而总显存只微涨了 0.16 GiB，停在 5.31 GiB。",
-        "如果要进一步压榨生产级高并发吞吐，官方推荐切换到 vLLM 配合三层 MTP 投机解码，把单页与批量速率再往上推一档。",
+    "S3_Batch_vLLM": [
+        "看引擎与批处理的极限吞吐：Transformers 下单页占 5.15 GiB，4 页并发仅涨到 5.31 GiB，吞吐从每秒 0.15 页提到 0.52 页、总速率 102.8 token 每秒。",
+        "换上 vLLM 引擎后吞吐彻底释放：单页就达到每秒 0.33 页、66.8 token 每秒；8 页并发跃升到每秒 2.45 页；32 页并发更是冲上每秒 7.64 页、总解码 1,528.8 token 每秒，比 Transformers 单页暴涨 50 倍。",
+        "实测也验证了一个细节：PyPI 稳定版 vLLM 暂未合并 MTP 投机接口，开启 MTP 需按官方说明安装 vLLM nightly 预发布版。",
     ],
     "S4_Quality_Outro": [
-        "最后核查真实解析质量：六组输出全部通过 docling-core 严格反序列化，财务表格的每一笔百万美元营收和同比增长率全部零误差还原成规范 Markdown。",
-        "但我们也记录了两个真实小瑕疵：代码页里的小数点调用漏了一个点，导致方法名粘连；纯文本模式里单词 set 被多补了一个 s。用于严谨代码或合同归档时仍建议配合规则复核。",
-        "总结来说，5.15 GiB 显存、Apache 2.0 协议、四页并发提速 3.47 倍加上按需抽表省三分之二算力，Granite Docling V2 2B 是目前消费级单卡落地门槛最低的端到端文档解析利器。本周四期实测到此全部交付，下周见。",
+        "质量抽检方面，6 组输出全部通过 docling-core 无损转成 Markdown，财务表格的营收与同比增长率 100% 精准；同时记录了两处小瑕疵：代码页漏掉一处小数点，纯文本模式多补了一个 s。",
+        "选型建议很清晰：6 到 8 GB 显卡用 Transformers 跑 5.15 GiB 轻量部署；16 GB 以上显卡批量转 PDF 直接上 vLLM，轻松跑到每秒 7.6 页。本期实测到此结束。",
     ],
 }
 
-ORDER = ["S0_Intro", "S1_Hardware", "S2_Prompts_Pages", "S3_Batch_VRAM", "S4_Quality_Outro"]
+ORDER = ["S0_Intro", "S1_Hardware", "S2_Prompts_Pages", "S3_Batch_vLLM", "S4_Quality_Outro"]
 SAMPLE = {}

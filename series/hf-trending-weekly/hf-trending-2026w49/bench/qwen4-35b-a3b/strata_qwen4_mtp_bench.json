@@ -1,0 +1,35 @@
+{
+  "drafting": "mtp",
+  "vram_mib": 14394,
+  "tasks": [
+    {
+      "name": "tool_call",
+      "completion_tokens": 75,
+      "elapsed_s": 1.2,
+      "tok_per_s": 62.62,
+      "content_preview": ""
+    },
+    {
+      "name": "python_coding",
+      "completion_tokens": 1332,
+      "elapsed_s": 15.67,
+      "tok_per_s": 85.01,
+      "content_preview": "## Implementation\n\n```python\nclass Node:\n    \"\"\"Doubly-linked list node (also carries the key, so it can be evicted).\"\"\"\n    __slots__ = (\"key\", \"value\", \"prev\", \"next\")\n\n    def __init__(self, key=None, value=None):\n        self.key = key\n        self.value = value\n        self.prev = None\n        self.next = None\n\n\nclass LRUCache:\n    \"\"\"get/put in O(1) via a dict + doubly-linked list (no Ordere"
+    },
+    {
+      "name": "math_reasoning",
+      "completion_tokens": 1141,
+      "elapsed_s": 15.5,
+      "tok_per_s": 73.63,
+      "content_preview": "## Calculation\n\n**Given:** bytes/token = 1.2 GB, bandwidth = 300 GB/s\n\n$$\\text{tok/s} = \\frac{300\\ \\text{GB/s}}{1.2\\ \\text{GB/token}} = \\boxed{250\\ \\text{tok/s}}$$\n\n## Sanity checks\n\n**Implied precision:** 1.2 GB / 3B params ≈ **0.4 B/param ≈ 3.2 bits/param** — that's an aggressive quant (roughly 3-bit-ish or a heavily compressed expert mix). For comparison:\n\n| Format | Bytes/token | Ceiling |\n|--"
+    },
+    {
+      "name": "zh_tech_qa",
+      "completion_tokens": 1324,
+      "elapsed_s": 22.06,
+      "tok_per_s": 60.01,
+      "content_preview": "先说明一下：**我无法确认“Qwen4-35B-A3B”这个具体型号的存在**（Qwen 系列目前公开的是 Qwen3-30B-A3B 等 MoE 模型）。下面按你描述的配置，从通用机制上解释三点：\n\n**1. KV 显存小：注意力压缩 + 量化**\n128K 上下文下 KV 占用小，通常靠三件事叠加：GQA/MLA 把 KV 头数压到极少（或投影成低秩潜变量），KV cache 用 FP8/INT8 量化，以及分页式分配只驻留实际用到的块。MoE 本身不增加 KV，所以 35B 总参数、3B 激活参数并不影响 KV 大小——KV 只跟注意力结构有关。\n\n**2. 20B n-gram 词表放内存：查表而非矩阵乘**\nn-gram 词表用于投机解码/候选 token 预测，是 O(1) 哈希查表，不是 GEMM。它走的是 CPU/RAM 的内存带宽路径，与 GPU 的 FLOPs 路径解耦"
+    }
+  ],
+  "vram_gib": 14.06
+}

@@ -52,11 +52,11 @@ def build_wide(W, H, out_name):
     av_sz = 180 if W >= 1800 else 150
     paste_av(img, d, AV, W - X0 - av_sz, 72, av_sz, 32)
     d.text((X0, 166), "Granite Docling V2 2B", font=F(96 if W >= 1800 else 76), fill=FG, anchor="la")
-    d.text((X0, 290 if W >= 1800 else 268), "6GB 显卡能跑的端到端文档解析", font=F(66 if W >= 1800 else 52), fill=YELLOW, anchor="la")
-    d.text((X0, 392 if W >= 1800 else 356), "5.15 GiB 显存 × 按需抽表提速 2.59× × 四页并发 102.8 tok/s", font=F(34 if W >= 1800 else 27, bold=False), fill=MUTED, anchor="la")
+    d.text((X0, 290 if W >= 1800 else 268), "双引擎极限吞吐实测", font=F(66 if W >= 1800 else 52), fill=YELLOW, anchor="la")
+    d.text((X0, 392 if W >= 1800 else 356), "vLLM 7.64 页/秒 × 5.15 GiB 轻量显存 × 按需抽表提速 2.59×", font=F(34 if W >= 1800 else 27, bold=False), fill=MUTED, anchor="la")
     cards = [
-        ("单页推理显存", "5.15", "GiB · 6GB 卡稳跑", GREEN),
-        ("Batch=4 并发", "3.47×", "102.8 tok/s · 仅 5.31G", YELLOW),
+        ("vLLM Batch=32", "7.64", "页/秒 · 1,529 tok/s", GREEN),
+        ("BF16 最低显存", "5.15", "GiB · 6GB 卡稳跑", YELLOW),
         ("仅抽表格提速", "2.59×", "3.90s · 省 66% token", BLUE),
         ("DocLang 解析", "100%", "6/6 无损转 Markdown", TEAL),
     ]
@@ -80,8 +80,8 @@ def build_tall(W, H, out_name):
     d.text((X0, 282), "V2 2B 实机压测", font=F(72), fill=YELLOW, anchor="la")
     d.text((X0, 392), "5.38 GB · Apache-2.0 · DocLang 文档解析", font=F(32, bold=False), fill=MUTED, anchor="la")
     cards = [
-        ("BF16 单页推理总显存", "5.15 GiB", "6GB / 8GB 消费卡轻松落地", GREEN),
-        ("Batch=4 四页并发吞吐", "102.8 tok/s", "提速 3.47× · 显存仅 5.31 GiB", YELLOW),
+        ("vLLM Batch=32 吞吐上限", "7.64 页/秒", "1,528.8 tok/s · 较 HF 提速 50.9×", GREEN),
+        ("BF16 单页最低总显存", "5.15 GiB", "6GB / 8GB 消费卡轻松落地", YELLOW),
         ("<doclang> [<table>] 抽表", "3.90 秒", "比全页快 2.59× · 省 66% token", BLUE),
         ("财务表格 / 代码抽检", "6/6 有效", "表格零误差 · 代码偶发漏点", TEAL),
     ]

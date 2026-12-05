@@ -233,7 +233,7 @@ class S5_Outro(Base):
         ).arrange(RIGHT, buff=0.4).move_to(UP * 0.55)
         self.P(LaggedStart(*[FadeIn(c, shift=UP * 0.18) for c in cards], lag_ratio=0.18), rt=0.9)
         self.W(self.cue(1) - 0.15)
-        foot = chip("环境口诀：独立 venv 锁死 transformers==4.46.3 + huggingface_hub==0.36.0 · 下期实测 Kandinsky ImageSR 2.0", color=HF, dot=HF, size=17).move_to(DOWN * 2.15)
+        foot = chip("环境口诀：独立 venv 锁死 transformers==4.46.3 + huggingface_hub==0.36.0", color=HF, dot=HF, size=18).move_to(DOWN * 2.15)
         fit(foot, 13.0)
         self.P(FadeIn(foot, shift=UP * 0.15), rt=0.6)
         self.finish()

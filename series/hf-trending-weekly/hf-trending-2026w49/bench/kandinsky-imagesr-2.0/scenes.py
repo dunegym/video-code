@@ -208,7 +208,7 @@ class S4_Outro(Base):
             ], 6.1, col=PURPLE, size=16, tsize=20),
         ).arrange(RIGHT, buff=0.35).move_to(UP * 0.45)
         self.P(LaggedStart(*[FadeIn(c, shift=UP * 0.18) for c in cards], lag_ratio=0.18), rt=0.9)
-        self.W(self.cue(2) - 0.15)
-        foot = chip("下一期（压轴）：IBM Granite Docling V2 2B 端到端文档解析实测", color=HF, dot=HF, size=18).move_to(DOWN * 2.2)
+        self.W(self.cue(1) - 0.15)
+        foot = chip("16 GB 卡 BF16 + torch.compile 稳出 4K（12.79 GiB）· 8–12 GB 卡选官方量化", color=HF, dot=HF, size=18).move_to(DOWN * 2.2)
         self.P(FadeIn(foot, shift=UP * 0.15), rt=0.6)
         self.finish()

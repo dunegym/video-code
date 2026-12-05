@@ -10,7 +10,7 @@ import numpy as np
 import av
 
 from script import SCENES, ORDER
-from minimax_client import synthesize_sentence, tones_for, VOICE, SPEED, MODEL
+from minimax_client import synthesize_sentence, tones_for, to_tts_text, VOICE, SPEED, MODEL
 
 ROOT = pathlib.Path(__file__).resolve().parent
 os.chdir(ROOT)
@@ -29,9 +29,27 @@ def vw(s: str) -> float:
 
 def split_lines(sent: str, maxw: float = 22.0):
     chunks = [c for c in re.split(r"(?<=[，。；：？！])", sent) if c]
+    # Hard-split any single comma-less chunk wider than 31 visual units so 60px subtitles never clip
+    refined = []
+    for c in chunks:
+        if vw(c) <= 31.0:
+            refined.append(c)
+        else:
+            mid = len(c) // 2
+            # Prefer splitting near midpoint on '、' or space
+            best = mid
+            for offset in range(0, min(10, mid)):
+                if c[mid - offset] in ("、", " "):
+                    best = mid - offset + 1
+                    break
+                if mid + offset < len(c) and c[mid + offset] in ("、", " "):
+                    best = mid + offset + 1
+                    break
+            refined.append(c[:best].strip())
+            refined.append(c[best:].strip())
     lines = []
     cur = ""
-    for c in chunks:
+    for c in refined:
         if cur and vw(cur) >= 5 and vw(cur) + vw(c) > maxw:
             lines.append(cur)
             cur = c
@@ -138,7 +156,8 @@ def do_scene(scene: str, sents: list, force: bool = False):
         stem = AUD / f"{scene}_s{idx}"
         flac = stem.with_suffix(".flac")
         meta_p = stem.with_suffix(".meta.json")
-        tones = tones_for(sent)
+        tts_text = to_tts_text(sent)
+        tones = tones_for(tts_text)
         scene_tones.extend(tones)
 
         cached = flac.exists() and meta_p.exists()
@@ -146,6 +165,7 @@ def do_scene(scene: str, sents: list, force: bool = False):
             m = json.loads(meta_p.read_text(encoding="utf-8"))
             cached = (
                 m.get("text") == sent
+                and m.get("tts_text") == tts_text
                 and m.get("tones") == tones
                 and m.get("voice") == VOICE
                 and m.get("speed") == SPEED
@@ -153,9 +173,9 @@ def do_scene(scene: str, sents: list, force: bool = False):
             )
         if force or not cached:
             info, _ = synthesize_sentence(sent, flac)
-            meta = {"model": MODEL, "voice": VOICE, "speed": SPEED, "text": sent, "tones": tones, "info": info}
+            meta = {"model": MODEL, "voice": VOICE, "speed": SPEED, "text": sent, "tts_text": tts_text, "tones": tones, "info": info}
             meta_p.write_text(json.dumps(meta, ensure_ascii=False, indent=2), encoding="utf-8")
-            print(f"  synth {stem.name} ({len(sent)} chars)")
+            print(f"  synth {stem.name} ({len(sent)} chars) -> {tts_text[:40]}")
         else:
             print(f"  cached {stem.name}")
 

@@ -1,0 +1,32 @@
+{
+  "vllm_runs": [
+    {
+      "mode": "vLLM_MTP_OFF",
+      "batch_size": 1,
+      "elapsed_s": 2.996,
+      "pages_per_s": 0.33,
+      "tok_per_s": 66.75,
+      "vram_mib": 15776
+    },
+    {
+      "mode": "vLLM_MTP_OFF",
+      "batch_size": 8,
+      "elapsed_s": 3.268,
+      "pages_per_s": 2.45,
+      "tok_per_s": 489.59,
+      "vram_mib": 15776
+    },
+    {
+      "mode": "vLLM_MTP_OFF",
+      "batch_size": 32,
+      "elapsed_s": 4.186,
+      "pages_per_s": 7.64,
+      "tok_per_s": 1528.79,
+      "vram_mib": 15776
+    },
+    {
+      "mode": "vLLM_MTP_ON_3",
+      "error": "Unsupported speculative method: 'mtp'"
+    }
+  ]
+}

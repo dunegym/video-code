@@ -29,9 +29,27 @@ def vw(s: str) -> float:
 
 def split_lines(sent: str, maxw: float = 22.0):
     chunks = [c for c in re.split(r"(?<=[，。；：？！])", sent) if c]
+    # Hard-split any single comma-less chunk wider than 31 visual units so 60px subtitles never clip
+    refined = []
+    for c in chunks:
+        if vw(c) <= 31.0:
+            refined.append(c)
+        else:
+            mid = len(c) // 2
+            # Prefer splitting near midpoint on '、' or space
+            best = mid
+            for offset in range(0, min(10, mid)):
+                if c[mid - offset] in ("、", " "):
+                    best = mid - offset + 1
+                    break
+                if mid + offset < len(c) and c[mid + offset] in ("、", " "):
+                    best = mid + offset + 1
+                    break
+            refined.append(c[:best].strip())
+            refined.append(c[best:].strip())
     lines = []
     cur = ""
-    for c in chunks:
+    for c in refined:
         if cur and vw(cur) >= 5 and vw(cur) + vw(c) > maxw:
             lines.append(cur)
             cur = c
