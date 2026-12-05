@@ -469,7 +469,7 @@ class P4a(IntroScene):
     def later(self):
         self.W(self.cue(2) - 0.15)
         c = card_rows("权重构成与许可（总计 8.13 GB）", [
-            ("BF16 DiT 主干 7.39 GiB（MIT 许可）", PURPLE),
+            ("BF16 DiT 主干 7.39 GB（MIT 许可）", PURPLE),
             ("复用 FLUX.1-schnell VAE（Apache-2.0 许可）", BLUE),
             ("同步提供 GGUF Q8_0 / INT8 / W4A8 ConvRot 与 ComfyUI", GREEN),
         ], 6.0, col=PURPLE, size=17, tsize=19).move_to([3.7, -1.25, 0])
@@ -489,7 +489,7 @@ class P4b(Base):
 
         self.W(self.cue(1) - 0.15)
         c2 = card_rows("消费级显存与社区反馈", [
-            ("H100 编译 ×4 峰值仅 9.35 GiB（1024 输入，25% 重叠）", GREEN),
+            ("H100 编译 ×4 峰值仅 9.35 GB（1024 输入，25% 重叠）", GREEN),
             ("8–16 GB 消费卡靠分块瓦片（Tiling）避免 4K 爆显存", BLUE),
             ("无传统 PSNR 榜单，社区评价细节观感优于 Real-ESRGAN", MUTED),
         ], 6.3, col=BLUE, size=17, tsize=20).move_to([-3.55, -1.45, 0])

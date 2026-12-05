@@ -126,6 +126,7 @@ TONES_ALL = [
     "占了/(zhan4)(le5)", "落到/(luo4)(dao4)", "差距/(cha1)(ju4)", "得先/(dei3)(xian1)",
     "分片/(fen1)(pian4)", "单卡/(dan1)(ka3)", "多卡/(duo1)(ka3)", "一笔带过/(yi4)(bi3)(dai4)(guo4)",
     "长程/(chang2)(cheng2)", "超分/(chao1)(fen1)", "重绘/(chong2)(hui4)", "压轴/(ya1)(zhou4)",
+    "栅格/(shan1)(ge2)",
     "GB/G B", "GiB/G i B", "MB/M B", "MiB/M i B", "KB/K B", "TB/T B",
 ]
 
