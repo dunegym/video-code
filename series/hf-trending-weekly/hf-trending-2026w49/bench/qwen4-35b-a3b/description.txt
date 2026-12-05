@@ -1,0 +1,11 @@
+消费级显卡能跑 Qwen4-35B-A3B？Qwen/Qwen4-35B-A3B 推理性能全实测（2026-12-05）
+
+从本周 Hugging Face 热榜（2026 年第 49 周）挑选适合本地部署的 Qwen/Qwen4-35B-A3B，在 NVIDIA L4（23,034 MiB 显存 / 12 核 Xeon / 52 GiB 内存 / Ubuntu 24.04.4 LTS / CUDA 13.0）上完成部署与系统化推理压测。
+
+实测亮点：
+- 量化与内核：UD-IQ2_XXS（11.88 GB）预填充 2,440 tok/s、解码 71.2 tok/s，比触发慢速路径的 UD-IQ1_S（160 tok/s）和 UD-IQ3_XXS（165 tok/s）快 15 倍
+- 参数与 128K 长上下文：Flash Attention 让预填充 +63.6%；0→128K 解码从 69.0 降至 29.5 tok/s，满载依然流畅
+- 消费级显存红线：UD-IQ1_S 128K q8 仅占 10.88 GiB（稳压 12 GB）；UD-IQ2_XXS 128K q8 占 12.86 GiB，挂 2.01 GB MTP 草稿头共 15.32 GiB（稳压 16 GB）
+- 加速与效果抽检：MTP n_max=3 让工具调用提速 2.60×、编码提速 1.27×；工具调用与 LRU 编码一次通过，但默认高强度思考模式会吃光 512 token 预算，实战需给足 ≥2048 输出长度
+
+模型地址：https://huggingface.co/Qwen/Qwen4-35B-A3B

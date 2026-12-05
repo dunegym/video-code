@@ -1,0 +1,133 @@
+{
+  "vram_server": [
+    {
+      "config": "UD-IQ1_S_128K_q8_np1",
+      "vram_mib": 11138,
+      "vram_gib": 10.88
+    },
+    {
+      "config": "UD-IQ2_XXS_128K_q4_np1",
+      "vram_mib": 12364,
+      "vram_gib": 12.07
+    },
+    {
+      "config": "UD-IQ2_XXS_128K_q8_np1",
+      "vram_mib": 13164,
+      "vram_gib": 12.86
+    },
+    {
+      "config": "UD-IQ2_XXS_128K_f16_np1",
+      "vram_mib": 14382,
+      "vram_gib": 14.04
+    },
+    {
+      "config": "UD-IQ2_XXS_128K_q8_np4",
+      "vram_mib": 13256,
+      "vram_gib": 12.95
+    },
+    {
+      "config": "UD-IQ3_XXS_128K_q8_np1",
+      "vram_mib": 18254,
+      "vram_gib": 17.83
+    },
+    {
+      "config": "UD-IQ2_XXS_128K_q8_MTP",
+      "vram_mib": 15688,
+      "vram_gib": 15.32
+    }
+  ],
+  "mtp_and_quality": [
+    {
+      "mode": "MTP_OFF",
+      "vram_mib": 11508,
+      "vram_gib": 11.24,
+      "tasks": [
+        {
+          "name": "tool_call",
+          "completion_tokens": 53,
+          "elapsed_s": 3.68,
+          "tok_per_s": 14.38,
+          "tool_calls": [
+            {
+              "arguments": "{\"city\":\"Tokyo\",\"unit\":\"fahrenheit\"}",
+              "name": "get_weather"
+            }
+          ],
+          "content_preview": ""
+        },
+        {
+          "name": "python_coding",
+          "completion_tokens": 512,
+          "elapsed_s": 10.23,
+          "tok_per_s": 50.06,
+          "tool_calls": [],
+          "content_preview": "```python\nclass LRUCache:\n    \"\"\"LRU cache: O(1) get/put via dict + doubly linked list.\"\"\"\n\n    class _Node:\n        __slots__ = \"key\", \"value\", \"prev\", \"next\"\n\n        def __init__(self, key=None, value=None):\n            self.key, self.value = key, value\n            self.prev = self.next = None\n\n    def __init__(self, capacity: int):\n        if capacity <= 0:\n            raise ValueError(\"capacity must be positive\")\n        self.cap = capacity\n        self.map = {}\n        # Dummy head/tail simplify edge cases (no None checks).\n        self.head, self.tail = self._Node(), self._Node()\n        self.head.next = self.tail\n        self.tail.prev = self.head\n\n    # --- list helpers (O(1)) ---\n "
+        },
+        {
+          "name": "math_reasoning",
+          "completion_tokens": 512,
+          "elapsed_s": 10.15,
+          "tok_per_s": 50.44,
+          "tool_calls": [],
+          "content_preview": ""
+        },
+        {
+          "name": "zh_tech_qa",
+          "completion_tokens": 512,
+          "elapsed_s": 10.42,
+          "tok_per_s": 49.13,
+          "tool_calls": [],
+          "content_preview": ""
+        }
+      ]
+    },
+    {
+      "mode": "MTP_ON_n3",
+      "vram_mib": 13614,
+      "vram_gib": 13.29,
+      "tasks": [
+        {
+          "name": "tool_call",
+          "completion_tokens": 51,
+          "elapsed_s": 1.37,
+          "tok_per_s": 37.35,
+          "tool_calls": [
+            {
+              "arguments": "{\"city\":\"Tokyo\",\"unit\":\"fahrenheit\"}",
+              "name": "get_weather"
+            }
+          ],
+          "content_preview": ""
+        },
+        {
+          "name": "python_coding",
+          "completion_tokens": 512,
+          "elapsed_s": 8.06,
+          "tok_per_s": 63.51,
+          "tool_calls": [],
+          "content_preview": "```python\nclass Node:\n    __slots__ = (\"key\", \"value\", \"prev\", \"next\")\n    def __init__("
+        },
+        {
+          "name": "math_reasoning",
+          "completion_tokens": 512,
+          "elapsed_s": 9.52,
+          "tok_per_s": 53.79,
+          "tool_calls": [],
+          "content_preview": ""
+        },
+        {
+          "name": "zh_tech_qa",
+          "completion_tokens": 512,
+          "elapsed_s": 9.67,
+          "tok_per_s": 52.95,
+          "tool_calls": [],
+          "content_preview": ""
+        }
+      ]
+    }
+  ],
+  "strata": {
+    "bench_help": "usage: strata bench [-h] {run,cancel,report,compare} ...\n\npositional arguments:\n  {run,cancel,report,compare}\n    run                 the standard benchmark (docs/BENCHMARK_PROTOCOL.md),\n                        or a serving suite\n    cancel              stop the exact active saved-profile benchmark\n    report              summarize an existing benchmark report\n    compare             compare two saved runs with workload checks\n\noptions:\n  -h, --help            show this help message and exit\n",
+    "doctor": "              ok  terminal_cli  \n              ok  monitor_tui  version 8.2.8\ninfo: PROFILE_NOT_SELECTED: select a run config or saved profile for model-specific checks\n"
+  }
+}

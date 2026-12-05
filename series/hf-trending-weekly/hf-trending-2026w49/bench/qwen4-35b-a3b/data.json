@@ -1,0 +1,53 @@
+{
+  "model_id": "Qwen/Qwen4-35B-A3B",
+  "gguf_repo": "unsloth/Qwen4-35B-A3B-GGUF",
+  "date": "2026-12-05",
+  "week": 49,
+  "hardware": {
+    "gpu": "NVIDIA L4",
+    "vram_mib": 23034,
+    "arch": "Ada Lovelace sm_89",
+    "bandwidth": "300 GB/s",
+    "tdp": "72W",
+    "cpu": "12 核 Intel Xeon @ 2.20GHz",
+    "ram": "52 GiB",
+    "os": "Ubuntu 24.04.4 LTS · Linux 6.6 · CUDA 13.0 · 驱动 580.82.07",
+    "engine": "llama.cpp 1.1.1-dev (0a06981, CUDA sm_89)"
+  },
+  "quants": [
+    {"name": "UD-IQ1_S", "shard1_gb": 9.75, "engram_gb": 11.52, "pp512": 154.44, "pp2048": 160.23, "tg128": 53.56, "vram_128k_q8_gib": 10.88},
+    {"name": "UD-IQ2_XXS", "shard1_gb": 11.88, "engram_gb": 11.52, "pp512": 2434.03, "pp2048": 2439.87, "tg128": 71.19, "vram_128k_q8_gib": 12.86},
+    {"name": "UD-IQ3_XXS", "shard1_gb": 17.21, "engram_gb": 11.52, "pp512": 154.74, "pp2048": 165.15, "tg128": 46.22, "vram_128k_q8_gib": 17.83}
+  ],
+  "fa_sweep": {"fa0_pp2048": 1441.88, "fa1_pp2048": 2359.08, "fa0_tg128": 48.91, "fa1_tg128": 68.12},
+  "batch_sweep": [
+    {"label": "b512/ub256", "pp2048": 1829.21},
+    {"label": "b1024/ub512", "pp2048": 2378.15},
+    {"label": "b2048/ub512", "pp2048": 2379.36},
+    {"label": "b2048/ub1024", "pp2048": 2536.27}
+  ],
+  "kv_sweep": {"f16": 67.41, "q8_0": 66.00, "q4_0": 66.04},
+  "depth_128k": [
+    {"depth": "0", "tg128": 69.04},
+    {"depth": "4K", "tg128": 66.51},
+    {"depth": "16K", "tg128": 46.98},
+    {"depth": "32K", "tg128": 43.44},
+    {"depth": "64K", "tg128": 38.14},
+    {"depth": "128K", "tg128": 29.54}
+  ],
+  "vram_128k": [
+    {"label": "UD-IQ1_S q8 np1", "gib": 10.88, "tier": "12GB"},
+    {"label": "UD-IQ2_XXS q4 np1", "gib": 12.07, "tier": "12GB边缘"},
+    {"label": "UD-IQ2_XXS q8 np1", "gib": 12.86, "tier": "16GB"},
+    {"label": "UD-IQ2_XXS q8 np4", "gib": 12.95, "tier": "16GB"},
+    {"label": "UD-IQ2_XXS f16 np1", "gib": 14.04, "tier": "16GB"},
+    {"label": "UD-IQ2_XXS q8+MTP", "gib": 15.32, "tier": "16GB"},
+    {"label": "UD-IQ3_XXS q8 np1", "gib": 17.83, "tier": "24GB"}
+  ],
+  "mtp_tasks": [
+    {"name": "工具调用", "off": 14.38, "on": 37.35, "ratio": 2.60, "verdict": "PASS：精准命中 get_weather"},
+    {"name": "Python 编码", "off": 50.06, "on": 63.51, "ratio": 1.27, "verdict": "PASS：手写 __slots__ LRU"},
+    {"name": "数学推理", "off": 50.44, "on": 53.79, "ratio": 1.07, "verdict": "注意：512 预算被思考耗尽"},
+    {"name": "中文技术问答", "off": 49.13, "on": 52.95, "ratio": 1.08, "verdict": "注意：512 预算被思考耗尽"}
+  ]
+}

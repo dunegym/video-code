@@ -1,0 +1,646 @@
+{
+ "S0_Intro": {
+  "total": 26.15,
+  "cues": [
+   {
+    "text": "12月5日，本周 Hugging Face 热榜第一名 Qwen4-35B-A3B 实机压测。",
+    "start": 0.25,
+    "end": 5.44
+   },
+   {
+    "text": "官方完整 BF16 仓库高达一百一十四 GB，但拆掉放在内存里的 20B n-gram 词表后，消费级 12 GB 到 16 GB 显卡到底能不能跑满 128K 上下文？",
+    "start": 5.82,
+    "end": 18.09
+   },
+   {
+    "text": "我们直接上机实测三档量化、关键参数、长上下文衰减、显存红线和 MTP 投机解码。",
+    "start": 18.47,
+    "end": 25.5
+   }
+  ],
+  "subs": [
+   {
+    "text": "12月5日，本周 Hugging Face 热榜第一名 Qwen4-35B-A3B 实机压测",
+    "start": 0.25,
+    "end": 5.82
+   },
+   {
+    "text": "官方完整 BF16 仓库高达一百一十四 GB",
+    "start": 5.82,
+    "end": 9.343
+   },
+   {
+    "text": "但拆掉放在内存里的 20B n-gram 词表后",
+    "start": 9.343,
+    "end": 12.783
+   },
+   {
+    "text": "消费级 12 GB 到 16 GB 显卡到底能不能跑满 128K 上下文？",
+    "start": 12.783,
+    "end": 18.47
+   },
+   {
+    "text": "我们直接上机实测三档量化、关键参数、长上下文衰减、显存红线和 MTP 投机解码",
+    "start": 18.47,
+    "end": 25.5
+   }
+  ],
+  "tones": [
+   "A3B/A three B",
+   "BF16/B F sixteen",
+   "GB/G B",
+   "MTP/M T P",
+   "Qwen4/Qwen four",
+   "n-gram/n gram",
+   "量化/(liang4)(hua4)"
+  ]
+ },
+ "S1_Hardware": {
+  "total": 37.61,
+  "cues": [
+   {
+    "text": "先看测试环境：NVIDIA L4 显卡，Ada Lovelace 架构，23,034 MiB 显存，300 GB 每秒带宽，功耗墙 72 瓦；搭配 12 核 Intel 至强处理器和 52 GiB 内存，系统为 Ubuntu 24.04 LTS 与 CUDA 13.0。",
+    "start": 0.25,
+    "end": 18.25
+   },
+   {
+    "text": "推理引擎采用现场编译的最新版 llama.cpp，针对 sm_89 架构启用原生 CUDA 内核。",
+    "start": 18.63,
+    "end": 25.48
+   },
+   {
+    "text": "重点在于 Unsloth GGUF 的双分片设计：20B n-gram 词表被单独打包在 11.52 GB 的第二分片里，推理时常驻内存查表，不挤占显卡显存。",
+    "start": 25.86,
+    "end": 36.96
+   }
+  ],
+  "subs": [
+   {
+    "text": "先看测试环境：NVIDIA L4 显卡",
+    "start": 0.25,
+    "end": 3.092
+   },
+   {
+    "text": "Ada Lovelace 架构，23,034 MiB 显存",
+    "start": 3.092,
+    "end": 6.893
+   },
+   {
+    "text": "300 GB 每秒带宽，功耗墙 72 瓦",
+    "start": 6.893,
+    "end": 10.002
+   },
+   {
+    "text": "搭配 12 核 Intel 至强处理器和 52 GiB 内存",
+    "start": 10.002,
+    "end": 14.242
+   },
+   {
+    "text": "系统为 Ubuntu 24.04 LTS 与 CUDA 13.0",
+    "start": 14.242,
+    "end": 18.63
+   },
+   {
+    "text": "推理引擎采用现场编译的最新版 llama.cpp",
+    "start": 18.63,
+    "end": 22.262
+   },
+   {
+    "text": "针对 sm_89 架构启用原生 CUDA 内核",
+    "start": 22.262,
+    "end": 25.86
+   },
+   {
+    "text": "重点在于 Unsloth GGUF 的双分片设计",
+    "start": 25.86,
+    "end": 29.152
+   },
+   {
+    "text": "20B n-gram 词表被单独打包在 11.52 GB 的第二分片里",
+    "start": 29.152,
+    "end": 33.812
+   },
+   {
+    "text": "推理时常驻内存查表，不挤占显卡显存",
+    "start": 33.812,
+    "end": 36.96
+   }
+  ],
+  "tones": [
+   "Ada Lovelace/Ada Lovelace",
+   "CUDA/Cuda",
+   "GB/G B",
+   "GGUF/G G U F",
+   "GiB/G i B",
+   "MiB/M i B",
+   "NVIDIA/NVIDIA",
+   "Unsloth/Unsloth",
+   "llama.cpp/llama C P P",
+   "n-gram/n gram",
+   "sm_89/S M eighty nine",
+   "分片/(fen1)(pian4)"
+  ]
+ },
+ "S2_Quants": {
+  "total": 49.63,
+  "cues": [
+   {
+    "text": "第一项对比覆盖三档消费级量化：9.75 GB 的 UD-IQ1_S、11.88 GB 的 UD-IQ2_XXS 和 17.21 GB 的 UD-IQ3_XXS。",
+    "start": 0.25,
+    "end": 12.42
+   },
+   {
+    "text": "结果出现了一个极其关键的工程坑：UD-IQ2_XXS 预填充冲到每秒 2,440 token，解码高达 71.19 token 每秒。",
+    "start": 12.8,
+    "end": 22.18
+   },
+   {
+    "text": "反观更小的 IQ1_S 和更大的 IQ3_XXS，预填充都暴跌到每秒 160 token 左右，差了整整十五倍；原因是当前 CUDA 矩阵内核对 IQ2_XXS 命中了高速路径，而另外两档触发了慢速回退。",
+    "start": 22.56,
+    "end": 39.17
+   },
+   {
+    "text": "所以除非显存死卡在 12 GB 以内，16 GB 显卡优先选 UD-IQ2_XXS，速度和体验完全不在一个量级。",
+    "start": 39.55,
+    "end": 48.98
+   }
+  ],
+  "subs": [
+   {
+    "text": "第一项对比覆盖三档消费级量化",
+    "start": 0.25,
+    "end": 4.172
+   },
+   {
+    "text": "9.75 GB 的 UD-IQ1_S、11.88 GB 的 UD-IQ2_XXS 和 17.21 GB 的 UD-IQ3_XXS",
+    "start": 4.172,
+    "end": 12.8
+   },
+   {
+    "text": "结果出现了一个极其关键的工程坑",
+    "start": 12.8,
+    "end": 15.823
+   },
+   {
+    "text": "UD-IQ2_XXS 预填充冲到每秒 2,440 token",
+    "start": 15.823,
+    "end": 19.763
+   },
+   {
+    "text": "解码高达 71.19 token 每秒",
+    "start": 19.763,
+    "end": 22.56
+   },
+   {
+    "text": "反观更小的 IQ1_S 和更大的 IQ3_XXS",
+    "start": 22.56,
+    "end": 26.223
+   },
+   {
+    "text": "预填充都暴跌到每秒 160 token 左右",
+    "start": 26.223,
+    "end": 29.542
+   },
+   {
+    "text": "差了整整十五倍",
+    "start": 29.542,
+    "end": 31.042
+   },
+   {
+    "text": "原因是当前 CUDA 矩阵内核对 IQ2_XXS 命中了高速路径",
+    "start": 31.042,
+    "end": 36.582
+   },
+   {
+    "text": "而另外两档触发了慢速回退",
+    "start": 36.582,
+    "end": 39.55
+   },
+   {
+    "text": "所以除非显存死卡在 12 GB 以内",
+    "start": 39.55,
+    "end": 42.633
+   },
+   {
+    "text": "16 GB 显卡优先选 UD-IQ2_XXS",
+    "start": 42.633,
+    "end": 45.903
+   },
+   {
+    "text": "速度和体验完全不在一个量级",
+    "start": 45.903,
+    "end": 48.98
+   }
+  ],
+  "tones": [
+   "CUDA/Cuda",
+   "GB/G B",
+   "IQ1_S/I Q one S",
+   "IQ2_XXS/I Q two X X S",
+   "IQ3_XXS/I Q three X X S",
+   "UD-IQ1_S/U D I Q one S",
+   "UD-IQ2_XXS/U D I Q two X X S",
+   "UD-IQ3_XXS/U D I Q three X X S",
+   "量化/(liang4)(hua4)"
+  ]
+ },
+ "S3_Params_128K": {
+  "total": 49.75,
+  "cues": [
+   {
+    "text": "选定 UD-IQ2_XXS 后看核心参数：开启 Flash Attention 让 2048 预填充从 1,442 暴涨到 2,359 token 每秒，提升 63.6%，解码也从 48.9 提到 68.1。",
+    "start": 0.25,
+    "end": 16.04
+   },
+   {
+    "text": "批处理把 batch 拉到 2048、ubatch 拉到 1024，预填充进一步冲上 2,536 token 每秒；而 KV 缓存从 f16 压到 q8_0 或 q4_0，解码速度只掉了百分之二，几乎零成本。",
+    "start": 16.42,
+    "end": 31.96
+   },
+   {
+    "text": "把上下文一路拉到 128K，解码从 0 深度的 69.04 降到 16K 的 46.98，满载 128K 依然保持每秒 29.54 token。",
+    "start": 32.34,
+    "end": 42.34
+   },
+   {
+    "text": "这正是三层线性注意力加一层稀疏注意力混合结构的威力，长程智能体对话全程保持流畅。",
+    "start": 42.72,
+    "end": 49.1
+   }
+  ],
+  "subs": [
+   {
+    "text": "选定 UD-IQ2_XXS 后看核心参数",
+    "start": 0.25,
+    "end": 3.692
+   },
+   {
+    "text": "开启 Flash Attention 让 2048 预填充从 1,442 暴涨到 2,359 token 每秒",
+    "start": 3.692,
+    "end": 11.873
+   },
+   {
+    "text": "提升 63.6%，解码也从 48.9 提到 68.1",
+    "start": 11.873,
+    "end": 16.42
+   },
+   {
+    "text": "批处理把 batch 拉到 2048、ubatch 拉到 1024",
+    "start": 16.42,
+    "end": 20.702
+   },
+   {
+    "text": "预填充进一步冲上 2,536 token 每秒",
+    "start": 20.702,
+    "end": 24.122
+   },
+   {
+    "text": "而 KV 缓存从 f16 压到 q8_0 或 q4_0",
+    "start": 24.122,
+    "end": 28.392
+   },
+   {
+    "text": "解码速度只掉了百分之二，几乎零成本",
+    "start": 28.392,
+    "end": 32.34
+   },
+   {
+    "text": "把上下文一路拉到 128K",
+    "start": 32.34,
+    "end": 34.582
+   },
+   {
+    "text": "解码从 0 深度的 69.04 降到 16K 的 46.98",
+    "start": 34.582,
+    "end": 38.702
+   },
+   {
+    "text": "满载 128K 依然保持每秒 29.54 token",
+    "start": 38.702,
+    "end": 42.72
+   },
+   {
+    "text": "这正是三层线性注意力加一层稀疏注意力混合结构的威力",
+    "start": 42.72,
+    "end": 46.822
+   },
+   {
+    "text": "长程智能体对话全程保持流畅",
+    "start": 46.822,
+    "end": 49.1
+   }
+  ],
+  "tones": [
+   "IQ2_XXS/I Q two X X S",
+   "KV/K V",
+   "UD-IQ2_XXS/U D I Q two X X S",
+   "batch/batch",
+   "f16/F sixteen",
+   "q4/Q four",
+   "q4_0/Q four zero",
+   "q8/Q eight",
+   "q8_0/Q eight zero",
+   "ubatch/u batch",
+   "长程/(chang2)(cheng2)"
+  ]
+ },
+ "S4_VRAM": {
+  "total": 45.84,
+  "cues": [
+   {
+    "text": "再看最关键的 128K 实测显存红线：UD-IQ1_S 配 q8 缓存只占 10.88 GiB，稳稳压进 12 GB 显卡。",
+    "start": 0.25,
+    "end": 8.67
+   },
+   {
+    "text": "主力推荐的 UD-IQ2_XXS，开 q4 缓存是 12.07 GiB，刚好卡在 12 GB 边缘；开 q8 缓存为 12.86 GiB，即便是四并发槽位也只微增到 12.95 GiB，比 f16 的 14.04 GiB 省下 1.18 GiB。",
+    "start": 9.05,
+    "end": 28.29
+   },
+   {
+    "text": "更惊喜的是，给它挂载 2.01 GB 的 Q8_0 MTP 草稿头后，128K 总显存 15.32 GiB，刚好塞进一块 16 GB 消费级显卡；而 24 GB 卡可以直接上 17.83 GiB 的 IQ3_XXS。",
+    "start": 28.67,
+    "end": 45.19
+   }
+  ],
+  "subs": [
+   {
+    "text": "再看最关键的 128K 实测显存红线",
+    "start": 0.25,
+    "end": 3.152
+   },
+   {
+    "text": "UD-IQ1_S 配 q8 缓存只占 10.88 GiB",
+    "start": 3.152,
+    "end": 6.933
+   },
+   {
+    "text": "稳稳压进 12 GB 显卡",
+    "start": 6.933,
+    "end": 9.05
+   },
+   {
+    "text": "主力推荐的 UD-IQ2_XXS",
+    "start": 9.05,
+    "end": 11.723
+   },
+   {
+    "text": "开 q4 缓存是 12.07 GiB",
+    "start": 11.723,
+    "end": 14.543
+   },
+   {
+    "text": "刚好卡在 12 GB 边缘",
+    "start": 14.543,
+    "end": 16.913
+   },
+   {
+    "text": "开 q8 缓存为 12.86 GiB",
+    "start": 16.913,
+    "end": 19.782
+   },
+   {
+    "text": "即便是四并发槽位也只微增到 12.95 GiB",
+    "start": 19.782,
+    "end": 24.142
+   },
+   {
+    "text": "比 f16 的 14.04 GiB 省下 1.18 GiB",
+    "start": 24.142,
+    "end": 28.67
+   },
+   {
+    "text": "更惊喜的是",
+    "start": 28.67,
+    "end": 29.622
+   },
+   {
+    "text": "给它挂载 2.01 GB 的 Q8_0 MTP 草稿头后",
+    "start": 29.622,
+    "end": 34.242
+   },
+   {
+    "text": "128K 总显存 15.32 GiB",
+    "start": 34.242,
+    "end": 36.812
+   },
+   {
+    "text": "刚好塞进一块 16 GB 消费级显卡",
+    "start": 36.812,
+    "end": 40.102
+   },
+   {
+    "text": "而 24 GB 卡可以直接上 17.83 GiB 的 IQ3_XXS",
+    "start": 40.102,
+    "end": 45.19
+   }
+  ],
+  "tones": [
+   "GB/G B",
+   "GiB/G i B",
+   "IQ1_S/I Q one S",
+   "IQ2_XXS/I Q two X X S",
+   "IQ3_XXS/I Q three X X S",
+   "MTP/M T P",
+   "Q8_0/Q eight zero",
+   "UD-IQ1_S/U D I Q one S",
+   "UD-IQ2_XXS/U D I Q two X X S",
+   "f16/F sixteen",
+   "q4/Q four",
+   "q8/Q eight"
+  ]
+ },
+ "S5_MTP_Quality": {
+  "total": 47.16,
+  "cues": [
+   {
+    "text": "挂上官方 MTP 草稿头、设定最多草稿 3 个 token 后，工具调用从 14.38 飙升到 37.35 token 每秒，提速 2.60 倍；Python 编码也从 50.1 提到 63.5。",
+    "start": 0.25,
+    "end": 13.87
+   },
+   {
+    "text": "四项真实任务抽检里，工具调用精准触发 get_weather 和华氏度参数，Python 编码直接写出带 slots 双向链表的 O(1) LRU 缓存。",
+    "start": 14.25,
+    "end": 24.68
+   },
+   {
+    "text": "但数学推理和中文问答踩中了一个真实坑：我们把最大输出设为 512 token，结果因为 Qwen4 默认开启高强度思考模式，512 个 token 全部烧在内部思考链里，正文还没来得及输出就被截断。",
+    "start": 25.06,
+    "end": 39.2
+   },
+   {
+    "text": "实战部署时，务必给足至少 2048 以上的输出预算，或者对简单任务显式关闭思考模式。",
+    "start": 39.58,
+    "end": 46.51
+   }
+  ],
+  "subs": [
+   {
+    "text": "挂上官方 MTP 草稿头、设定最多草稿 3 个 token 后",
+    "start": 0.25,
+    "end": 5.223
+   },
+   {
+    "text": "工具调用从 14.38 飙升到 37.35 token 每秒",
+    "start": 5.223,
+    "end": 9.332
+   },
+   {
+    "text": "提速 2.60 倍",
+    "start": 9.332,
+    "end": 10.652
+   },
+   {
+    "text": "Python 编码也从 50.1 提到 63.5",
+    "start": 10.652,
+    "end": 14.25
+   },
+   {
+    "text": "四项真实任务抽检里",
+    "start": 14.25,
+    "end": 15.863
+   },
+   {
+    "text": "工具调用精准触发 get_weather 和华氏度参数",
+    "start": 15.863,
+    "end": 19.822
+   },
+   {
+    "text": "Python 编码直接写出带 slots 双向链表的 O(1) LRU 缓存",
+    "start": 19.822,
+    "end": 25.06
+   },
+   {
+    "text": "但数学推理和中文问答踩中了一个真实坑",
+    "start": 25.06,
+    "end": 28.162
+   },
+   {
+    "text": "我们把最大输出设为 512 token",
+    "start": 28.162,
+    "end": 30.732
+   },
+   {
+    "text": "结果因为 Qwen4 默认开启高强度思考模式",
+    "start": 30.732,
+    "end": 33.962
+   },
+   {
+    "text": "512 个 token 全部烧在内部思考链里",
+    "start": 33.962,
+    "end": 36.912
+   },
+   {
+    "text": "正文还没来得及输出就被截断",
+    "start": 36.912,
+    "end": 39.58
+   },
+   {
+    "text": "实战部署时",
+    "start": 39.58,
+    "end": 40.553
+   },
+   {
+    "text": "务必给足至少 2048 以上的输出预算",
+    "start": 40.553,
+    "end": 43.633
+   },
+   {
+    "text": "或者对简单任务显式关闭思考模式",
+    "start": 43.633,
+    "end": 46.51
+   }
+  ],
+  "tones": [
+   "LRU/L R U",
+   "MTP/M T P",
+   "Qwen4/Qwen four"
+  ]
+ },
+ "S6_Outro": {
+  "total": 41.71,
+  "cues": [
+   {
+    "text": "总结三档消费级推荐配置：12 GB 显存选 UD-IQ1_S 配 q8 缓存，10.88 GiB 稳跑 128K；16 GB 显存闭眼上 UD-IQ2_XXS 加 MTP 草稿头，15.32 GiB 兼顾 2,400+ 预填充与 63 token 每秒编码速度。",
+    "start": 0.25,
+    "end": 20.32
+   },
+   {
+    "text": "记得新版 llama.cpp 已经把投机参数改名为 spec-draft-n-max，旧参数会直接报错退出；同时主机内存建议留足 24 GB 以上承载 11.52 GB 的 n-gram 词表。",
+    "start": 20.7,
+    "end": 32.69
+   },
+   {
+    "text": "完整实测数据与一键启动命令已整理在项目文档中，下期我们接着实测本周热榜第三名百度 Unlimited-SVG。",
+    "start": 33.07,
+    "end": 41.06
+   }
+  ],
+  "subs": [
+   {
+    "text": "总结三档消费级推荐配置",
+    "start": 0.25,
+    "end": 3.152
+   },
+   {
+    "text": "12 GB 显存选 UD-IQ1_S 配 q8 缓存",
+    "start": 3.152,
+    "end": 6.723
+   },
+   {
+    "text": "10.88 GiB 稳跑 128K",
+    "start": 6.723,
+    "end": 9.223
+   },
+   {
+    "text": "16 GB 显存闭眼上 UD-IQ2_XXS 加 MTP 草稿头",
+    "start": 9.223,
+    "end": 14.143
+   },
+   {
+    "text": "15.32 GiB 兼顾 2,400+ 预填充与 63 token 每秒编码速度",
+    "start": 14.143,
+    "end": 20.7
+   },
+   {
+    "text": "记得新版 llama.cpp 已经把投机参数改名为 spec-draft-n-max",
+    "start": 20.7,
+    "end": 25.712
+   },
+   {
+    "text": "旧参数会直接报错退出",
+    "start": 25.712,
+    "end": 27.262
+   },
+   {
+    "text": "同时主机内存建议留足 24 GB 以上承载 11.52 GB 的 n-gram 词表",
+    "start": 27.262,
+    "end": 33.07
+   },
+   {
+    "text": "完整实测数据与一键启动命令已整理在项目文档中",
+    "start": 33.07,
+    "end": 36.843
+   },
+   {
+    "text": "下期我们接着实测本周热榜第三名百度 Unlimited-SVG",
+    "start": 36.843,
+    "end": 41.06
+   }
+  ],
+  "tones": [
+   "GB/G B",
+   "GiB/G i B",
+   "IQ1_S/I Q one S",
+   "IQ2_XXS/I Q two X X S",
+   "MTP/M T P",
+   "UD-IQ1_S/U D I Q one S",
+   "UD-IQ2_XXS/U D I Q two X X S",
+   "Unlimited-SVG/Unlimited S V G",
+   "llama.cpp/llama C P P",
+   "n-gram/n gram",
+   "q8/Q eight",
+   "spec-draft-n-max/spec draft n max"
+  ]
+ }
+}
