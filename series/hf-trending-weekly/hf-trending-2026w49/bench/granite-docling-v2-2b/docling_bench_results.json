@@ -1,0 +1,110 @@
+{
+  "env": {
+    "gpu": "NVIDIA L4, 23034 MiB, 580.82.07, 72.00 W, 8.9",
+    "os": "PRETTY_NAME=\"Ubuntu 24.04.4 LTS\"",
+    "cpu": "Model name:                              Intel(R) Xeon(R) CPU @ 2.20GHz",
+    "nproc": 12,
+    "ram": "Mem:            52Gi       2.9Gi        17Gi       2.5Mi        33Gi        50Gi",
+    "torch": "2.14.1+cu130 (CUDA 13.0)"
+  },
+  "load_s": 37.36,
+  "idle_vram_mib": 5248,
+  "runs": [
+    {
+      "tag": "report_full",
+      "prompt": "<doclang>",
+      "elapsed_s": 10.092,
+      "pages_per_s": 0.1,
+      "output_tokens": 288,
+      "tok_per_s": 28.54,
+      "peak_alloc_mib": 4753.5,
+      "nvidia_smi_mib": 5270,
+      "doclang_valid": true,
+      "md_preview": "## 1. Executive Summary\n\nThis report evaluates local inference throughput on 24GB Ada Lovelace GPUs.\n\nKey metrics include tokens per second, peak VRAM, and page conversion latency.\n\n## 2. Benchmark Summary Table\n\n| Model              | Params     |   VRAM (GiB) | Throughput   |\n|--------------------|------------|--------------|--------------|\n| Qwen4-35B-A3B      | 35B-A3B    |        12.86 | 71.2",
+      "doclang_preview": "<doclang><page_header><layer value=\"furniture\"/><location value=\"30\"/><location value=\"18\"/><location value=\"177\"/><location value=\"23\"/>QUARTERLY INFRASTRUCTURE BENCHMARK REPORT (2026 Q4)</page_header><heading level=\"2\"><location value=\"30\"/><location value=\"40\"/><location value=\"82\"/><location value=\"45\"/>1. Executive Summary</heading><text><loca"
+    },
+    {
+      "tag": "table_full",
+      "prompt": "<doclang>",
+      "elapsed_s": 6.86,
+      "pages_per_s": 0.15,
+      "output_tokens": 199,
+      "tok_per_s": 29.01,
+      "peak_alloc_mib": 4425.5,
+      "nvidia_smi_mib": 5270,
+      "doclang_valid": true,
+      "md_preview": "| Quarter       | Revenue   | Operating Income   | Net Margin   | YoY Growth   |\n|---------------|-----------|--------------------|--------------|--------------|\n| Q1 2026       | $1,240.5  | $310.2             | 25.0%        | +18.4%       |\n| Q2 2026       | $1,385.0  | $362.8             | 26.2%        | +21.1%       |\n| Q3 2026       | $1,512.4  | $408.3             | 27.0%        | +24.5%    ",
+      "doclang_preview": "<doclang><page_header><layer value=\"furniture\"/><location value=\"30\"/><location value=\"20\"/><location value=\"143\"/><location value=\"27\"/>FINANCIAL SUMMARY - FY2026 (USD MILLIONS)</page_header><table><location value=\"30\"/><location value=\"51\"/><location value=\"480\"/><location value=\"220\"/><ched/>Quarter<ched/>Revenue<ched/>Operating Income<ched/>Net"
+    },
+    {
+      "tag": "code_full",
+      "prompt": "<doclang>",
+      "elapsed_s": 4.085,
+      "pages_per_s": 0.24,
+      "output_tokens": 116,
+      "tok_per_s": 28.39,
+      "peak_alloc_mib": 4425.5,
+      "nvidia_smi_mib": 5270,
+      "doclang_valid": true,
+      "md_preview": "Appendix A Python Inference Snippet\n\n```\nfrom docling_core.transforms.deserializer.doclang import DocLangDocDeserializer\n\ndef parse_page(doclang_str: str) -> str:\n\ndoc = DocLangDocDeserializer().deserialize_str(doclang_str)\n\nreturn docexport_to_markdown()\n```\n\nNotice: Output preserves bounding box coordinates on a 512x512 grid.",
+      "doclang_preview": "<doclang><text><location value=\"30\"/><location value=\"26\"/><location value=\"119\"/><location value=\"32\"/>Appendix A Python Inference Snippet</text><code><label value=\"other\"/><location value=\"30\"/><location value=\"51\"/><location value=\"480\"/><location value=\"216\"/><content><![CDATA[from docling_core.transforms.deserializer.doclang import DocLangDocD"
+    },
+    {
+      "tag": "report_table_only",
+      "prompt": "<doclang> [<table>]",
+      "elapsed_s": 3.896,
+      "pages_per_s": 0.26,
+      "output_tokens": 98,
+      "tok_per_s": 25.16,
+      "peak_alloc_mib": 4753.8,
+      "nvidia_smi_mib": 5270,
+      "doclang_valid": true,
+      "md_preview": "| Model              | Params     |   VRAM (GiB) | Throughput   |\n|--------------------|------------|--------------|--------------|\n| Qwen4-35B-A3B      | 35B-A3B    |        12.86 | 71.2 tok/s   |\n| Unlimited-SVG      | 3.3B-A0.5B |         8.40 | SVG/page     |\n| Granite-Docling-V2 | 2.2B       |         5.80 | pages/sec    |",
+      "doclang_preview": "<doclang><table><ched/>Model<ched/>Params<ched/>VRAM (GiB)<ched/>Throughput<nl/><fcel/>Qwen4-35B-A3B<fcel/>35B-A3B<fcel/>12.86<fcel/>71.2 tok/s<nl/><fcel/>Unlimited-SVG<fcel/>3.3B-A0.5B<fcel/>8.40<fcel/>SVG/page<nl/><fcel/>Granite-Docling-V2<fcel/>2.2B<fcel/>5.80<fcel/>pages/sec<nl/></table></doclang>"
+    },
+    {
+      "tag": "report_ocr_only",
+      "prompt": "<doclang> [<ocr>]",
+      "elapsed_s": 5.443,
+      "pages_per_s": 0.18,
+      "output_tokens": 147,
+      "tok_per_s": 27.01,
+      "peak_alloc_mib": 4753.8,
+      "nvidia_smi_mib": 5270,
+      "doclang_valid": true,
+      "md_preview": "## 1. Executive Summary\n\nThis report evaluates local inference throughput on 24GB Ada Lovelace GPUs.\n\nKey metrics include tokens per second, peak VRAM, and page conversion latency.\n\n## 2. Benchmark Summary Table\n\n## 3. Memory Bandwidth Formula\n\nTPS\\_max = Bandwidth / (Active\\_Params × Bits / 8)\n\n## 4. Deployment Notes\n\n- Always sets skip\\_special\\_tokens=False when decoding DocLang.\n\n- Render PDF ",
+      "doclang_preview": "<doclang><page_header><layer value=\"furniture\"/>QUARTERLY INFRASTRUCTURE BENCHMARK REPORT (2026 Q4)</page_header><heading level=\"2\">1. Executive Summary</heading><text>This report evaluates local inference throughput on 24GB Ada Lovelace GPUs.</text><text>Key metrics include tokens per second, peak VRAM, and page conversion latency.</text><heading "
+    },
+    {
+      "tag": "report_ocr_layout",
+      "prompt": "<doclang> [<ocr>, <layout>]",
+      "elapsed_s": 7.077,
+      "pages_per_s": 0.14,
+      "output_tokens": 195,
+      "tok_per_s": 27.55,
+      "peak_alloc_mib": 4754.1,
+      "nvidia_smi_mib": 5270,
+      "doclang_valid": true,
+      "md_preview": "## 1. Executive Summary\n\nThis report evaluates local inference throughput on 24GB Ada Lovelace GPUs.\n\nKey metrics include tokens per second, peak VRAM, and page conversion latency.\n\n## 2. Benchmark Summary Table\n\n## 3. Memory Bandwidth Formula\n\nTPS\\_max = Bandwidth / (Active\\_Params × Bits / 8)\n\n## 4. Deployment Notes\n\n- Always sets skip\\_special\\_tokens=False when decoding DocLang.\n- Render PDF p",
+      "doclang_preview": "<doclang><page_header><layer value=\"furniture\"/><location value=\"30\"/><location value=\"18\"/><location value=\"177\"/><location value=\"23\"/>QUARTERLY INFRASTRUCTURE BENCHMARK REPORT (2026 Q4)</page_header><heading level=\"2\"><location value=\"30\"/><location value=\"40\"/><location value=\"82\"/><location value=\"45\"/>1. Executive Summary</heading><text><loca"
+    }
+  ],
+  "batch_runs": [
+    {
+      "batch_size": 1,
+      "elapsed_s": 6.871,
+      "pages_per_s": 0.15,
+      "total_tok_per_s": 28.96,
+      "peak_alloc_mib": 4425.5,
+      "nvidia_smi_mib": 5270
+    },
+    {
+      "batch_size": 4,
+      "elapsed_s": 7.741,
+      "pages_per_s": 0.52,
+      "total_tok_per_s": 102.82,
+      "peak_alloc_mib": 5046.4,
+      "nvidia_smi_mib": 5436
+    }
+  ]
+}

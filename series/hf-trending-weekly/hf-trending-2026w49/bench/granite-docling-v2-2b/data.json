@@ -1,0 +1,29 @@
+{
+  "model_id": "ibm-granite/granite-docling-v2-2b",
+  "date": "2026-12-05",
+  "week": 49,
+  "hardware": {
+    "gpu": "NVIDIA L4 (23,034 MiB, Ada sm_89, 300 GB/s, 72W)",
+    "cpu": "12 核 Intel Xeon @ 2.20GHz · 52 GiB RAM",
+    "os": "Ubuntu 24.04.4 LTS · CUDA 13.0 · PyTorch 2.14.1",
+    "engine": "Transformers 5.23+ (BF16) + docling-core"
+  },
+  "idle_vram_gib": 5.13,
+  "single_vram_gib": 5.15,
+  "batch4_vram_gib": 5.31,
+  "prompts": [
+    {"label": "<doclang> 全页", "tokens": 288, "s": 10.09},
+    {"label": "[<ocr>, <layout>]", "tokens": 195, "s": 7.08},
+    {"label": "[<ocr>] 纯文本", "tokens": 147, "s": 5.44},
+    {"label": "[<table>] 仅表格", "tokens": 98, "s": 3.90}
+  ],
+  "pages": [
+    {"label": "综合报告页 (288 tok)", "s": 10.09, "tps": 28.54},
+    {"label": "财务表格页 (199 tok)", "s": 6.86, "tps": 29.01},
+    {"label": "代码片段页 (116 tok)", "s": 4.09, "tps": 28.39}
+  ],
+  "batch": [
+    {"bsz": 1, "pages_s": 0.15, "tps": 28.96, "vram_gib": 5.15},
+    {"bsz": 4, "pages_s": 0.52, "tps": 102.82, "vram_gib": 5.31}
+  ]
+}

@@ -1,0 +1,11 @@
+消费级显卡能跑 Granite Docling V2 2B？ibm-granite/granite-docling-v2-2b 推理性能全实测（2026-12-05）
+
+从本周 Hugging Face 热榜（2026 年第 49 周）挑选适合本地部署的 ibm-granite/granite-docling-v2-2b，在 NVIDIA L4（23,034 MiB 显存 / 12 核 Xeon / 52 GiB 内存 / Ubuntu 24.04.4 LTS / CUDA 13.0）上完成部署与系统化推理压测。
+
+实测亮点：
+- 消费级显存红线：BF16 单页解析仅占 5.15 GiB（6–8 GB 卡轻松落地）；四页并发 Batch=4 仅 5.31 GiB
+- 批处理吞吐扩展：Batch 1→4 吞吐从 0.15 跃升至 0.52 页/秒（102.8 tok/s），提速 3.47×，仅多占 0.16 GiB 显存
+- 按需提示词省算力：同一综合报告页，<doclang> 全页 288 tok (10.09s) vs [<table>] 仅 98 tok (3.90s)，提速 2.59×、省 66% token
+- 效果抽检与瑕疵：6/6 组无损转 Markdown，财务表格数值 100% 精准；但代码页出现 1 处漏点粘连（docexport_to_markdown），严谨归档需配合复核
+
+模型地址：https://huggingface.co/ibm-granite/granite-docling-v2-2b
