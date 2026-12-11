@@ -1,0 +1,79 @@
+{
+ "_meta": {
+  "source": "https://github.com/trending?since=weekly",
+  "captured": "2026-12-11 17:00:48 +0800 (Asia/Shanghai)",
+  "order": "trending repos page order (no overlap with w48-w49)",
+  "timezone": "Asia/Shanghai",
+  "week": 50
+ },
+ "openui": {
+  "rank": 1,
+  "orig_rank": 1,
+  "owner": "thesysdev",
+  "repo": "openui",
+  "week": 5893,
+  "total": 22576,
+  "language": "TypeScript",
+  "license": "MIT",
+  "created": "2024-12-02",
+  "latest": "server@0.9.0",
+  "what": "围绕紧凑流式语言 OpenUI Lang 的生成式 UI 开源标准",
+  "short": "生成式 UI 开源标准"
+ },
+ "magnitude": {
+  "rank": 2,
+  "orig_rank": 2,
+  "owner": "magnitudedev",
+  "repo": "magnitude",
+  "week": 6347,
+  "total": 16977,
+  "language": "Rust",
+  "license": "Apache-2.0",
+  "created": "2026-06-12",
+  "latest": "cli@0.3.26",
+  "what": "跨 GPU/内存/SSD 三级流式铺展 MoE 大模型的 Rust 推理引擎",
+  "short": "三级流式 MoE 推理引擎"
+ },
+ "basalt": {
+  "rank": 3,
+  "orig_rank": 3,
+  "owner": "jesdga95",
+  "repo": "basalt",
+  "week": 2859,
+  "total": 5855,
+  "language": "C++",
+  "license": "MIT",
+  "created": "2026-10-06",
+  "latest": "v0.7.3",
+  "what": "专为 NVIDIA Blackwell 架构极致优化的 C++ 本地推理引擎",
+  "short": "Blackwell 专属推理引擎"
+ },
+ "openworker": {
+  "rank": 4,
+  "orig_rank": 4,
+  "owner": "andrewyng",
+  "repo": "openworker",
+  "week": 2909,
+  "total": 23005,
+  "language": "Python",
+  "license": "MIT",
+  "created": "2026-07-20",
+  "latest": "v0.3.1 / main",
+  "what": "吴恩达发起的治理优先 AI 桌面协作应用与 Agent 运行时",
+  "short": "治理优先 AI 桌面与 SDK"
+ },
+ "designmd": {
+  "rank": 5,
+  "orig_rank": 5,
+  "owner": "VoltAgent",
+  "repo": "awesome-design-md",
+  "week": 6790,
+  "total": 138901,
+  "language": "Markdown",
+  "license": "MIT",
+  "created": "2026-03-31",
+  "latest": "134 套规范",
+  "what": "收录 134 个品牌设计系统分析的 DESIGN.md 精选合集",
+  "short": "134 套品牌 DESIGN.md"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "brand": "GitHub",
+ "title_suffix": "周热榜项目",
+ "top": "Top 5",
+ "date": "2026 · 第 50 周 · 12月11日",
+ "sub1": "生成式 UI · 三级流式推理 · Blackwell 引擎 · 治理桌面 · DESIGN.md",
+ "sub2": "五张全新面孔，横跨前端生成、本地推理与智能体安全治理",
+ "metric": "week",
+ "metric_label": "本周",
+ "metric_prefix": "+",
+ "desc_key": "short",
+ "descs_wide": {
+  "openui": "生成式 UI 开源标准",
+  "magnitude": "三级流式 MoE 推理引擎",
+  "basalt": "Blackwell 专属推理引擎",
+  "openworker": "治理优先 AI 桌面与 SDK",
+  "awesome-design-md": "134 套品牌 DESIGN.md"
+ }
+}

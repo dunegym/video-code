@@ -1,0 +1,23 @@
+GitHub 周热榜开发者 Top 5（2026 年第 50 周 · 12 月 11 日）｜口袋里的 DSH、机器证明兜底 AI 优化、飞书 CLI 网关与十年非白板名录
+
+#5 David Nguyen / @hoangsvit — 代表项目 hoangsvit/google-ai：经 ADB 与 Frida 探测 Google AI 订阅与试用优惠的 Textual 终端仪表盘
+开发者：https://github.com/hoangsvit
+项目：https://github.com/hoangsvit/google-ai
+
+#4 lauren / @poteto — 代表项目 poteto/hiring-without-whiteboards：xAI 与 React Compiler 核心成员维护近十年的社区众包非白板面试公司名录
+开发者：https://github.com/poteto
+项目：https://github.com/poteto/hiring-without-whiteboards
+
+#3 DeepCold / @deepcoldy — 代表项目 deepcoldy/botmux：将 30+ 编码 CLI 桥接到飞书与企业微信的团队协作网关与原生 macOS 应用
+开发者：https://github.com/deepcoldy
+项目：https://github.com/deepcoldy/botmux
+
+#2 Kim Morrison / @kim-em — 代表项目 kim-em/lean-zip：用 1,100+ 机器证明定理兜底编码智能体自动优化的纯 Lean 4 压缩库
+开发者：https://github.com/kim-em
+项目：https://github.com/kim-em/lean-zip
+
+#1 Chimney / @ccch1mneyyy — 代表项目 ccch1mneyyy/dsh-Go：内置 Ubuntu 与 PRoot、免 Root 手机本机运行并可遥控电脑的 DeepSeek Harness 应用
+开发者：https://github.com/ccch1mneyyy
+项目：https://github.com/ccch1mneyyy/dsh-Go
+
+数据来源：GitHub Trending 开发者周榜（https://github.com/trending/developers?since=weekly），名次为按页面原序跳过近两周已详细介绍项后的前五（本周前五均无往期重合，保留页面原序），介绍每位开发者上榜的代表项目。

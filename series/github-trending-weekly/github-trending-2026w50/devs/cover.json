@@ -1,0 +1,19 @@
+{
+ "brand": "GitHub",
+ "title_suffix": "周热榜开发者",
+ "top": "Top 5",
+ "date": "2026 · 第 50 周 · 12月11日",
+ "sub1": "口袋 DSH · Lean 形式化压缩 · 飞书 CLI 网关 · 非白板名录 · 订阅探测",
+ "sub2": "认识本周最热五位开发者，拆解他们凭此上榜的代表项目",
+ "metric": "total",
+ "metric_label": "代表仓星",
+ "metric_prefix": "",
+ "desc_key": "short",
+ "descs_wide": {
+  "dsh-Go": "Chimney · 口袋里的 DSH",
+  "lean-zip": "Kim Morrison · Lean 压缩库",
+  "botmux": "DeepCold · 飞书 CLI 网关",
+  "hiring-without-whiteboards": "lauren · 非白板面试名录",
+  "google-ai": "David Nguyen · 订阅探测终端"
+ }
+}

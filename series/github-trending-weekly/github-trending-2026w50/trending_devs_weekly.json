@@ -1,0 +1,208 @@
+{
+  "snapshot_bj": "2026-12-11T17:00:48.685097+08:00",
+  "snapshot_pst": "2026-12-11T01:00:48.685097-08:00",
+  "url": "https://github.com/trending/developers?since=weekly",
+  "count": 25,
+  "items": [
+    {
+      "page_rank": 1,
+      "login": "ccch1mneyyy",
+      "name": "Chimney",
+      "popular_repo": "ccch1mneyyy/dsh-Go",
+      "popular_repo_desc": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+      "avatar_url": "https://avatars.githubusercontent.com/u/268149062?s=96&v=4"
+    },
+    {
+      "page_rank": 2,
+      "login": "kim-em",
+      "name": "Kim Morrison",
+      "popular_repo": "kim-em/lean-zip",
+      "popular_repo_desc": "",
+      "avatar_url": "https://avatars.githubusercontent.com/u/477956?s=96&v=4"
+    },
+    {
+      "page_rank": 3,
+      "login": "deepcoldy",
+      "name": "DeepCold",
+      "popular_repo": "deepcoldy/botmux",
+      "popular_repo_desc": "Bridge Feishu/Lark to AI coding CLIs — Claude Code, Codex, Antigravity, Grok, Pi, OpenCode… every DM, group or topic spawns its own live-…",
+      "avatar_url": "https://avatars.githubusercontent.com/u/10922642?s=96&v=4"
+    },
+    {
+      "page_rank": 4,
+      "login": "poteto",
+      "name": "lauren",
+      "popular_repo": "poteto/hiring-without-whiteboards",
+      "popular_repo_desc": "⭐️ Companies that don't have a broken hiring process",
+      "avatar_url": "https://avatars.githubusercontent.com/u/1390709?s=96&v=4"
+    },
+    {
+      "page_rank": 5,
+      "login": "hoangsvit",
+      "name": "David Nguyen",
+      "popular_repo": "hoangsvit/google-ai",
+      "popular_repo_desc": "A terminal toolkit for Windows and macOS to inspect Google AI Pro offers through Android, ADB, Frida and Google Play. The shared Textual …",
+      "avatar_url": "https://avatars.githubusercontent.com/u/11882322?s=96&v=4"
+    },
+    {
+      "page_rank": 6,
+      "login": "RockChinQ",
+      "name": "🍪",
+      "popular_repo": "RockChinQ/free-one-api",
+      "popular_repo_desc": "LLM 逆向工程接口管理 | 通过标准 OpenAI API 访问 ChatGPT / gpt4free / Bard / Claude / HuggingChat / 通义千问 等 AI 的破解版 || ChatGPT reverse engineering API ma…",
+      "avatar_url": "https://avatars.githubusercontent.com/u/45992437?s=96&v=4"
+    },
+    {
+      "page_rank": 7,
+      "login": "pbakaus",
+      "name": "Paul Bakaus",
+      "popular_repo": "pbakaus/impeccable",
+      "popular_repo_desc": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "avatar_url": "https://avatars.githubusercontent.com/u/43004?s=96&v=4"
+    },
+    {
+      "page_rank": 8,
+      "login": "jackulau",
+      "name": "Jack Lau",
+      "popular_repo": "jackulau/coding.sh",
+      "popular_repo_desc": "Open-source, local-first observability and evals for AI agents: see what Claude Code, Codex, Cursor and others did and what it cost.",
+      "avatar_url": "https://avatars.githubusercontent.com/u/72348727?s=96&v=4"
+    },
+    {
+      "page_rank": 9,
+      "login": "backnotprop",
+      "name": "Michael Ramos",
+      "popular_repo": "backnotprop/plannotator",
+      "popular_repo_desc": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedba…",
+      "avatar_url": "https://avatars.githubusercontent.com/u/7244317?s=96&v=4"
+    },
+    {
+      "page_rank": 10,
+      "login": "tt-a1i",
+      "name": "tt-a1i",
+      "popular_repo": "tt-a1i/archify",
+      "popular_repo_desc": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video an…",
+      "avatar_url": "https://avatars.githubusercontent.com/u/53142663?s=96&v=4"
+    },
+    {
+      "page_rank": 11,
+      "login": "p-e-w",
+      "name": "Philipp Emanuel Weidmann",
+      "popular_repo": "p-e-w/heretic",
+      "popular_repo_desc": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+      "avatar_url": "https://avatars.githubusercontent.com/u/2702526?s=96&v=4"
+    },
+    {
+      "page_rank": 12,
+      "login": "trueadm",
+      "name": "Dominic Gannaway",
+      "popular_repo": "",
+      "popular_repo_desc": "",
+      "avatar_url": "https://avatars.githubusercontent.com/u/1519870?s=96&v=4"
+    },
+    {
+      "page_rank": 13,
+      "login": "hrydgard",
+      "name": "Henrik Rydgård",
+      "popular_repo": "hrydgard/ppsspp",
+      "popular_repo_desc": "A PSP emulator for Android, Windows, Mac, Linux and iOS, written in C++. Want to contribute? Join us on Discord at https://discord.gg/5NJ…",
+      "avatar_url": "https://avatars.githubusercontent.com/u/130929?s=96&v=4"
+    },
+    {
+      "page_rank": 14,
+      "login": "koala73",
+      "name": "Elie Habib",
+      "popular_repo": "koala73/worldmonitor",
+      "popular_repo_desc": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, market…",
+      "avatar_url": "https://avatars.githubusercontent.com/u/996596?s=96&v=4"
+    },
+    {
+      "page_rank": 15,
+      "login": "SamuelSchlesinger",
+      "name": "Samuel Schlesinger",
+      "popular_repo": "SamuelSchlesinger/HashMath",
+      "popular_repo_desc": "A proof of concept of a shared mathematical environment without need for version control or naming synchronization.",
+      "avatar_url": "https://avatars.githubusercontent.com/u/10200200?s=96&v=4"
+    },
+    {
+      "page_rank": 16,
+      "login": "sam-goodwin",
+      "name": "sam",
+      "popular_repo": "sam-goodwin/whisperX",
+      "popular_repo_desc": "WhisperX: Automatic Speech Recognition with Word-level Timestamps (& Diarization)",
+      "avatar_url": "https://avatars.githubusercontent.com/u/38672686?s=96&v=4"
+    },
+    {
+      "page_rank": 17,
+      "login": "lfnovo",
+      "name": "Luis Novo",
+      "popular_repo": "lfnovo/open-notebook",
+      "popular_repo_desc": "An Open Source implementation of Notebook LM with more flexibility and features",
+      "avatar_url": "https://avatars.githubusercontent.com/u/579178?s=96&v=4"
+    },
+    {
+      "page_rank": 18,
+      "login": "zhayujie",
+      "name": "zhayujie",
+      "popular_repo": "zhayujie/CowAgent",
+      "popular_repo_desc": "Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agen…",
+      "avatar_url": "https://avatars.githubusercontent.com/u/26161723?s=96&v=4"
+    },
+    {
+      "page_rank": 19,
+      "login": "mvanhorn",
+      "name": "Matt Van Horn",
+      "popular_repo": "mvanhorn/last30days-skill",
+      "popular_repo_desc": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sou…",
+      "avatar_url": "https://avatars.githubusercontent.com/u/455140?s=96&v=4"
+    },
+    {
+      "page_rank": 20,
+      "login": "derekross",
+      "name": "Derek Ross",
+      "popular_repo": "derekross/omamobile",
+      "popular_repo_desc": "Omamobile: an independent community project running Omarchy on phones. Arch Linux ARM, Hyprland and Omarchy on a mainline kernel (work in…",
+      "avatar_url": "https://avatars.githubusercontent.com/u/755144?s=96&v=4"
+    },
+    {
+      "page_rank": 21,
+      "login": "elie222",
+      "name": "Elie Steinbock",
+      "popular_repo": "elie222/rakazo",
+      "popular_repo_desc": "Open-source Grok Bot alternative. Choose your own model and sandbox.",
+      "avatar_url": "https://avatars.githubusercontent.com/u/3090527?s=96&v=4"
+    },
+    {
+      "page_rank": 22,
+      "login": "dogancanbakir",
+      "name": "Dogan Can Bakir",
+      "popular_repo": "",
+      "popular_repo_desc": "",
+      "avatar_url": "https://avatars.githubusercontent.com/u/65292895?s=96&v=4"
+    },
+    {
+      "page_rank": 23,
+      "login": "code-yeongyu",
+      "name": "YeonGyu-Kim",
+      "popular_repo": "code-yeongyu/oh-my-openagent",
+      "popular_repo_desc": "OmO: Just type \"mass ulw\" keyword with your prompt. Now you are the master of graph engineering.",
+      "avatar_url": "https://avatars.githubusercontent.com/u/11153873?s=96&v=4"
+    },
+    {
+      "page_rank": 24,
+      "login": "slavakurilyak",
+      "name": "Slava Kurilyak",
+      "popular_repo": "slavakurilyak/awesome-ai-agents",
+      "popular_repo_desc": "Awesome list of 300+ agentic AI resources",
+      "avatar_url": "https://avatars.githubusercontent.com/u/6625584?s=96&v=4"
+    },
+    {
+      "page_rank": 25,
+      "login": "t8y2",
+      "name": "t8y2",
+      "popular_repo": "t8y2/dbx",
+      "popular_repo_desc": "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, a…",
+      "avatar_url": "https://avatars.githubusercontent.com/u/77960507?s=96&v=4"
+    }
+  ]
+}

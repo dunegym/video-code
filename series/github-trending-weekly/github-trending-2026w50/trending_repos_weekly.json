@@ -1,0 +1,198 @@
+{
+  "snapshot_bj": "2026-12-11T17:00:48.685097+08:00",
+  "snapshot_pst": "2026-12-11T01:00:48.685097-08:00",
+  "url": "https://github.com/trending?since=weekly",
+  "count": 19,
+  "items": [
+    {
+      "page_rank": 1,
+      "repo": "thesysdev/openui",
+      "owner": "thesysdev",
+      "name": "openui",
+      "language": "TypeScript",
+      "total_stars": 22576,
+      "week_stars": 5893,
+      "description": "The Open Standard for Generative UI"
+    },
+    {
+      "page_rank": 2,
+      "repo": "magnitudedev/magnitude",
+      "owner": "magnitudedev",
+      "name": "magnitude",
+      "language": "Rust",
+      "total_stars": 16977,
+      "week_stars": 6347,
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU."
+    },
+    {
+      "page_rank": 3,
+      "repo": "jesdga95/basalt",
+      "owner": "jesdga95",
+      "name": "basalt",
+      "language": "C++",
+      "total_stars": 5855,
+      "week_stars": 2859,
+      "description": "Local inference engine optimized for NVIDIA Blackwell"
+    },
+    {
+      "page_rank": 4,
+      "repo": "andrewyng/openworker",
+      "owner": "andrewyng",
+      "name": "openworker",
+      "language": "Python",
+      "total_stars": 23005,
+      "week_stars": 2909,
+      "description": ""
+    },
+    {
+      "page_rank": 5,
+      "repo": "VoltAgent/awesome-design-md",
+      "owner": "VoltAgent",
+      "name": "awesome-design-md",
+      "language": "Unknown",
+      "total_stars": 138901,
+      "week_stars": 6790,
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI."
+    },
+    {
+      "page_rank": 6,
+      "repo": "Niko1221/Strata",
+      "owner": "Niko1221",
+      "name": "Strata",
+      "language": "C++",
+      "total_stars": 60153,
+      "week_stars": 9398,
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware."
+    },
+    {
+      "page_rank": 7,
+      "repo": "bitcoin/bitcoin",
+      "owner": "bitcoin",
+      "name": "bitcoin",
+      "language": "C++",
+      "total_stars": 92343,
+      "week_stars": 1566,
+      "description": "Bitcoin Core integration/staging tree"
+    },
+    {
+      "page_rank": 8,
+      "repo": "stablyai/orca",
+      "owner": "stablyai",
+      "name": "orca",
+      "language": "TypeScript",
+      "total_stars": 174313,
+      "week_stars": 18651,
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
+    },
+    {
+      "page_rank": 9,
+      "repo": "jundot/omlx",
+      "owner": "jundot",
+      "name": "omlx",
+      "language": "Python",
+      "total_stars": 25423,
+      "week_stars": 1179,
+      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar"
+    },
+    {
+      "page_rank": 10,
+      "repo": "Infisical/infisical",
+      "owner": "Infisical",
+      "name": "infisical",
+      "language": "TypeScript",
+      "total_stars": 33703,
+      "week_stars": 2610,
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents."
+    },
+    {
+      "page_rank": 11,
+      "repo": "laravel/rust",
+      "owner": "laravel",
+      "name": "rust",
+      "language": "TypeScript",
+      "total_stars": 3166,
+      "week_stars": 945,
+      "description": "Laravel Rust is a full-stack web framework for ambitious applications."
+    },
+    {
+      "page_rank": 12,
+      "repo": "laravel/rust-framework",
+      "owner": "laravel",
+      "name": "rust-framework",
+      "language": "Rust",
+      "total_stars": 1263,
+      "week_stars": 349,
+      "description": "Laravel is a web application framework for building ambitious applications. This is the framework implementation in Rust."
+    },
+    {
+      "page_rank": 13,
+      "repo": "ArnasDon/wacrm",
+      "owner": "ArnasDon",
+      "name": "wacrm",
+      "language": "TypeScript",
+      "total_stars": 4345,
+      "week_stars": 1372,
+      "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it."
+    },
+    {
+      "page_rank": 14,
+      "repo": "BitterSecurity/Decepticon",
+      "owner": "BitterSecurity",
+      "name": "Decepticon",
+      "language": "Python",
+      "total_stars": 10796,
+      "week_stars": 3337,
+      "description": "Autonomous Hacking Agent for Red Team"
+    },
+    {
+      "page_rank": 15,
+      "repo": "cursor/plugins",
+      "owner": "cursor",
+      "name": "plugins",
+      "language": "TypeScript",
+      "total_stars": 23200,
+      "week_stars": 1756,
+      "description": "Cursor plugin specification and official plugins"
+    },
+    {
+      "page_rank": 16,
+      "repo": "unslothai/unsloth",
+      "owner": "unslothai",
+      "name": "unsloth",
+      "language": "Python",
+      "total_stars": 83238,
+      "week_stars": 2496,
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more."
+    },
+    {
+      "page_rank": 17,
+      "repo": "tt-a1i/archify",
+      "owner": "tt-a1i",
+      "name": "archify",
+      "language": "JavaScript",
+      "total_stars": 107663,
+      "week_stars": 4584,
+      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more."
+    },
+    {
+      "page_rank": 18,
+      "repo": "figma/mcp-server-guide",
+      "owner": "figma",
+      "name": "mcp-server-guide",
+      "language": "Python",
+      "total_stars": 2585,
+      "week_stars": 304,
+      "description": "A guide on how to use the Figma MCP server"
+    },
+    {
+      "page_rank": 19,
+      "repo": "langbot-app/LangBot",
+      "owner": "langbot-app",
+      "name": "LangBot",
+      "language": "Python",
+      "total_stars": 22443,
+      "week_stars": 1916,
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica"
+    }
+  ]
+}

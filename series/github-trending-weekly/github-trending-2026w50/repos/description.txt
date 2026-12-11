@@ -1,0 +1,18 @@
+GitHub 周热榜项目 Top 5（2026 年第 50 周 · 12 月 11 日）｜本地推理引擎两极分化、治理优先桌面智能体与生成式 UI 新标准
+
+#5 VoltAgent/awesome-design-md：收录 134 个品牌设计系统分析的 DESIGN.md 纯文本规范合集（本周 +6,790 ★）
+https://github.com/VoltAgent/awesome-design-md
+
+#4 andrewyng/openworker：吴恩达发起的治理优先 AI 桌面协作应用与可嵌入 Agent 运行时框架（本周 +2,909 ★）
+https://github.com/andrewyng/openworker
+
+#3 jesdga95/basalt：专为 NVIDIA Blackwell 架构（sm_120/sm_121）极致优化的 C++ 本地推理引擎（本周 +2,859 ★）
+https://github.com/jesdga95/basalt
+
+#2 magnitudedev/magnitude：跨 GPU、系统内存与 NVMe SSD 三级流式铺展超稀疏 MoE 大模型的 Rust 本地推理引擎（本周 +6,347 ★）
+https://github.com/magnitudedev/magnitude
+
+#1 thesysdev/openui：围绕紧凑流式语言 OpenUI Lang 构建的全栈、框架无关生成式 UI 开源标准与运行时（本周 +5,893 ★）
+https://github.com/thesysdev/openui
+
+数据来源：GitHub Trending 项目周榜（https://github.com/trending?since=weekly），名次为按页面原序跳过近两周已详细介绍项目后的前五（本周前五均无往期重合，保留页面原序）。
