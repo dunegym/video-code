@@ -17,9 +17,6 @@
 - 周次 = 启动日所在 ISO 周历周（周一为一周之始）。
 - 主目录：`series/hf-trending-weekly/hf-trending-<year>w<week>/`（存放周热榜 Top 5 全部产物）。
 - 实测子目录：`series/hf-trending-weekly/hf-trending-<year>w<week>/bench/<model_slug>/`（每个适合本地部署的模型独立一个子目录，互不覆盖）。
-- 参考实例：
-  - 热榜：`series/hf-trending-weekly/hf-trending-2026w48/`
-  - 实测：`single/ternary-bonsai-2.5-27b-colab/`
 
 ## 2. 周热榜期：榜单获取与合并去重
 

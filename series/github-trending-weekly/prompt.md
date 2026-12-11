@@ -17,7 +17,6 @@
   - `devs/`：Trending 开发者前五期产物，对外统一称 **"GitHub 周热榜开发者 Top 5"**（或"GitHub 开发者周热榜 Top 5"）。
   - `raw/`：两份榜单的原始依据。
   - 标题、口播、封面、字幕、简介、交付文字中的期别名称保持一致。
-- 参考实例：管线与脚本结构可参考 `series/github-trending-weekly/github-trending-2026w47/`（历史期曾按 `ai/` 与 `other/` 拆期，如今规则改为 `repos/` 与 `devs/`）。
 
 ## 2. 榜单获取（同次快照，双榜并行）
 
