@@ -10,9 +10,10 @@ VOICE = "male-qn-jingying"
 SPEED = 1.1
 
 TONES_ALL = [
-    # Chinese polyphones
+    # Chinese polyphones (specific multi-char phrases only; never bare single-char overrides)
     "重新/(chong2)(xin1)", "重排/(chong2)(pai2)", "重验/(chong2)(yan4)", "重用/(chong2)(yong4)",
     "重要/(zhong4)(yao4)", "重度/(zhong4)(du4)", "重型/(zhong4)(xing2)", "笨重/(ben4)(zhong4)",
+    "值得/(zhi2)(de2)", "装得下/(zhuang1)(de5)(xia4)",
     "执行/(zhi2)(xing2)", "行里/(hang2)(li3)", "一行/(yi4)(hang2)", "银行/(yin2)(hang2)",
     "还是/(hai2)(shi4)", "还有/(hai2)(you3)", "还没/(hai2)(mei2)", "还能/(hai2)(neng2)",
     "还把/(hai2)(ba3)", "还在/(hai2)(zai4)", "还要/(hai2)(yao4)", "还支持/(hai2)(zhi1)(chi2)",
@@ -21,41 +22,30 @@ TONES_ALL = [
     "只读/(zhi3)(du2)", "只留/(zhi3)(liu2)", "只放/(zhi3)(fang4)", "只做/(zhi3)(zuo4)",
     "只盯/(zhi3)(ding1)", "只写/(zhi3)(xie3)", "只激活/(zhi3)(ji1)(huo2)", "只暴露/(zhi3)(bao4)(lu4)",
     "只开放/(zhi3)(kai1)(fang4)", "只跑/(zhi3)(pao3)",
-    "调度/(diao4)(du4)", "调用/(diao4)(yong4)", "调优/(tiao2)(you1)", "调试/(tiao2)(shi4)",
+    "调度/(diao4)(du4)", "调用/(diao4)(yong4)", "调试/(tiao2)(shi4)",
     "校验/(jiao4)(yan4)", "卡片/(ka3)(pian4)", "卡住/(ka3)(zhu4)", "加载/(jia1)(zai4)",
     "星数/(xing1)(shu4)", "数量/(shu4)(liang4)", "数据/(shu4)(ju4)",
-    "差距/(cha1)(ju4)", "差异/(cha1)(yi4)", "差/(cha1)",
-    "铺展/(pu1)(zhan3)", "切分/(qie1)(fen1)", "省去/(sheng3)(qu4)", "省掉/(sheng3)(diao4)",
-    "长在/(zhang3)(zai4)", "藏着/(cang2)(zhe5)", "得/(dei3)",
-    # Repos w50 terms
+    "差距/(cha1)(ju4)", "差异/(cha1)(yi4)",
+    "铺展/(pu1)(zhan3)", "切分/(qie1)(fen1)",
+    "长在/(zhang3)(zai4)", "藏着/(cang2)(zhe5)",
+    # Repos w50 terms (model names & numbers in Chinese pronunciation)
     "thesysdev/thesys dev", "openui/Open U I", "OpenUI Lang/Open U I Lang",
     "Thesys/Thesys", "React/React", "Vue/Vue", "Svelte/Svelte", "Angular/Angular",
     "SwiftUI/Swift U I", "Jetpack Compose/Jetpack Compose",
     "Slack/Slack", "Teams/Teams", "Discord/Discord", "Telegram/Telegram", "WhatsApp/WhatsApp",
-    "AG-UI/A G U I", "A2UI/A two U I", "JSON/J S O N", "TypeScript/TypeScript", "Python/Python",
+    "AG-UI/A G U I", "A2UI/A 二 U I", "JSON/J S O N", "TypeScript/TypeScript", "Python/Python",
     "magnitudedev/magnitude dev", "magnitude/Magnitude", "Rust/Rust",
     "MoE/M o E", "NVMe/N V M e", "KV/K V", "GPU/G P U", "CPU/C P U", "NVIDIA/NVIDIA",
     "AMD/A M D", "Intel/Intel", "Mac/Mac", "PC/P C",
-    "jesdga95/jesdga ninety five", "basalt/Basalt", "Blackwell/Blackwell",
-    "DGX Spark/D G X Spark", "CUDA 13/CUDA thirteen", "NVFP4/N V F P four", "MXFP8/M X F P eight",
-    "Qwen4-35B-A3B/Qwen four thirty five B A three B", "Qwen4/Qwen four",
-    "RTX 5090/R T X fifty ninety", "Unsloth/Un sloth", "OpenAI/Open A I", "Anthropic/Anthropic",
+    "jesdga95/jesdga 九五", "basalt/Basalt", "Blackwell/Blackwell",
+    "DGX Spark/D G X Spark", "CUDA 13/CUDA 十三", "NVFP4/N V F P 四", "MXFP8/M X F P 八",
+    "Qwen4-35B-A3B/千问四 三十五 B A 三 B", "Qwen4/千问四",
+    "RTX 5090/R T X 五零九零", "Unsloth/Un sloth", "OpenAI/Open A I", "Anthropic/Anthropic",
     "openworker/Open Worker", "Tauri/Tauri", "harness SDK/harness S D K",
     "OpenShell/Open Shell", "Docker/Docker", "Windows/Windows",
     "VoltAgent/Volt Agent", "awesome-design-md/awesome design M D",
     "DESIGN.md/design M D", "AGENTS.md/agents M D", "Google Stitch/Google Stitch",
     "Vibe Coding/Vibe Coding", "Figma/Figma", "Markdown/Markdown",
-    # Devs w50 terms
-    "Chimney/Chimney", "dsh-Go/D S H Go", "DeepSeek Harness/Deep Seek Harness", "DeepSeek/Deep Seek",
-    "Flutter/Flutter", "Ubuntu/Ubuntu", "Node/Node", "PRoot/P Root", "Root/Root",
-    "Termux/Termux", "SSH/S S H", "iOS/i O S",
-    "Kim Morrison/Kim Morrison", "kim-em/kim e m", "lean-zip/lean zip", "Lean 4/Lean four", "Lean/Lean",
-    "DeepMind/Deep Mind", "DEFLATE/deflate", "Zlib/Z lib", "Gzip/G zip", "miniz_oxide/miniz oxide",
-    "DeepCold/Deep Cold", "botmux/bot mux", "macOS/mac O S", "Swift/Swift", "Linux/Linux", "PR/P R",
-    "lauren/lauren", "poteto/poteto", "xAI/x A I", "React Compiler/React Compiler",
-    "hiring-without-whiteboards/hiring without whiteboards", "brainmaxxing/brain maxing", "how/how",
-    "David Nguyen/David Nguyen", "ePlus-DEV/e Plus dev", "google-ai/google A I",
-    "Textual/Textual", "ADB/A D B", "Frida/Frida", "Google Play/Google Play", "Google AI/Google A I",
 ]
 
 

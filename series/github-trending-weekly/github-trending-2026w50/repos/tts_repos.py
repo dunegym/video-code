@@ -134,28 +134,32 @@ def do_scene(scene: str, sents: list, force: bool = False):
     segs.append(np.zeros(int(LEAD * sr_ref), dtype=np.float32))
     scene_tones = []
 
-    for idx, sent in enumerate(sents):
+    for idx, item in enumerate(sents):
+        if isinstance(item, tuple):
+            tts_sent, sub_sent = item
+        else:
+            tts_sent = sub_sent = item
         stem = AUD / f"{scene}_s{idx}"
         flac = stem.with_suffix(".flac")
         meta_p = stem.with_suffix(".meta.json")
-        tones = tones_for(sent)
+        tones = tones_for(tts_sent)
         scene_tones.extend(tones)
 
         cached = flac.exists() and meta_p.exists()
         if cached:
             m = json.loads(meta_p.read_text(encoding="utf-8"))
             cached = (
-                m.get("text") == sent
+                m.get("text") == tts_sent
                 and m.get("tones") == tones
                 and m.get("voice") == VOICE
                 and m.get("speed") == SPEED
                 and m.get("model") == MODEL
             )
         if force or not cached:
-            info, _ = synthesize_sentence(sent, flac)
-            meta = {"model": MODEL, "voice": VOICE, "speed": SPEED, "text": sent, "tones": tones, "info": info}
+            info, _ = synthesize_sentence(tts_sent, flac)
+            meta = {"model": MODEL, "voice": VOICE, "speed": SPEED, "text": tts_sent, "sub_text": sub_sent, "tones": tones, "info": info}
             meta_p.write_text(json.dumps(meta, ensure_ascii=False, indent=2), encoding="utf-8")
-            print(f"  synth {stem.name} ({len(sent)} chars)", flush=True)
+            print(f"  synth {stem.name} ({len(tts_sent)} chars)", flush=True)
         else:
             print(f"  cached {stem.name}", flush=True)
 
@@ -166,9 +170,9 @@ def do_scene(scene: str, sents: list, force: bool = False):
 
         s_start = t
         s_end = t + dur
-        cues.append({"text": sent, "start": round(s_start, 3), "end": round(s_end, 3)})
+        cues.append({"text": sub_sent, "start": round(s_start, 3), "end": round(s_end, 3)})
 
-        lines = split_lines(sent)
+        lines = split_lines(sub_sent)
         if len(lines) == 1:
             subs.append({"text": lines[0].strip().rstrip("，。；："), "start": round(s_start, 3), "end": round(s_end, 3)})
         else:
