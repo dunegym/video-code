@@ -4,10 +4,10 @@ ORDER = ["S01_Intro", "S02_WeightsSetup", "S03_LoopStaged", "S04_SongsVRAM", "S0
 
 SCENES = {
     "S01_Intro": [
-        "今天是 2026 年 12 月 12 日，我们进入第 50 周 Hugging Face 热榜的第三期、也是本周最后一期上机实测：ACE-Music/ACE-Music-V1-Flash。",
+        "今天是 2026 年 12 月 12 日，我们带来第 50 周 Hugging Face 热榜模型的上机实测：ACE-Music/ACE-Music-V1-Flash。",
         "它把 Qwen3.5-2B 改造成循环 Transformer，再接 2B DiT 和卷积解码器，号称在消费级显卡上就能比播放更快地流式写出 48 kHz 立体声整曲。",
         "今天我们就把它的官方 acemusic 0.1.0 运行时拉到单张 NVIDIA L4 显卡上，实测循环深度、流式并行与分段卸载的真实速度、显存占用和踩坑细节。",
-        "硬件环境依然是单张 NVIDIA L4，Ada Lovelace 架构、24 GB 显存、300 GB/s 带宽、72 瓦 TDP，配十二核 Xeon 与 53 GB 内存，Ubuntu 24.04.5 LTS，CUDA 13.0。",
+        "硬件环境采用单张 NVIDIA L4，Ada Lovelace 架构、24 GB 显存、300 GB/s 带宽、72 瓦 TDP，配十二核 Xeon 与 53 GB 内存，Ubuntu 24.04.5 LTS，CUDA 13.0。",
     ],
     "S02_WeightsSetup": [
         "先拆解磁盘权重结构，搞清每一份显存花在哪里。",
@@ -35,6 +35,6 @@ SCENES = {
         "第一个坑：vLLM 后端务必加 --gpu-memory-utilization 0.30，否则语言模型抢光显存会把后面的 DiT 挤崩。",
         "第二个坑：尝试 --lm-backend transformers 加分段模式时，冷启动预热超过 360 秒直接超时，在 NVIDIA 显卡上还是老老实实走 vLLM 后端；另外 Loop 1 预热偶发 CUDA 内存碎片报错，建议配环境变量 expandable_segments。",
         "第三个取舍：8 到 12 GB 显卡只能靠 --staged 分段或社区 audio.cpp 方案换空间，但要接受速度跌到 0.5 倍实时以下；16 GB 以上显卡直接上 FP8 加 Loop 2 流式并行，既能稳压在 13.5 GB 显存内，又能享受 1.5 倍以上实时生成。",
-        "屏幕右侧给出了 L4 实测通过的一键启动命令。至此，2026 第 50 周热榜与全部三期本地实测已全部交付，我们下周六再见。",
+        "屏幕右侧给出了 L4 实测通过的一键启动命令，完整实测数据与复现脚本都整理在仓库说明里，我们下期见。",
     ],
 }

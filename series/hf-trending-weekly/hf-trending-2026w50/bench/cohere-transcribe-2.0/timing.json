@@ -1,103 +1,103 @@
 {
  "S01_Intro": {
-  "total": 52.96,
+  "total": 52.15,
   "cues": [
    {
-    "text": "今天是 2026 年 12 月 12 日，我们进入第 50 周 Hugging Face 热榜的第一期上机实测：CohereLabs/cohere-transcribe-2.0，并同步拉上它的 450M 兄弟版 Nano 一起跑分。",
+    "text": "今天是 2026 年 12 月 12 日，我们带来第 50 周 Hugging Face 热榜模型的上机实测：CohereLabs/cohere-transcribe-2.0，并同步拉上它的 450M 兄弟版 Nano 一起跑分。",
     "start": 0.25,
-    "end": 13.7
+    "end": 12.89
    },
    {
     "text": "官方宣称它是 Open ASR 开源第一、H100 跑 vLLM 能到 4310 RTFx。",
-    "start": 14.08,
-    "end": 21.55
+    "start": 13.27,
+    "end": 20.74
    },
    {
     "text": "那么换到普通消费级显卡，甚至没有独立显卡的纯 CPU 机器上，它的真实速度和显存占用到底怎么样？",
-    "start": 21.93,
-    "end": 29.14
+    "start": 21.12,
+    "end": 28.33
    },
    {
     "text": "本次实测环境采用单张 NVIDIA L4 显卡，Ada Lovelace 架构、24 GB 显存、72 瓦 TDP、300 GB/s 显存带宽，搭配十二核 Xeon 处理器、53 GB 内存，系统为 Ubuntu 24.04.5 LTS，CUDA 13.0，PyTorch 2.14.1 与 Transformers 5.27.1。",
-    "start": 29.52,
-    "end": 52.31
+    "start": 28.71,
+    "end": 51.5
    }
   ],
   "subs": [
    {
     "text": "今天是 2026 年 12 月 12 日",
     "start": 0.25,
-    "end": 2.652
+    "end": 2.433
    },
    {
-    "text": "我们进入第 50 周 Hugging Face 热榜的第一期上机实测",
-    "start": 2.652,
-    "end": 6.982
+    "text": "我们带来第 50 周 Hugging Face 热榜模型的上机实测",
+    "start": 2.433,
+    "end": 6.942
    },
    {
     "text": "CohereLabs/cohere-transcribe-2.0",
-    "start": 6.982,
-    "end": 10.123
+    "start": 6.942,
+    "end": 9.422
    },
    {
     "text": "并同步拉上它的 450M 兄弟版 Nano 一起跑分",
-    "start": 10.123,
-    "end": 14.08
+    "start": 9.422,
+    "end": 13.27
    },
    {
     "text": "官方宣称它是 Open ASR 开源第一、H100",
-    "start": 14.08,
-    "end": 18.332
+    "start": 13.27,
+    "end": 17.523
    },
    {
     "text": "跑 vLLM 能到 4310 RTFx",
-    "start": 18.332,
-    "end": 21.93
+    "start": 17.523,
+    "end": 21.12
    },
    {
     "text": "那么换到普通消费级显卡",
-    "start": 21.93,
-    "end": 23.822
+    "start": 21.12,
+    "end": 23.013
    },
    {
     "text": "甚至没有独立显卡的纯 CPU 机器上",
-    "start": 23.822,
-    "end": 26.473
+    "start": 23.013,
+    "end": 25.663
    },
    {
     "text": "它的真实速度和显存占用到底怎么样？",
-    "start": 26.473,
-    "end": 29.52
+    "start": 25.663,
+    "end": 28.71
    },
    {
     "text": "本次实测环境采用单张 NVIDIA L4 显卡",
-    "start": 29.52,
-    "end": 33.572
+    "start": 28.71,
+    "end": 32.763
    },
    {
     "text": "Ada Lovelace 架构、24 GB 显存、",
-    "start": 33.572,
-    "end": 37.013
+    "start": 32.763,
+    "end": 36.203
    },
    {
     "text": "72 瓦 TDP、300 GB/s 显存带宽",
-    "start": 37.013,
-    "end": 39.562
+    "start": 36.203,
+    "end": 38.752
    },
    {
     "text": "搭配十二核 Xeon 处理器、53 GB 内存",
-    "start": 39.562,
-    "end": 43.913
+    "start": 38.752,
+    "end": 43.102
    },
    {
     "text": "系统为 Ubuntu 24.04.5 LTS，CUDA 13.0",
-    "start": 43.913,
-    "end": 48.263
+    "start": 43.102,
+    "end": 47.453
    },
    {
     "text": "PyTorch 2.14.1 与 Transformers 5.27.1",
-    "start": 48.263,
-    "end": 52.31
+    "start": 47.453,
+    "end": 51.5
    }
   ],
   "tones": [
@@ -555,7 +555,7 @@
   ]
  },
  "S05_QualCmd": {
-  "total": 76.44,
+  "total": 78.25,
   "cues": [
    {
     "text": "性能过关，效果抽检怎么样？我们实测了四类真实音频。",
@@ -588,9 +588,9 @@
     "end": 55.82
    },
    {
-    "text": "综合推荐配置：8 GB 以上显卡直接上 2B 主模型加 BF16，批量处理开 batch 4 到 8；无独显笔记本或 4 GB 老显卡选 450M Nano，纯 CPU 就能跑出 16 倍实时。屏幕右侧给出了开箱即用的精简命令，我们下期实测 Nanbeige4.3-3B 见。",
+    "text": "综合推荐配置：8 GB 以上显卡直接上 2B 主模型加 BF16，批量处理开 batch 4 到 8；无独显笔记本或 4 GB 老显卡选 450M Nano，纯 CPU 就能跑出 16 倍实时。屏幕右侧给出了开箱即用的精简命令，完整实测数据与复现脚本都整理在仓库说明里，我们下期见。",
     "start": 56.2,
-    "end": 75.79
+    "end": 77.6
    }
   ],
   "subs": [
@@ -697,41 +697,47 @@
    {
     "text": "综合推荐配置",
     "start": 56.2,
-    "end": 57.333
+    "end": 57.453
    },
    {
     "text": "8 GB 以上显卡直接上 2B 主模型加 BF16",
-    "start": 57.333,
-    "end": 61.032
+    "start": 57.453,
+    "end": 61.133
    },
    {
     "text": "批量处理开 batch 4 到 8",
-    "start": 61.032,
-    "end": 63.243
+    "start": 61.133,
+    "end": 63.163
    },
    {
     "text": "无独显笔记本或 4 GB 老显卡选 450M Nano",
-    "start": 63.243,
-    "end": 67.153
+    "start": 63.163,
+    "end": 67.142
    },
    {
     "text": "纯 CPU 就能跑出 16 倍实时",
-    "start": 67.153,
-    "end": 69.672
+    "start": 67.142,
+    "end": 69.653
    },
    {
     "text": "屏幕右侧给出了开箱即用的精简命令",
-    "start": 69.672,
-    "end": 72.743
+    "start": 69.653,
+    "end": 72.722
    },
    {
-    "text": "我们下期实测 Nanbeige4.3-3B 见",
-    "start": 72.743,
-    "end": 75.79
+    "text": "完整实测数据与复现脚本都整理在仓库说明里",
+    "start": 72.722,
+    "end": 76.543
+   },
+   {
+    "text": "我们下期见",
+    "start": 76.543,
+    "end": 77.6
    }
   ],
   "tones": [
    "GB/G B",
+   "数据/(shu4)(ju4)",
    "还是/(hai2)(shi4)"
   ]
  }

@@ -4,10 +4,10 @@ ORDER = ["S01_Intro", "S02_QuantLoop", "S03_Params128K", "S04_VRAMRedline", "S05
 
 SCENES = {
     "S01_Intro": [
-        "今天是 2026 年 12 月 12 日，我们进入第 50 周 Hugging Face 热榜的第二期上机实测：Nanbeige/Nanbeige4.3-3B。",
+        "今天是 2026 年 12 月 12 日，我们带来第 50 周 Hugging Face 热榜模型的上机实测：Nanbeige/Nanbeige4.3-3B。",
         "它是本周最受关注的小参数智能体模型，非词表参数只有 3B，却靠循环 Transformer 和在线蒸馏在多项基准上打平甚至反超 9 到 15B 模型。",
         "但循环 Transformer 在真实消费级显卡上到底要付出什么速度代价？把上下文拉到 128K 又会吃掉多少显存？",
-        "本次实测同样在单张 NVIDIA L4 显卡上进行，Ada Lovelace 架构、24 GB 显存、300 GB/s 带宽、72 瓦 TDP，十二核 Xeon 处理器加 53 GB 内存，Ubuntu 24.04.5 LTS，CUDA 13.0，使用最新源码编译的 llama.cpp 跑满官方四档 GGUF 权重。",
+        "本次实测在单张 NVIDIA L4 显卡上进行，Ada Lovelace 架构、24 GB 显存、300 GB/s 带宽、72 瓦 TDP，十二核 Xeon 处理器加 53 GB 内存，Ubuntu 24.04.5 LTS，CUDA 13.0，使用最新源码编译的 llama.cpp 跑满官方四档 GGUF 权重。",
     ],
     "S02_QuantLoop": [
         "先看最让人意外的量化梯度实测。",
@@ -37,6 +37,6 @@ SCENES = {
         "第一组，经典水池进出水数学题对比思考与非思考模式：开启思考耗时 17.72 秒、输出 657 token，答对 18 小时；关闭思考切到 Non-Thinking 模式，耗时直接砍半到 9.02 秒、只用 336 token，同样一步到位答对 18 小时。",
         "第二组，Python 手写 O(1) LRU Cache：哪怕关掉思考模式，它依然写满 1024 token 上限才被截断，而且代码开头多引入了并未使用的 OrderedDict，印证了第三方评测指出的输出偏啰嗦习惯。",
         "第三组，针对讨论区吐槽的 Windows PowerShell 知识短板，我们让它写一条 PowerShell 5.1 递归查大视频并按体积降序取前五的管道命令：模型在 9.55 秒内给出了一条完全合法可直接运行的标准命令，日常运维脚本并无硬伤，但复杂场景仍需多留心校验。",
-        "综合推荐部署：8 GB 卡选 Q4_K_M 加 32K，12 GB 卡选 Q4_K_M 加 128K，16 GB 卡无脑上 Q6_K 加 128K 并务必加上 -fa on 和 -ctk q8_0 -ctv q5_1。屏幕右侧给出了一键启动命令，我们下期实测本周最后一款本地音乐模型 ACE-Music-V1-Flash 见。",
+        "综合推荐部署：8 GB 卡选 Q4_K_M 加 32K，12 GB 卡选 Q4_K_M 加 128K，16 GB 卡无脑上 Q6_K 加 128K 并务必加上 -fa on 和 -ctk q8_0 -ctv q5_1。屏幕右侧给出了一键启动命令，完整压测数据与复现脚本都整理在仓库说明里，我们下期见。",
     ],
 }

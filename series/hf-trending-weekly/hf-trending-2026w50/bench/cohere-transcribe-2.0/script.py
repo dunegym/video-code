@@ -4,7 +4,7 @@ ORDER = ["S01_Intro", "S02_ArchPrecision", "S03_Throughput", "S04_AlignVRAM", "S
 
 SCENES = {
     "S01_Intro": [
-        "今天是 2026 年 12 月 12 日，我们进入第 50 周 Hugging Face 热榜的第一期上机实测：CohereLabs/cohere-transcribe-2.0，并同步拉上它的 450M 兄弟版 Nano 一起跑分。",
+        "今天是 2026 年 12 月 12 日，我们带来第 50 周 Hugging Face 热榜模型的上机实测：CohereLabs/cohere-transcribe-2.0，并同步拉上它的 450M 兄弟版 Nano 一起跑分。",
         "官方宣称它是 Open ASR 开源第一、H100 跑 vLLM 能到 4310 RTFx。",
         "那么换到普通消费级显卡，甚至没有独立显卡的纯 CPU 机器上，它的真实速度和显存占用到底怎么样？",
         "本次实测环境采用单张 NVIDIA L4 显卡，Ada Lovelace 架构、24 GB 显存、72 瓦 TDP、300 GB/s 显存带宽，搭配十二核 Xeon 处理器、53 GB 内存，系统为 Ubuntu 24.04.5 LTS，CUDA 13.0，PyTorch 2.14.1 与 Transformers 5.27.1。",
@@ -39,6 +39,6 @@ SCENES = {
         "第三，西班牙语自动语种检测：不传语言参数直接给出完整带标点西语原文。",
         "第四，真实中文中英混读测试：我们把本期周热榜的中文配音片段直接喂给模型，无论指定中文还是自动检测，2B 与 Nano 全部一字不差还原出 2026、Hugging Face 和 Top 5。",
         "并且我们重点复现了社区反馈的中日文词级时间戳漏字问题：在最新 Transformers 5.27.1 下，34 个中文时间块拼接后完整保留了每一个汉字，未出现漏字。",
-        "综合推荐配置：8 GB 以上显卡直接上 2B 主模型加 BF16，批量处理开 batch 4 到 8；无独显笔记本或 4 GB 老显卡选 450M Nano，纯 CPU 就能跑出 16 倍实时。屏幕右侧给出了开箱即用的精简命令，我们下期实测 Nanbeige4.3-3B 见。",
+        "综合推荐配置：8 GB 以上显卡直接上 2B 主模型加 BF16，批量处理开 batch 4 到 8；无独显笔记本或 4 GB 老显卡选 450M Nano，纯 CPU 就能跑出 16 倍实时。屏幕右侧给出了开箱即用的精简命令，完整实测数据与复现脚本都整理在仓库说明里，我们下期见。",
     ],
 }

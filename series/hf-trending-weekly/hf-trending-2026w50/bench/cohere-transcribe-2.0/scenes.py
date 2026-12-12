@@ -116,7 +116,7 @@ class S01_Intro(Base):
     key = "S01_Intro"
 
     def construct(self):
-        badge = chip("2026 第 50 周本地部署实测 #1 · Apache-2.0", color=HF, dot=HF, size=20).move_to(UP * 2.85)
+        badge = chip("2026 第 50 周本地部署实测 · Apache-2.0", color=HF, dot=HF, size=20).move_to(UP * 2.85)
         t1 = T("Cohere Transcribe 2.0 + Nano", 48, FG, weight=BOLD).move_to(UP * 1.95)
         t2 = T("消费级 GPU 与纯 CPU 推理性能全实测", 32, BLUE, weight=BOLD).move_to(UP * 1.20)
         self.P(FadeIn(badge, shift=DOWN * 0.1), FadeIn(t1, shift=UP * 0.12), FadeIn(t2, shift=UP * 0.1), rt=0.8)
