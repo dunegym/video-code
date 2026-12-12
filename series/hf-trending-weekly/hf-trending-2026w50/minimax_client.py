@@ -145,7 +145,8 @@ TONES_ALL = [
     "数量/(shu4)(liang4)", "数据/(shu4)(ju4)", "加载/(jia1)(zai4)",
     "压测/(ya1)(ce4)", "压轴/(ya1)(zhou4)", "占比/(zhan4)(bi3)", "占了/(zhan4)(le5)",
     "量化/(liang4)(hua4)", "分片/(fen1)(pian4)", "切分/(qie1)(fen1)",
-    "一笔带过/(yi4)(bi3)(dai4)(guo4)", "长程/(chang2)(cheng2)", "准确率/(zhun3)(que4)(lv4)",
+    "一笔带过/(yi4)(bi3)(dai4)(guo4)", "长程/(chang2)(cheng2)", "长上下文/(chang2)(shang4)(xia4)(wen2)",
+    "流式输出/(liu2)(shi4)(shu1)(chu1)", "准确率/(zhun3)(que4)(lv4)",
     "落到/(luo4)(dao4)", "打平/(da3)(ping2)",
     "GB/G B", "MB/M B", "KB/K B", "TB/T B",
 ]

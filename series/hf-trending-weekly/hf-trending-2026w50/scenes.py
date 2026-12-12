@@ -31,27 +31,27 @@ INFO = {
     "ideogram": dict(
         chips=["image-to-image", "9.3B 单流 DiT", "原榜 #5 · 含 ComfyUI 仓"],
         what="34 层单流 Flow-Matching DiT · 12 步无 CFG 生图与编辑",
-        note="受限协议 + BF16 37.98 GB（INT8 18.94 GB）· 不进入 12–16 GB 实测",
+        note="受限协议 · BF16 37.98 GB / ComfyUI INT8 18.94 GB",
     ),
     "cohere": dict(
         chips=["ASR · Apache-2.0", "2B + 450M Nano", "原榜 #6 · 4.32 GB"],
         what="14 语 FastConformer 语音识别 · 原生 10ms 词级对齐",
-        note="Open ASR 开源 #1（4.97% WER）· 进入本周本地实测队列",
+        note="Open ASR 开源 #1（4.97% WER）· HushBench 0% 静音幻觉",
     ),
     "nanbeige": dict(
         chips=["text-generation", "Apache-2.0", "原榜 #8 · 含 GGUF 仓"],
         what="3B 非词表循环 Transformer · 512K 上下文智能体模型",
-        note="AA 20B 以内开源 #1 · 进入本周本地实测队列",
+        note="AA 20B 以内开源 #1 · 支持快速 Non-Thinking 模式",
     ),
     "vidu": dict(
         chips=["image-to-video", "实时 1080p", "原榜 #12 · 820.61 GB"],
         what="生数 + 清华实时交互数字人（Avatar）与视频编辑（Editing）",
-        note="多卡 / RTX 5090 门槛 · 不进入 12–16 GB 单卡实测队列",
+        note="含 Pro MoE 与 Mini Dense 四套权重 · 需多卡 / 高显存",
     ),
     "acemusic": dict(
         chips=["text-to-audio", "循环 Transformer", "原榜 #18 · 8GB 可跑"],
         what="Qwen3.5-2B 改造 32 有效层 · 48 kHz 立体声流式整曲生成",
-        note="WildSongBench 开源 #1 · 进入本周本地实测队列",
+        note="WildSongBench 开源 #1 · 支持 ABC 乐谱编辑与翻唱",
     ),
 }
 
@@ -296,7 +296,7 @@ class S02_M5(Base):
         self.P(FadeIn(pipe_row, shift=UP * 0.12), FadeIn(specs, shift=UP * 0.12), rt=0.75)
 
         # Phase 2: Benchmarks & Caveats
-        self.W(self.cue(4) - 0.1)
+        self.W(self.cue(5) - 0.1)
         p1_grp = VGroup(p1_title, loop_row, pipe_row, specs)
         p2_title = T("WildSongBench 与评测口径分层", 22, YELLOW, weight=BOLD).move_to([3.55, 2.68, 0])
         bars = hbars([
@@ -313,11 +313,10 @@ class S02_M5(Base):
             ("AA 音乐人声榜第一 (1158 Elo) 为云端版 ACE Music v1，非本地 Flash", ORANGE),
             ("RTX 5090 首音延迟 4.4s，3 分 40 秒整曲耗时 55s（官方自报）", GREEN),
             ("权重为社区许可（非 OSI），audio.cpp 已有 <6 GB 社区实现", BLUE),
-            ("本周纳入本地实测队列：bench/ace-music-v1-flash/", HF),
         ], w=6.25, col=YELLOW, size=16, tsize=18).move_to([3.55, -1.55, 0])
 
         self.P(FadeOut(p1_grp), FadeIn(p2_title), FadeIn(bars, shift=UP * 0.1), FadeIn(bar_note), rt=0.7)
-        self.W(self.cue(5) - 0.1)
+        self.W(self.cue(6) - 0.1)
         self.P(FadeIn(caveat, shift=UP * 0.12), rt=0.65)
         self.finish()
 
@@ -367,7 +366,6 @@ class S03_M4(Base):
             ("官方技术报告 (arXiv:2612.05429)：Avatar 七项全第一，Editing 领跑 RefVIE-Bench", TEAL),
             ("讨论区肯定开源诚意，但对“消费级显卡实时”定位提出质疑", ORANGE),
             ("社区探索 1–2× RTX 5090 跑 Mini 版需 SM120 NVFP4 与磁盘缓存", BLUE),
-            ("远超 12–16 GB 单卡基准且依赖受限 T5Gemma，不进入本周实测", RED),
         ], w=6.25, col=ORANGE, size=16, tsize=18).move_to([3.55, -0.82, 0])
 
         self.P(FadeOut(p1_grp), FadeIn(p2_title), FadeIn(big_s, shift=UP * 0.12), FadeIn(notes, shift=UP * 0.12), rt=0.75)
@@ -419,8 +417,7 @@ class S04_M3(Base):
         ext = card_rows("第三方评测与社区反馈", [
             ("Artificial Analysis：智能指数 15（<20B 开源 #1），但输出偏长（约 121k tok）", YELLOW),
             ("社区 PR 已修复跨循环 KV 缓存与冗余 RoPE 缓冲，省掉 5.5 GB BF16 显存", GREEN),
-            ("也有实测反馈长工具返回偶发漏看，且 Windows PowerShell 知识偏弱", ORANGE),
-            ("本周纳入本地实测队列：bench/nanbeige4.3-3b/", HF),
+            ("也有实测反馈长上下文场景偶发漏看工具返回，且 PowerShell 知识偏弱", ORANGE),
         ], w=6.25, col=YELLOW, size=16, tsize=18).move_to([3.55, -1.42, 0])
 
         self.P(FadeOut(p1_grp), FadeIn(p2_title), FadeIn(bars, shift=UP * 0.1), FadeIn(sub_b), rt=0.7)
@@ -481,7 +478,6 @@ class S05_M2(Base):
             ("不支持原生流式、自由提示词或说话人分离，需配外部 VAD / Diarization", ORANGE),
             ("4 秒以内短音频自动语种识别掉点，建议短句显式传入 language 参数", YELLOW),
             ("讨论区报告中日文词级时间戳偶发漏字，并附临时修复补丁", RED),
-            ("本周纳入本地实测队列（2B + 450M Nano）：bench/cohere-transcribe-2.0/", HF),
         ], w=6.25, col=YELLOW, size=16, tsize=18).move_to([3.55, -1.55, 0])
 
         self.P(FadeOut(p1_grp), FadeIn(p2_title), FadeIn(bars, shift=UP * 0.1), FadeIn(src_note), rt=0.7)
@@ -534,7 +530,6 @@ class S06_M1(Base):
             ("开源 Dev 版侧重本地微调与工作流集成，与云端商业 Precise Edit 管线有别", ORANGE),
             ("代码 Apache-2.0；权重为非商业协议，年营收 < 100 万美元企业可免费商用", YELLOW),
             ("讨论区既惊喜于官方放 BF16，也在排查工作流参数与画质复现细节", BLUE),
-            ("因 gated 协议且 INT8 组合仍超 16 GB，不纳入本周自动实测队列", RED),
         ], w=6.25, col=ORANGE, size=16, tsize=18).move_to([3.55, -0.92, 0])
 
         self.P(FadeOut(p1_grp), FadeIn(p2_title), FadeIn(cards, shift=UP * 0.12), FadeIn(lic, shift=UP * 0.12), rt=0.75)
