@@ -1,0 +1,62 @@
+{
+  "hardware": {
+    "gpu": "NVIDIA L4, 23034 MiB, 580.82.07",
+    "cuda": "Cuda compilation tools, release 13.0, V13.0.88",
+    "os": "Ubuntu 24.04.5 LTS",
+    "cpu": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+    "cpu_cores": 12,
+    "ram_gb": 53.0,
+    "python": "3.13.18",
+    "acemusic_version": "acemusic 0.1.0 (ACE Music V1 Flash)"
+  },
+  "base_vram_mb": 8248,
+  "folder_sizes_gb": {
+    "lm": 3.93,
+    "lm-int8": 2.64,
+    "lm-fp8": 2.56,
+    "lm-int4": 1.98,
+    "drafter": 3.11,
+    "dit": 5.9,
+    "decoder": 0.72
+  },
+  "configs": {
+    "vllm_fp8_loop2": {
+      "flags": "--lm-backend vllm --precision fp8 --loop-depth 2 --gpu-memory-utilization 0.30 --draft-text 0 --draft-music 0",
+      "start_s": 315.92,
+      "idle_delta_vram_mb": 13793,
+      "idle_delta_vram_gb": 13.47,
+      "runs": {
+        "pop_en": {"elapsed_s": 27.39, "audio_dur_s": 39.44, "rtfx": 1.44, "peak_delta_vram_mb": 13813, "peak_delta_vram_gb": 13.49},
+        "zh_ballad": {"elapsed_s": 26.93, "audio_dur_s": 42.0, "rtfx": 1.56, "peak_delta_vram_mb": 13815, "peak_delta_vram_gb": 13.49},
+        "lofi_inst": {"elapsed_s": 76.95, "audio_dur_s": 122.32, "rtfx": 1.59, "peak_delta_vram_mb": 13815, "peak_delta_vram_gb": 13.49}
+      }
+    },
+    "vllm_fp8_loop3": {
+      "flags": "--lm-backend vllm --precision fp8 --loop-depth 3 --gpu-memory-utilization 0.30 --draft-text 0 --draft-music 0",
+      "start_s": 272.81,
+      "idle_delta_vram_mb": 13797,
+      "idle_delta_vram_gb": 13.47,
+      "runs": {
+        "pop_en": {"elapsed_s": 20.66, "audio_dur_s": 26.56, "rtfx": 1.29, "peak_delta_vram_mb": 13817, "peak_delta_vram_gb": 13.49}
+      }
+    },
+    "vllm_int4_staged": {
+      "flags": "--lm-backend vllm --precision int4 --loop-depth 2 --staged --gpu-memory-utilization 0.30 --draft-text 0 --draft-music 0",
+      "start_s": 250.77,
+      "idle_delta_vram_mb": 6678,
+      "idle_delta_vram_gb": 6.52,
+      "runs": {
+        "pop_en": {"elapsed_s": 91.52, "audio_dur_s": 42.88, "rtfx": 0.47, "peak_delta_vram_mb": 13917, "peak_delta_vram_gb": 13.59}
+      }
+    },
+    "vllm_fp8_loop1": {
+      "flags": "--lm-backend vllm --precision fp8 --loop-depth 1 --gpu-memory-utilization 0.30 --draft-text 0 --draft-music 0",
+      "start_s": 237.72,
+      "error": "CUDA allocator fragmentation OOM during warmup"
+    },
+    "tf_bf16_staged": {
+      "flags": "--lm-backend transformers --loop-depth 2 --staged --draft-text 0 --draft-music 0",
+      "error": "TimeoutExpired after 360s during startup warmup"
+    }
+  }
+}

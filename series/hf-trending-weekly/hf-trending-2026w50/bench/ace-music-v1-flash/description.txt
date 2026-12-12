@@ -1,0 +1,11 @@
+消费级显卡能本地实时写整首歌吗？ACE-Music/ACE-Music-V1-Flash 推理性能全实测（2026 年 12 月 12 日）
+
+从本周 Hugging Face 热榜（2026 年第 50 周）挑选适合本地部署的 ACE-Music/ACE-Music-V1-Flash，在 NVIDIA L4（24 GB 显存、Ada Lovelace、72W TDP）/ 12 核 Xeon（53 GB 内存）/ Ubuntu 24.04.5 LTS / CUDA 13.0 上完成部署与系统化推理压测。
+
+实测亮点：
+- 权重与启动调优：DiT (5.90 GB) + 解码器 (0.72 GB) 为 6.62 GB 刚性底盘；vLLM 需配 --gpu-memory-utilization 0.30 防抢显存，冷启编译耗时 250–315 秒适合常驻服务
+- 循环深度与分段对照：FP8 流式 Loop 2 达 1.44× 实时，Loop 3 达 1.29× 实时且显存零增加；INT4 --staged 待机压至 6.52 GB 但失去流水线重叠、速度骤降至 0.47×
+- 消费级显存红线：三类风格整曲全程净峰值显存稳锁 13.49 GB（16 GB 显卡稳跑 FP8 流式）
+- 多语言曲目抽检与踩坑：实测产出 39.44s 英文流行（1.44×）、42.00s 中文民谣（1.56×）与 122.32s Lo-fi 纯器乐（1.59×）；记录 transformers 后端冷启超时与 Loop 1 碎片 OOM 踩坑
+
+模型地址：https://huggingface.co/ACE-Music/ACE-Music-V1-Flash

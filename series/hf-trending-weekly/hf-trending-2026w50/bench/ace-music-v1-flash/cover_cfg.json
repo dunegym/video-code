@@ -1,0 +1,13 @@
+{
+  "pill": "HF 周榜本地实测 · 2026 第 50 周",
+  "avatar": "../../assets/proc/av_acemusic.png",
+  "title1": "ACE-Music-V1-Flash",
+  "title2": "48 kHz 整曲实机全压测",
+  "sub": "16GB 显卡 1.59× 实时写整曲 · 揭秘 Loop 2/3 与 --staged 真相",
+  "metrics": [
+    ["1.59×", "2 分钟长曲实时率", "中英流行 1.44–1.56× 实时", "#3FB950"],
+    ["13.49 GB", "FP8 流式净显存", "Loop 2→3 显存 0 增加", "#FFD21E"],
+    ["0.47×", "INT4 分段卸载", "待机 6.52G 但慢 3 倍", "#2F81F7"]
+  ],
+  "footer": "实测硬件：NVIDIA L4 (24 GB) · Ubuntu 24.04 · CUDA 13.0 · acemusic 0.1.0 (vLLM + 2B DiT)"
+}
