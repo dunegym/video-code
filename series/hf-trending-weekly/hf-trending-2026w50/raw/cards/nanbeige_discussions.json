@@ -1,0 +1,445 @@
+{
+  "discussions": [
+    {
+      "num": 12,
+      "author": {
+        "_id": "6a0706632db6d16b042de062",
+        "avatarUrl": "https://cdn-avatars.huggingface.co/v1/production/uploads/6a0706632db6d16b042de062/sLIMZC-K_K4LUsGThJmYK.png",
+        "fullname": "璀境石",
+        "name": "chuikingshek",
+        "type": "user",
+        "isPro": false,
+        "isHf": false,
+        "isHfAdmin": false,
+        "isMod": false,
+        "isUserFollowing": false
+      },
+      "repo": {
+        "name": "Nanbeige/Nanbeige4.3-3B",
+        "type": "model"
+      },
+      "title": "实际使用体验：注意力糟糕，工具调用结果里有却当“瞎子”看不见，幻觉爆炸，对着根本不存在的东西钻牛角尖",
+      "status": "closed",
+      "createdAt": "2026-12-10T13:32:58.000Z",
+      "isPullRequest": false,
+      "numComments": 4,
+      "topReactions": [
+        {
+          "count": 1,
+          "reaction": "👍"
+        }
+      ],
+      "numReactionUsers": 1,
+      "pinned": false,
+      "repoOwner": {
+        "name": "Nanbeige",
+        "isParticipating": true,
+        "type": "org",
+        "isDiscussionAuthor": false
+      }
+    },
+    {
+      "num": 11,
+      "author": {
+        "_id": "6a2d354c77b6334c04904e57",
+        "avatarUrl": "/avatars/c3035928964da6cfb71636887f366890.svg",
+        "fullname": "User_10",
+        "name": "User01110",
+        "type": "user",
+        "isPro": false,
+        "isHf": false,
+        "isHfAdmin": false,
+        "isMod": false,
+        "followerCount": 27,
+        "isUserFollowing": false
+      },
+      "repo": {
+        "name": "Nanbeige/Nanbeige4.3-3B",
+        "type": "model"
+      },
+      "title": "Fix HF KV caching across loops (`use_cache=True`), `transformers` 5.x compatibility, RoPE meta-init `NaN`, and `logits_to_keep` (`1.9x–111.6x` decode speedup, 100% exact parity)",
+      "status": "merged",
+      "createdAt": "2026-12-10T10:32:27.000Z",
+      "isPullRequest": true,
+      "numComments": 1,
+      "topReactions": [],
+      "numReactionUsers": 0,
+      "pinned": false,
+      "repoOwner": {
+        "name": "Nanbeige",
+        "isParticipating": false,
+        "type": "org",
+        "isDiscussionAuthor": false
+      }
+    },
+    {
+      "num": 10,
+      "author": {
+        "_id": "65e161a764802b4547cbadbe",
+        "avatarUrl": "/avatars/a23133734dd8369e244cd22d944d8cbf.svg",
+        "fullname": "vc",
+        "name": "vcvchugg",
+        "type": "user",
+        "isPro": false,
+        "isHf": false,
+        "isHfAdmin": false,
+        "isMod": false,
+        "isUserFollowing": false
+      },
+      "repo": {
+        "name": "Nanbeige/Nanbeige4.3-3B",
+        "type": "model"
+      },
+      "title": "vision support?",
+      "status": "open",
+      "createdAt": "2026-12-10T10:22:58.000Z",
+      "isPullRequest": false,
+      "numComments": 4,
+      "topReactions": [],
+      "numReactionUsers": 0,
+      "pinned": false,
+      "repoOwner": {
+        "name": "Nanbeige",
+        "isParticipating": true,
+        "type": "org",
+        "isDiscussionAuthor": false
+      }
+    },
+    {
+      "num": 9,
+      "author": {
+        "_id": "6a0706632db6d16b042de062",
+        "avatarUrl": "https://cdn-avatars.huggingface.co/v1/production/uploads/6a0706632db6d16b042de062/sLIMZC-K_K4LUsGThJmYK.png",
+        "fullname": "璀境石",
+        "name": "chuikingshek",
+        "type": "user",
+        "isPro": false,
+        "isHf": false,
+        "isHfAdmin": false,
+        "isMod": false,
+        "isUserFollowing": false
+      },
+      "repo": {
+        "name": "Nanbeige/Nanbeige4.3-3B",
+        "type": "model"
+      },
+      "title": "一个完全不适合在 Windows 平台使用的模型，严重缺乏 PoweShell 7 / Windows PowerShell 相关的知识",
+      "status": "closed",
+      "createdAt": "2026-12-10T09:36:13.000Z",
+      "isPullRequest": false,
+      "numComments": 2,
+      "topReactions": [
+        {
+          "count": 1,
+          "reaction": "🤗"
+        }
+      ],
+      "numReactionUsers": 1,
+      "pinned": false,
+      "repoOwner": {
+        "name": "Nanbeige",
+        "isParticipating": true,
+        "type": "org",
+        "isDiscussionAuthor": false
+      }
+    },
+    {
+      "num": 8,
+      "author": {
+        "_id": "6837de5bc3b7ffe0d268faa7",
+        "avatarUrl": "https://cdn-avatars.huggingface.co/v1/production/uploads/noauth/oCnKvvW6Wl72Vag55nep8.png",
+        "fullname": "Pham Xuan Khoai",
+        "name": "khoaipx",
+        "type": "user",
+        "isPro": false,
+        "isHf": false,
+        "isHfAdmin": false,
+        "isMod": false,
+        "isUserFollowing": false
+      },
+      "repo": {
+        "name": "Nanbeige/Nanbeige4.3-3B",
+        "type": "model"
+      },
+      "title": "Any plans to support more languages, including Vietnamese?",
+      "status": "open",
+      "createdAt": "2026-12-10T06:55:40.000Z",
+      "isPullRequest": false,
+      "numComments": 1,
+      "topReactions": [],
+      "numReactionUsers": 0,
+      "pinned": false,
+      "repoOwner": {
+        "name": "Nanbeige",
+        "isParticipating": false,
+        "type": "org",
+        "isDiscussionAuthor": false
+      }
+    },
+    {
+      "num": 7,
+      "author": {
+        "_id": "6447b12de780dbfc89ff5aea",
+        "avatarUrl": "https://cdn-avatars.huggingface.co/v1/production/uploads/6447b12de780dbfc89ff5aea/utw1Bl17xMYUyTjO2DdCe.jpeg",
+        "fullname": "Kishore",
+        "name": "nodelike",
+        "type": "user",
+        "isPro": false,
+        "isHf": false,
+        "isHfAdmin": false,
+        "isMod": false,
+        "isUserFollowing": false
+      },
+      "repo": {
+        "name": "Nanbeige/Nanbeige4.3-3B",
+        "type": "model"
+      },
+      "title": "Remove unused _cos_cached/_sin_cached RoPE buffers saving 5.50 GiB BF16 VRAM",
+      "status": "merged",
+      "createdAt": "2026-12-10T00:27:39.000Z",
+      "isPullRequest": true,
+      "numComments": 3,
+      "topReactions": [
+        {
+          "count": 1,
+          "reaction": "👍"
+        }
+      ],
+      "numReactionUsers": 1,
+      "pinned": false,
+      "repoOwner": {
+        "name": "Nanbeige",
+        "isParticipating": true,
+        "type": "org",
+        "isDiscussionAuthor": false
+      }
+    },
+    {
+      "num": 6,
+      "author": {
+        "_id": "651c82d629de5e7f06614d1c",
+        "avatarUrl": "https://cdn-avatars.huggingface.co/v1/production/uploads/651c82d629de5e7f06614d1c/SejY_tHfa_H_TSLo6jg5H.png",
+        "fullname": "Fahd Mirza",
+        "name": "fahdmirzac",
+        "type": "user",
+        "isPro": false,
+        "isHf": false,
+        "isHfAdmin": false,
+        "isMod": false,
+        "followerCount": 81,
+        "isUserFollowing": false
+      },
+      "repo": {
+        "name": "Nanbeige/Nanbeige4.3-3B",
+        "type": "model"
+      },
+      "title": "Installation Video and Testing - Step by Step",
+      "status": "open",
+      "createdAt": "2026-12-09T21:37:12.000Z",
+      "isPullRequest": false,
+      "numComments": 1,
+      "topReactions": [],
+      "numReactionUsers": 0,
+      "pinned": false,
+      "repoOwner": {
+        "name": "Nanbeige",
+        "isParticipating": false,
+        "type": "org",
+        "isDiscussionAuthor": false
+      }
+    },
+    {
+      "num": 5,
+      "author": {
+        "_id": "6689a21a57fd09c47d1b709a",
+        "avatarUrl": "https://cdn-avatars.huggingface.co/v1/production/uploads/6689a21a57fd09c47d1b709a/ok2gIcbO64DL5lKrMooEd.jpeg",
+        "fullname": "Malvavisc0",
+        "name": "malvavisc0",
+        "type": "user",
+        "isPro": false,
+        "isHf": false,
+        "isHfAdmin": false,
+        "isMod": false,
+        "followerCount": 1,
+        "isUserFollowing": false
+      },
+      "repo": {
+        "name": "Nanbeige/Nanbeige4.3-3B",
+        "type": "model"
+      },
+      "title": "Quant repos' `modeling_nanbeige.py` is out of sync with this repo's vLLM support (and the vLLM card commands disagree)",
+      "status": "closed",
+      "createdAt": "2026-12-09T16:41:03.000Z",
+      "isPullRequest": false,
+      "numComments": 2,
+      "topReactions": [
+        {
+          "count": 1,
+          "reaction": "👍"
+        }
+      ],
+      "numReactionUsers": 1,
+      "pinned": false,
+      "repoOwner": {
+        "name": "Nanbeige",
+        "isParticipating": true,
+        "type": "org",
+        "isDiscussionAuthor": false
+      }
+    },
+    {
+      "num": 4,
+      "author": {
+        "_id": "6689a21a57fd09c47d1b709a",
+        "avatarUrl": "https://cdn-avatars.huggingface.co/v1/production/uploads/6689a21a57fd09c47d1b709a/ok2gIcbO64DL5lKrMooEd.jpeg",
+        "fullname": "Malvavisc0",
+        "name": "malvavisc0",
+        "type": "user",
+        "isPro": false,
+        "isHf": false,
+        "isHfAdmin": false,
+        "isMod": false,
+        "followerCount": 1,
+        "isUserFollowing": false
+      },
+      "repo": {
+        "name": "Nanbeige/Nanbeige4.3-3B",
+        "type": "model"
+      },
+      "title": "`vllm serve` crashes with `KeyError: 'vllm'` — quant repos ship stale `modeling_nanbeige.py` missing the vLLM attention class (sync from BF16)",
+      "status": "closed",
+      "createdAt": "2026-12-09T16:39:49.000Z",
+      "isPullRequest": false,
+      "numComments": 2,
+      "topReactions": [
+        {
+          "count": 1,
+          "reaction": "👍"
+        }
+      ],
+      "numReactionUsers": 1,
+      "pinned": false,
+      "repoOwner": {
+        "name": "Nanbeige",
+        "isParticipating": true,
+        "type": "org",
+        "isDiscussionAuthor": false
+      }
+    },
+    {
+      "num": 3,
+      "author": {
+        "_id": "6aa77249c9a07c436331c659",
+        "avatarUrl": "https://cdn-avatars.huggingface.co/v1/production/uploads/no-auth/KoggADicJ9_rvPPfrHbVV.png",
+        "fullname": "Yan Hu",
+        "name": "yanhu546",
+        "type": "user",
+        "isPro": false,
+        "isHf": false,
+        "isHfAdmin": false,
+        "isMod": false,
+        "followerCount": 1,
+        "isUserFollowing": false
+      },
+      "repo": {
+        "name": "Nanbeige/Nanbeige4.3-3B",
+        "type": "model"
+      },
+      "title": "Why does a 3B model need more VRAM at 128K than Qwen4 35B?",
+      "status": "open",
+      "createdAt": "2026-12-09T15:53:38.000Z",
+      "isPullRequest": false,
+      "numComments": 8,
+      "topReactions": [
+        {
+          "count": 13,
+          "reaction": "🤯"
+        }
+      ],
+      "numReactionUsers": 13,
+      "pinned": false,
+      "repoOwner": {
+        "name": "Nanbeige",
+        "isParticipating": true,
+        "type": "org",
+        "isDiscussionAuthor": false
+      }
+    },
+    {
+      "num": 2,
+      "author": {
+        "_id": "5f1158120c833276f61f1a84",
+        "avatarUrl": "https://cdn-avatars.huggingface.co/v1/production/uploads/1608042047613-5f1158120c833276f61f1a84.jpeg",
+        "fullname": "Niels Rogge",
+        "name": "nielsr",
+        "type": "user",
+        "isPro": false,
+        "isHf": true,
+        "isHfAdmin": false,
+        "isMod": false,
+        "followerCount": 1396,
+        "isUserFollowing": false
+      },
+      "repo": {
+        "name": "Nanbeige/Nanbeige4.3-3B",
+        "type": "model"
+      },
+      "title": "Add community evaluation results for Terminal-Bench 2.1 & 4.1, SWE-Bench Pro, DeepSWE, SkillsBench v1.1, Claw-Eval, Agents' Last Exam, APEX-Agents, Humanity's Last Exam, GPQA Diamond, AIME 2026",
+      "status": "open",
+      "createdAt": "2026-12-09T15:42:21.000Z",
+      "isPullRequest": true,
+      "numComments": 1,
+      "topReactions": [],
+      "numReactionUsers": 0,
+      "pinned": false,
+      "repoOwner": {
+        "name": "Nanbeige",
+        "isParticipating": false,
+        "type": "org",
+        "isDiscussionAuthor": false
+      }
+    },
+    {
+      "num": 1,
+      "author": {
+        "_id": "677eaf2b7bd81737ce57e81e",
+        "avatarUrl": "https://cdn-avatars.huggingface.co/v1/production/uploads/677eaf2b7bd81737ce57e81e/fMu_caNpdtsXax47JDaeR.webp",
+        "fullname": "parsasarcheshmeh",
+        "name": "parsasarcheshmeh",
+        "type": "user",
+        "isPro": false,
+        "isHf": false,
+        "isHfAdmin": false,
+        "isMod": false,
+        "followerCount": 2,
+        "isUserFollowing": false
+      },
+      "repo": {
+        "name": "Nanbeige/Nanbeige4.3-3B",
+        "type": "model"
+      },
+      "title": "amazing",
+      "status": "open",
+      "createdAt": "2026-12-09T10:08:25.000Z",
+      "isPullRequest": false,
+      "numComments": 2,
+      "topReactions": [
+        {
+          "count": 14,
+          "reaction": "🔥"
+        }
+      ],
+      "numReactionUsers": 14,
+      "pinned": false,
+      "repoOwner": {
+        "name": "Nanbeige",
+        "isParticipating": false,
+        "type": "org",
+        "isDiscussionAuthor": false
+      }
+    }
+  ],
+  "count": 12,
+  "start": 0,
+  "numClosedDiscussions": 6
+}

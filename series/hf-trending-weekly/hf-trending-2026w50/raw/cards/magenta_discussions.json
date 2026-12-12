@@ -1,0 +1,74 @@
+{
+  "discussions": [
+    {
+      "num": 2,
+      "author": {
+        "_id": "6585ca2d0d2d0a4c85183962",
+        "avatarUrl": "/avatars/a0c89674ff5071c8942cae21eba602bf.svg",
+        "fullname": "Bartek Juszczak",
+        "name": "baetek",
+        "type": "user",
+        "isPro": false,
+        "isHf": false,
+        "isHfAdmin": false,
+        "isMod": false,
+        "isUserFollowing": false
+      },
+      "repo": {
+        "name": "google/magenta-realtime-3",
+        "type": "model"
+      },
+      "title": "MRT3 Linux – Run Google's Magenta RealTime 3 live on Linux + NVIDIA CUDA",
+      "status": "open",
+      "createdAt": "2026-12-11T11:00:17.000Z",
+      "isPullRequest": false,
+      "numComments": 2,
+      "topReactions": [],
+      "numReactionUsers": 0,
+      "pinned": false,
+      "repoOwner": {
+        "name": "google",
+        "isParticipating": false,
+        "type": "org",
+        "isDiscussionAuthor": false
+      }
+    },
+    {
+      "num": 1,
+      "author": {
+        "_id": "624bebf604abc7ebb01789af",
+        "avatarUrl": "https://cdn-avatars.huggingface.co/v1/production/uploads/1649143001781-624bebf604abc7ebb01789af.jpeg",
+        "fullname": "Apolinário from multimodal AI art",
+        "name": "multimodalart",
+        "type": "user",
+        "isPro": true,
+        "isHf": true,
+        "isHfAdmin": false,
+        "isMod": false,
+        "followerCount": 6055,
+        "isUserFollowing": false
+      },
+      "repo": {
+        "name": "google/magenta-realtime-3",
+        "type": "model"
+      },
+      "title": "Demo for this model on Spaces",
+      "status": "open",
+      "createdAt": "2026-12-08T19:01:46.000Z",
+      "isPullRequest": false,
+      "numComments": 2,
+      "topReactions": [],
+      "numReactionUsers": 0,
+      "pinned": false,
+      "repoOwner": {
+        "name": "google",
+        "isParticipating": false,
+        "type": "org",
+        "isDiscussionAuthor": false
+      }
+    }
+  ],
+  "count": 2,
+  "start": 0,
+  "numClosedDiscussions": 0
+}

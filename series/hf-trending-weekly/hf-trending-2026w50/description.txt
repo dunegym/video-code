@@ -1,0 +1,18 @@
+Hugging Face 周热榜 Top 5（2026 年第 50 周 · 12 月 12 日）｜五大模态全开源，两款用循环 Transformer 打穿小显存上限
+
+#5 ACE-Music/ACE-Music-V1-Flash：Qwen3.5-2B 改造 32 有效层循环 Transformer，8 GB 显卡流式生成 48 kHz 整曲（WildSongBench 开源第一）
+https://huggingface.co/ACE-Music/ACE-Music-V1-Flash
+
+#4 GensPI/Vidu-S3：生数科技与清华大学开源实时 1080p 交互数字人（Avatar）与视频编辑（Editing）模型，覆盖 Pro MoE 与 Mini 轻量双系列
+https://huggingface.co/GensPI/Vidu-S3
+
+#3 Nanbeige/Nanbeige4.3-3B：3B 非词表循环 Transformer + 在线策略蒸馏（OPD）本地智能体模型，支持 512K 上下文与快速非思考模式（Apache-2.0）
+https://huggingface.co/Nanbeige/Nanbeige4.3-3B
+
+#2 CohereLabs/cohere-transcribe-2.0：2B 14 语 FastConformer 语音识别与 10ms 词级强制对齐模型，Open ASR 公开榜开源第一（Apache-2.0）
+https://huggingface.co/CohereLabs/cohere-transcribe-2.0
+
+#1 ideogram-ai/Ideogram-4.6-dev：Ideogram 开源 9.3B 34 层全单流 Flow-Matching DiT，接入 Qwen3-VL-8B 13 个中间层实现 12 步无 CFG 生图与多轮编辑
+https://huggingface.co/ideogram-ai/Ideogram-4.6-dev
+
+数据来源：Hugging Face Trending Models（https://huggingface.co/api/models?sort=trendingScore&limit=40&full=true），名次为合并衍生仓并跳过近两周已讲模型后的前五。

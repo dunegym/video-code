@@ -1,0 +1,185 @@
+{
+  "discussions": [
+    {
+      "num": 5,
+      "author": {
+        "_id": "6901d57d4c7d26592319e982",
+        "avatarUrl": "/avatars/2103d617586840c011b716aa43c02428.svg",
+        "fullname": "QHunyuan",
+        "name": "QHunyuan",
+        "type": "user",
+        "isPro": false,
+        "isHf": false,
+        "isHfAdmin": false,
+        "isMod": false,
+        "isUserFollowing": false
+      },
+      "repo": {
+        "name": "ACE-Music/ACE-Music-V1-Flash",
+        "type": "model"
+      },
+      "title": "能介绍下和ACE Step 1.5 XL相比有什么进化和不同吗？",
+      "status": "open",
+      "createdAt": "2026-12-12T06:06:37.000Z",
+      "isPullRequest": false,
+      "numComments": 1,
+      "topReactions": [],
+      "numReactionUsers": 0,
+      "pinned": false,
+      "repoOwner": {
+        "name": "ACE-Music",
+        "isParticipating": false,
+        "type": "org",
+        "isDiscussionAuthor": false
+      }
+    },
+    {
+      "num": 4,
+      "author": {
+        "_id": "6a4e6fdaa71af9b5b64d907d",
+        "avatarUrl": "/avatars/187166870299c9bbc198a14b339f5d46.svg",
+        "fullname": "audio.cpp",
+        "name": "audio-cpp",
+        "type": "user",
+        "isPro": false,
+        "isHf": false,
+        "isHfAdmin": false,
+        "isMod": false,
+        "followerCount": 211,
+        "isUserFollowing": false
+      },
+      "repo": {
+        "name": "ACE-Music/ACE-Music-V1-Flash",
+        "type": "model"
+      },
+      "title": "ACE-Music-v1-Flash is now supported in audio.cpp. Native C++, Q8/Q4, < 6GB VRAM",
+      "status": "open",
+      "createdAt": "2026-12-12T03:10:27.000Z",
+      "isPullRequest": false,
+      "numComments": 1,
+      "topReactions": [
+        {
+          "count": 2,
+          "reaction": "❤️"
+        }
+      ],
+      "numReactionUsers": 2,
+      "pinned": false,
+      "repoOwner": {
+        "name": "ACE-Music",
+        "isParticipating": false,
+        "type": "org",
+        "isDiscussionAuthor": false
+      }
+    },
+    {
+      "num": 3,
+      "author": {
+        "_id": "6480e7d65409aa3e3bbdf081",
+        "avatarUrl": "/avatars/8ac91c03a949dbd9d3e32f127c49e40e.svg",
+        "fullname": "ome",
+        "name": "urideun",
+        "type": "user",
+        "isPro": false,
+        "isHf": false,
+        "isHfAdmin": false,
+        "isMod": false,
+        "isUserFollowing": false
+      },
+      "repo": {
+        "name": "ACE-Music/ACE-Music-V1-Flash",
+        "type": "model"
+      },
+      "title": "Is an audio encoder planned?",
+      "status": "open",
+      "createdAt": "2026-12-11T21:04:31.000Z",
+      "isPullRequest": false,
+      "numComments": 1,
+      "topReactions": [
+        {
+          "count": 2,
+          "reaction": "👍"
+        }
+      ],
+      "numReactionUsers": 2,
+      "pinned": false,
+      "repoOwner": {
+        "name": "ACE-Music",
+        "isParticipating": false,
+        "type": "org",
+        "isDiscussionAuthor": false
+      }
+    },
+    {
+      "num": 2,
+      "author": {
+        "_id": "6687f9a71309e08b1f84bdc6",
+        "avatarUrl": "/avatars/37cf70547c679170c3572e24eb131e38.svg",
+        "fullname": "MeiYi",
+        "name": "natalie5",
+        "type": "user",
+        "isPro": false,
+        "isHf": false,
+        "isHfAdmin": false,
+        "isMod": false,
+        "followerCount": 39,
+        "isUserFollowing": false
+      },
+      "repo": {
+        "name": "ACE-Music/ACE-Music-V1-Flash",
+        "type": "model"
+      },
+      "title": "An OSI license please 🥺?",
+      "status": "open",
+      "createdAt": "2026-12-11T17:29:56.000Z",
+      "isPullRequest": false,
+      "numComments": 2,
+      "topReactions": [],
+      "numReactionUsers": 0,
+      "pinned": false,
+      "repoOwner": {
+        "name": "ACE-Music",
+        "isParticipating": false,
+        "type": "org",
+        "isDiscussionAuthor": false
+      }
+    },
+    {
+      "num": 1,
+      "author": {
+        "_id": "62dfaf90c42558bcbd0a4f6f",
+        "avatarUrl": "https://cdn-avatars.huggingface.co/v1/production/uploads/1658826629881-noauth.png",
+        "fullname": "Junmin GONG",
+        "name": "ChuxiJ",
+        "type": "user",
+        "isPro": false,
+        "isHf": false,
+        "isHfAdmin": false,
+        "isMod": false,
+        "followerCount": 22,
+        "isUserFollowing": false
+      },
+      "repo": {
+        "name": "ACE-Music/ACE-Music-V1-Flash",
+        "type": "model"
+      },
+      "title": "Rewrite the model card from the GitHub README",
+      "status": "merged",
+      "createdAt": "2026-12-11T04:54:28.000Z",
+      "isPullRequest": true,
+      "numComments": 2,
+      "topReactions": [],
+      "numReactionUsers": 0,
+      "pinned": false,
+      "repoOwner": {
+        "name": "ACE-Music",
+        "isParticipating": true,
+        "type": "org",
+        "isDiscussionAuthor": true
+      }
+    }
+  ],
+  "count": 5,
+  "start": 0,
+  "numClosedDiscussions": 1
+}

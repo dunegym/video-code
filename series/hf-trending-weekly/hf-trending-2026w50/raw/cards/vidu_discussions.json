@@ -1,0 +1,379 @@
+{
+  "discussions": [
+    {
+      "num": 10,
+      "author": {
+        "_id": "6ad593864aeb52627d6c141a",
+        "avatarUrl": "/avatars/fd8839b671dc2fbdece3712c4454d563.svg",
+        "fullname": "CherryAva",
+        "name": "CherryAva",
+        "type": "user",
+        "isPro": false,
+        "isHf": false,
+        "isHfAdmin": false,
+        "isMod": false,
+        "followerCount": 0,
+        "isUserFollowing": false
+      },
+      "repo": {
+        "name": "GensPI/Vidu-S3",
+        "type": "model"
+      },
+      "title": "Robotic/\"electric\" audio during realtime avatar playback: Opus 20 ms packets resampled individually at 44.1 kHz AudioContext",
+      "status": "open",
+      "createdAt": "2026-12-10T10:05:41.000Z",
+      "isPullRequest": false,
+      "numComments": 1,
+      "topReactions": [],
+      "numReactionUsers": 0,
+      "pinned": false,
+      "repoOwner": {
+        "name": "GensPI",
+        "isParticipating": false,
+        "type": "org",
+        "isDiscussionAuthor": false
+      }
+    },
+    {
+      "num": 9,
+      "author": {
+        "_id": "6addc02d96e88908331a62aa",
+        "avatarUrl": "/avatars/d456fa0e3df247902c4bad94d3ba8797.svg",
+        "fullname": "locraftapp",
+        "name": "locraftapp",
+        "type": "user",
+        "isPro": false,
+        "isHf": false,
+        "isHfAdmin": false,
+        "isMod": false,
+        "followerCount": 2,
+        "isUserFollowing": false
+      },
+      "repo": {
+        "name": "GensPI/Vidu-S3",
+        "type": "model"
+      },
+      "title": "real-time inference in native C++/CUD on a single RTX 4090 or 5090",
+      "status": "open",
+      "createdAt": "2026-12-10T02:15:52.000Z",
+      "isPullRequest": false,
+      "numComments": 2,
+      "topReactions": [
+        {
+          "count": 1,
+          "reaction": "🔥"
+        },
+        {
+          "count": 2,
+          "reaction": "👍"
+        }
+      ],
+      "numReactionUsers": 2,
+      "pinned": false,
+      "repoOwner": {
+        "name": "GensPI",
+        "isParticipating": false,
+        "type": "org",
+        "isDiscussionAuthor": false
+      }
+    },
+    {
+      "num": 8,
+      "author": {
+        "_id": "68b558e0f2a0dc07d4c99ab1",
+        "avatarUrl": "https://cdn-avatars.huggingface.co/v1/production/uploads/68b558e0f2a0dc07d4c99ab1/ITEtIDYmsoaJzhwcDZPqo.jpeg",
+        "fullname": "Highworth AI",
+        "name": "amberli1222",
+        "type": "user",
+        "isPro": false,
+        "isHf": false,
+        "isHfAdmin": false,
+        "isMod": false,
+        "isUserFollowing": false
+      },
+      "repo": {
+        "name": "GensPI/Vidu-S3",
+        "type": "model"
+      },
+      "title": "这是最新的社区评价—大家非常认可把权重开源，但对“消费级显卡实时”这个说法不买账",
+      "status": "open",
+      "createdAt": "2026-12-09T09:12:39.000Z",
+      "isPullRequest": false,
+      "numComments": 1,
+      "topReactions": [],
+      "numReactionUsers": 0,
+      "pinned": false,
+      "repoOwner": {
+        "name": "GensPI",
+        "isParticipating": false,
+        "type": "org",
+        "isDiscussionAuthor": false
+      }
+    },
+    {
+      "num": 7,
+      "author": {
+        "_id": "667d2e93d50b1e0c3ca15c9b",
+        "avatarUrl": "https://cdn-avatars.huggingface.co/v1/production/uploads/noauth/F38XPJTko1tFJWm5YNHjf.jpeg",
+        "fullname": "wade",
+        "name": "microbluey",
+        "type": "user",
+        "isPro": false,
+        "isHf": false,
+        "isHfAdmin": false,
+        "isMod": false,
+        "isUserFollowing": false
+      },
+      "repo": {
+        "name": "GensPI/Vidu-S3",
+        "type": "model"
+      },
+      "title": "Running Vidu S3 Avatar Mini (+ Refiner) on 1–2× RTX 5090 with Native SM120 NVFP4 & Safetensors Disk Cache (Code-Only)",
+      "status": "open",
+      "createdAt": "2026-12-08T17:05:00.000Z",
+      "isPullRequest": false,
+      "numComments": 2,
+      "topReactions": [
+        {
+          "count": 2,
+          "reaction": "👍"
+        },
+        {
+          "count": 3,
+          "reaction": "🔥"
+        }
+      ],
+      "numReactionUsers": 3,
+      "pinned": false,
+      "repoOwner": {
+        "name": "GensPI",
+        "isParticipating": false,
+        "type": "org",
+        "isDiscussionAuthor": false
+      }
+    },
+    {
+      "num": 6,
+      "author": {
+        "_id": "641b136c1911d3be674354fb",
+        "avatarUrl": "/avatars/df55b9f668298823f4adba60e58d678c.svg",
+        "fullname": "Shirubei",
+        "name": "shirubei",
+        "type": "user",
+        "isPro": false,
+        "isHf": false,
+        "isHfAdmin": false,
+        "isMod": false,
+        "isUserFollowing": false
+      },
+      "repo": {
+        "name": "GensPI/Vidu-S3",
+        "type": "model"
+      },
+      "title": "请问需要多大显存才能跑起来",
+      "status": "closed",
+      "createdAt": "2026-12-08T13:19:10.000Z",
+      "isPullRequest": false,
+      "numComments": 2,
+      "topReactions": [],
+      "numReactionUsers": 0,
+      "pinned": false,
+      "repoOwner": {
+        "name": "GensPI",
+        "isParticipating": false,
+        "type": "org",
+        "isDiscussionAuthor": false
+      }
+    },
+    {
+      "num": 5,
+      "author": {
+        "_id": "66c3f1feeb4f43ee8a9fecae",
+        "avatarUrl": "https://cdn-avatars.huggingface.co/v1/production/uploads/66c3f1feeb4f43ee8a9fecae/qxdR1GOGEUPClxZ0-tTuq.jpeg",
+        "fullname": "Ton Anurak",
+        "name": "Ton1989",
+        "type": "user",
+        "isPro": false,
+        "isHf": false,
+        "isHfAdmin": false,
+        "isMod": false,
+        "followerCount": 4,
+        "isUserFollowing": false
+      },
+      "repo": {
+        "name": "GensPI/Vidu-S3",
+        "type": "model"
+      },
+      "title": "Commit to Comfyui please",
+      "status": "open",
+      "createdAt": "2026-12-08T13:10:33.000Z",
+      "isPullRequest": false,
+      "numComments": 1,
+      "topReactions": [
+        {
+          "count": 5,
+          "reaction": "👍"
+        }
+      ],
+      "numReactionUsers": 5,
+      "pinned": false,
+      "repoOwner": {
+        "name": "GensPI",
+        "isParticipating": false,
+        "type": "org",
+        "isDiscussionAuthor": false
+      }
+    },
+    {
+      "num": 4,
+      "author": {
+        "_id": "63d34004b734eaa4d4faeccf",
+        "avatarUrl": "/avatars/7431a0177ac618bfcdffbf436e689acc.svg",
+        "fullname": "Weizhi Wang",
+        "name": "weizhiwang",
+        "type": "user",
+        "isPro": false,
+        "isHf": false,
+        "isHfAdmin": false,
+        "isMod": false,
+        "followerCount": 25,
+        "isUserFollowing": false
+      },
+      "repo": {
+        "name": "GensPI/Vidu-S3",
+        "type": "model"
+      },
+      "title": "Tech Report没有hy-nomas 引用",
+      "status": "closed",
+      "createdAt": "2026-12-08T10:10:41.000Z",
+      "isPullRequest": false,
+      "numComments": 3,
+      "topReactions": [],
+      "numReactionUsers": 0,
+      "pinned": false,
+      "repoOwner": {
+        "name": "GensPI",
+        "isParticipating": true,
+        "type": "org",
+        "isDiscussionAuthor": false
+      }
+    },
+    {
+      "num": 3,
+      "author": {
+        "_id": "69e0d1b2f8ecb1586f6ebb7d",
+        "avatarUrl": "/avatars/9b1f3eca2286a463d955eeb25d9049d9.svg",
+        "fullname": "Shuli HuangFu",
+        "name": "sullyHF",
+        "type": "user",
+        "isPro": false,
+        "isHf": false,
+        "isHfAdmin": false,
+        "isMod": false,
+        "isUserFollowing": false
+      },
+      "repo": {
+        "name": "GensPI/Vidu-S3",
+        "type": "model"
+      },
+      "title": "Heartlink：角色剧情游戏体验与 S3 实时互动接入讨论",
+      "status": "open",
+      "createdAt": "2026-12-08T03:54:58.000Z",
+      "isPullRequest": false,
+      "numComments": 1,
+      "topReactions": [
+        {
+          "count": 1,
+          "reaction": "👍"
+        }
+      ],
+      "numReactionUsers": 1,
+      "pinned": false,
+      "repoOwner": {
+        "name": "GensPI",
+        "isParticipating": false,
+        "type": "org",
+        "isDiscussionAuthor": false
+      }
+    },
+    {
+      "num": 2,
+      "author": {
+        "_id": "64854ac851e9e71039769115",
+        "avatarUrl": "/avatars/826b0e231b1c6a3ab75e193fcd2e2400.svg",
+        "fullname": "111",
+        "name": "beiyege",
+        "type": "user",
+        "isPro": false,
+        "isHf": false,
+        "isHfAdmin": false,
+        "isMod": false,
+        "isUserFollowing": false
+      },
+      "repo": {
+        "name": "GensPI/Vidu-S3",
+        "type": "model"
+      },
+      "title": "S3开源，必定是实时视频的一个里程碑",
+      "status": "open",
+      "createdAt": "2026-12-07T18:04:24.000Z",
+      "isPullRequest": false,
+      "numComments": 3,
+      "topReactions": [
+        {
+          "count": 1,
+          "reaction": "🤗"
+        },
+        {
+          "count": 2,
+          "reaction": "🔥"
+        }
+      ],
+      "numReactionUsers": 2,
+      "pinned": false,
+      "repoOwner": {
+        "name": "GensPI",
+        "isParticipating": false,
+        "type": "org",
+        "isDiscussionAuthor": false
+      }
+    },
+    {
+      "num": 1,
+      "author": {
+        "_id": "624bebf604abc7ebb01789af",
+        "avatarUrl": "https://cdn-avatars.huggingface.co/v1/production/uploads/1649143001781-624bebf604abc7ebb01789af.jpeg",
+        "fullname": "Apolinário from multimodal AI art",
+        "name": "multimodalart",
+        "type": "user",
+        "isPro": true,
+        "isHf": true,
+        "isHfAdmin": false,
+        "isMod": false,
+        "followerCount": 6055,
+        "isUserFollowing": false
+      },
+      "repo": {
+        "name": "GensPI/Vidu-S3",
+        "type": "model"
+      },
+      "title": "Demo for this model on Spaces",
+      "status": "open",
+      "createdAt": "2026-12-07T13:43:47.000Z",
+      "isPullRequest": false,
+      "numComments": 3,
+      "topReactions": [],
+      "numReactionUsers": 0,
+      "pinned": false,
+      "repoOwner": {
+        "name": "GensPI",
+        "isParticipating": false,
+        "type": "org",
+        "isDiscussionAuthor": false
+      }
+    }
+  ],
+  "count": 10,
+  "start": 0,
+  "numClosedDiscussions": 2
+}

@@ -1,0 +1,350 @@
+{
+  "_id": "6a61c8ecb9886ba1f72a8841",
+  "id": "Lightricks/LTX-2.5",
+  "private": false,
+  "pipeline_tag": "image-to-video",
+  "library_name": "diffusion-single-file",
+  "tags": [
+    "diffusion-single-file",
+    "image-to-video",
+    "text-to-video",
+    "video-to-video",
+    "image-text-to-video",
+    "audio-to-video",
+    "text-to-audio",
+    "video-to-audio",
+    "audio-to-audio",
+    "text-to-audio-video",
+    "image-to-audio-video",
+    "image-text-to-audio-video",
+    "ltx-video",
+    "lightricks",
+    "comfyui",
+    "ltx-2.5",
+    "ltx",
+    "en",
+    "de",
+    "es",
+    "fr",
+    "ja",
+    "ko",
+    "zh",
+    "it",
+    "pt",
+    "arxiv:2601.03233",
+    "license:other",
+    "region:us"
+  ],
+  "downloads": 3148309,
+  "likes": 15284,
+  "modelId": "Lightricks/LTX-2.5",
+  "author": "Lightricks",
+  "sha": "69ecadd4932572caf956135d41cbcdbd697aa442",
+  "lastModified": "2026-11-26T10:57:37.000Z",
+  "gated": "auto",
+  "disabled": false,
+  "model-index": null,
+  "config": {},
+  "cardData": {
+    "language": [
+      "en",
+      "de",
+      "es",
+      "fr",
+      "ja",
+      "ko",
+      "zh",
+      "it",
+      "pt"
+    ],
+    "license": "other",
+    "license_name": "ltx-2.x-community-license-agreement",
+    "license_link": "https://github.com/Lightricks/LTX-2/blob/main/LICENSE-2_x",
+    "pipeline_tag": "image-to-video",
+    "arxiv": 2601.03233,
+    "tags": [
+      "image-to-video",
+      "text-to-video",
+      "video-to-video",
+      "image-text-to-video",
+      "audio-to-video",
+      "text-to-audio",
+      "video-to-audio",
+      "audio-to-audio",
+      "text-to-audio-video",
+      "image-to-audio-video",
+      "image-text-to-audio-video",
+      "ltx-video",
+      "lightricks",
+      "comfyui",
+      "ltx-2.5",
+      "diffusion-single-file",
+      "ltx"
+    ],
+    "pinned": true,
+    "demo": "https://app.ltx.studio/ltx-2-playground/i2v",
+    "extra_gated_description": "When you click “Agree and Access”, Hugging Face will share with us your contact details. In accordance with our [Privacy Policy](https://static.lightricks.com/legal/Privacy%20Policy%20-%20LTX%20Platform.pdf), we may process and use them for marketing and targeted ads. You can opt out at any time by writing to dpo@ltx.io and as described in Section 4(i) of our [Privacy Policy](https://static.lightricks.com/legal/Privacy%20Policy%20-%20LTX%20Platform.pdf).",
+    "extra_gated_button_content": "Agree and Access"
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes",
+      "blobId": "a6344aac8c09253b3b630fb776ae94478aa0275b",
+      "size": 1519
+    },
+    {
+      "rfilename": "README.md",
+      "blobId": "b044f9595b52212329f4ed59eef67f13bb052f87",
+      "size": 27357
+    },
+    {
+      "rfilename": "diffusion_models/ltx-2.5-22b-dev-transformer-bf16.safetensors",
+      "blobId": "b0b8c2de151f250f7286e85522747e5d69aff406",
+      "size": 42018190584,
+      "lfs": {
+        "sha256": "792a2bad501ca03262c0bc2ce7a2949e85b142ce18e30894aad5bc849c8e7584",
+        "size": 42018190584,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "diffusion_models/ltx-2.5-22b-dev-transformer-comfy-int8-convrot.safetensors",
+      "blobId": "d9491893ffc62e47a59d311525f2d6fa9466e7c8",
+      "size": 21504034224,
+      "lfs": {
+        "sha256": "2edbdb4465cd6c3b532cd67a31ddb38a63e97dcad20be3729675e2a4e8caf92b",
+        "size": 21504034224,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "diffusion_models/ltx-2.5-22b-distilled-transformer-bf16.safetensors",
+      "blobId": "3ba48d13c75fd5df2e868aa8c07b0c5119a6116f",
+      "size": 42018190584,
+      "lfs": {
+        "sha256": "31eb3cad89b9e54e99dd3baf286f70825ac4f6c660a70d9184d895be76d7bff4",
+        "size": 42018190584,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "diffusion_models/ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors",
+      "blobId": "9307bd1b0500f10b705a1ba96eaad6be476f9d62",
+      "size": 21504034224,
+      "lfs": {
+        "sha256": "c4279eeff115cbeaca494bd2183e7d768c38fe85a184dc6afbb7159157c44334",
+        "size": 21504034224,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "diffusion_models/ltx-2.5-22b-distilled-transformer-nvfp4.safetensors",
+      "blobId": "610e96df8678c3483bfbc17cb217465b63c36554",
+      "size": 18721548408,
+      "lfs": {
+        "sha256": "4b94231e734c1950f8f6826cb8bd8715d94be5b3e04f8256ee060c5bc3886c30",
+        "size": 18721548408,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "hf-hero-web.webp",
+      "blobId": "fdafb07bfc68be9f713aa8cf105252de716734f7",
+      "size": 32184
+    },
+    {
+      "rfilename": "latent_upscale_models/ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors",
+      "blobId": "cec7bee6186295d8120b8006785564c95027e526",
+      "size": 995778752,
+      "lfs": {
+        "sha256": "eb5a71fe4068ee87ccdb1c3aa635e547ca76bd2d30ae20ae889f2c325c0677e8",
+        "size": 995778752,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "latent_upscale_models/ltx-2.5-latent-temporal-upscaler-x2-bf16-1.0.safetensors",
+      "blobId": "3fe643add92be8191326890fea5ea5c97470d3b7",
+      "size": 261944000,
+      "lfs": {
+        "sha256": "2bc3300f2b3c3c1834d72164fbf13a3b9fd73e5a741e8a2c3f4035f89a75c3fe",
+        "size": 261944000,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "loras/ltx-2.5-22b-distilled-lora-450-bf16.safetensors",
+      "blobId": "85887c23902582559f67f7f2b9436e14b924e2fa",
+      "size": 8899889568,
+      "lfs": {
+        "sha256": "86370bbf79a9eb4edaa158907e2b48a5188fe4c5dc8ce30c7eb8f2f131a9bbf5",
+        "size": 8899889568,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "model_patches/ltx-2.5-duration-head-bf16.safetensors",
+      "blobId": "8db8ff9b251753d8e8da1fe586d5455c2d49d8fc",
+      "size": 3843690,
+      "lfs": {
+        "sha256": "2ec71e4206ed365d015f00c05a48caccfb0ee862986809d06ae376c09f5d9190",
+        "size": 3843690,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "text_encoders/gemma4-12b-with-proj-ltx-2.5-bf16.safetensors",
+      "blobId": "daa17e623c212be771de61b2db03216ca4deabd9",
+      "size": 26263858182,
+      "lfs": {
+        "sha256": "ef7243612fdae7a75cb4d5cee9433e81380675fb6c213bd98ae74a9cd16561d1",
+        "size": 26263858182,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors",
+      "blobId": "c76fcd4e2ab13968eecab98b6115e4bdd1795890",
+      "size": 15372969374,
+      "lfs": {
+        "sha256": "6ce688a0aa98a5fa36a9f1e6c3f42152a498cc2b53ee8c15674c64244f91487f",
+        "size": 15372969374,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "vae/ltx-2.5-audio-vae-bf16.safetensors",
+      "blobId": "08403b5a5cf13570829b59c13ad3cafbff6b04e9",
+      "size": 364866540,
+      "lfs": {
+        "sha256": "c52733d37f6a7fb7949c3dc0fb468c6cb2169e4d836983a73babb9f0d54837a5",
+        "size": 364866540,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "vae/ltx-2.5-video-vae-bf16.safetensors",
+      "blobId": "4f679fe8f92b8758468fb51aae91d9fe996a4fec",
+      "size": 1472223346,
+      "lfs": {
+        "sha256": "847e14ca7f3355debca0cea4eaa24ac0fbcdf0061da054ac89ca638a869ddba3",
+        "size": 1472223346,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "vae/ltx-2.5-video-vae-conv-bf16.safetensors",
+      "blobId": "2905ee1b0e1c63ea00687989c5e5d27b5d15b8b6",
+      "size": 1452269922,
+      "lfs": {
+        "sha256": "685b06ee3d9b2039647698fc4ea33175112462fc374e2777312c907897dfce8d",
+        "size": 1452269922,
+        "pointerSize": 135
+      }
+    }
+  ],
+  "spaces": [
+    "naicoi/ltx25-image-audio-to-video",
+    "VIDraft/AI-Model-Market",
+    "RioShiina/LTX-2.5",
+    "munavirkk/ltx-2-5-video-studio",
+    "Hfdtddyc/LTX-2.5-Video",
+    "hugging-apps/ltx-2-5-alpha-matte",
+    "akhaliq/LTX-2.5-workflow",
+    "suvadityamuk/world-models-simulation-strikes-back",
+    "Virwirl/ltx-2-5-pixel-video-upscaler",
+    "ibyteohdear/LTX-2.5-Multi-Pipe",
+    "Dhshshd/Ninqggoai",
+    "joeygambino/joy-ltx-25",
+    "iis007/ltx-2-5-video-studio",
+    "Ghorbeloussama44/ltx-2-5-demo",
+    "Goalsave/ltx-2-5-studio",
+    "ceorevolutionresources/LTX-2.5",
+    "irenesolaiman/most-liked-models-timeline",
+    "Kbgbl/anivexa",
+    "allanzinho09/AnimaForge-Studio",
+    "Bugalee/Bugalee_ai_studio",
+    "Hssouna/LTX-2.5-workflow",
+    "hp-l33/ltx-2.5-b200-benchmark",
+    "Kaballas/LTX-2.5-workflow",
+    "firstlight/ltx-2.5-demo",
+    "Raminy/LTX-2.5-workflow",
+    "beowcow/ltx-2-5-pixel-video-upscaler",
+    "Embie01/ltx-2-5-demo",
+    "rahul7star/Ltx-25",
+    "unfilteredom/ltx-2.5-demo",
+    "joeygambino/joyai-echo-ltx25-echovid-comfy-native",
+    "arpitkgoyal/ltx-2.5-demo",
+    "topabaem/LTX-2.5-Text-Encoder-4bit-8GB-Demo",
+    "ConectaPrimoAI/conecta-primo-gpu",
+    "ertugrul20/LTX-2.5",
+    "tjrlwre23/ltx-2.5-demo",
+    "Gangsternerd/ltx-2-5-demo",
+    "xxxECBxxx/SHORTS",
+    "Suman024/ltx-2-5-demo",
+    "John6666/LTX-2.5-diffusers-mini",
+    "cbensimon/SUPIR",
+    "Richharvey1978/LTX-2.5",
+    "mizaring/ltx-2-5-video-demo",
+    "Animega/ltx25-storyboard",
+    "deboker/ai-live-tv-ltx",
+    "gustavofsilva/ltx-2-5-demo",
+    "Ivan873/ltx-2-5-advanced-studio",
+    "aztro/iatnn",
+    "Jboganbey/ltx-2.5-demo",
+    "mike19981/LTX2.3-Studio",
+    "rossh1123/ltx2-video-demo",
+    "builditsoham/ltx-2-5-studio",
+    "Shahinarshad/ltx-2-5-studio",
+    "maicohi53/ltx-2-5-demo",
+    "frznfrg50/czar-ai-ltx-video",
+    "jtesca/newforltx",
+    "Fernando0007/ltx25-space",
+    "breslavsky/ltx-restore-studio",
+    "raulddev/LTX-2.5",
+    "kotices/LTX-2.5-demo",
+    "hugging-apps/ltx-2-5-sdr-to-hdr",
+    "Ttgth/ltx-2-5-alpha-matte",
+    "Blaise-710/ltx-2-5-demo",
+    "humansaees/ltx-2-5-studio",
+    "Elanthendral/LTX-2.5",
+    "winterwarrior/ltx-restore-demo",
+    "X-HighVoltage-X/LTX-2.5-Multi-Pipe",
+    "RyzuVanDike/LTX-2.5-Demo",
+    "su392125/ltx-25-i2v-demo",
+    "fnabis97/supergrok-video",
+    "hdhdhdg119/my-ai-video-studio",
+    "Kagrk/ltx-2-5-studio",
+    "egopay/ltx-2-5-studio",
+    "chocolajo/LTX-2.5-demo",
+    "Dogwater4565/ltx-2.5-demo",
+    "mydm21/LTX-2.5-Multi-Pipe",
+    "n3v14n/anime-shorts-studio",
+    "junco33/motion-guard",
+    "vampire0228/LTX-2.5-demo",
+    "savinoo/ltx-2-5-studio",
+    "Kimuhu/videoUpscaler",
+    "Anthonylai510/LTX-2.5",
+    "Bonde54564/ltx25-studio",
+    "47kk/ltx25-video-lab",
+    "vedioevo/ltx-2-5-video-studio",
+    "insightedge/ltx-2-5-demo",
+    "mrboost/ltx-2-5-studio",
+    "cereeenn120/LTX-2.5",
+    "Blizzma/LTX-2.5-demo",
+    "OrangeBrineV2/ltx-2-5-text-to-video",
+    "skaner652/ltx-2-5-studio",
+    "Avenuextra/avenuextra-ai-studio",
+    "theyoungceo/LTX-2.5-video-audio",
+    "valentinavice/ltx-2-5-prompt-studio",
+    "TTS-AGI/sound-layer-lab",
+    "ahsanismail675/ltx-2-5-demo",
+    "ahsanismail675/ltx-2-5-demo-2",
+    "P-ShawsterFR/LTX-2.5",
+    "orifov/ltx-2-5-demo",
+    "JackMiller1984/kettlebell-ai-studio",
+    "Vishwkumar/my3dai-video-maker"
+  ],
+  "createdAt": "2026-07-23T07:55:24.000Z",
+  "usedStorage": 298670920475
+}

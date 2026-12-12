@@ -1,0 +1,206 @@
+{
+  "_id": "6b16dce08beda1cf71c97bb8",
+  "id": "google/magenta-realtime-3",
+  "private": false,
+  "pipeline_tag": "audio-to-audio",
+  "library_name": "magenta-realtime-3",
+  "tags": [
+    "magenta-realtime-3",
+    "tflite",
+    "text-to-audio",
+    "audio-to-audio",
+    "arxiv:2508.04651",
+    "arxiv:2508.05207",
+    "arxiv:2205.01917",
+    "arxiv:2208.12415",
+    "license:cc-by-4.0",
+    "region:us"
+  ],
+  "downloads": 10158,
+  "likes": 386,
+  "modelId": "google/magenta-realtime-3",
+  "author": "google",
+  "sha": "d432ee581d834114ee99e1b11cca1b1d91f5b61b",
+  "lastModified": "2026-12-07T17:06:51.000Z",
+  "gated": false,
+  "disabled": false,
+  "model-index": null,
+  "config": {},
+  "cardData": {
+    "license": "cc-by-4.0",
+    "library_name": "magenta-realtime-3",
+    "pipeline_tag": "audio-to-audio",
+    "tags": [
+      "text-to-audio"
+    ]
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes",
+      "blobId": "13e1d2df1e74ce75b780d15464d96e185915457b",
+      "size": 1769
+    },
+    {
+      "rfilename": "README.md",
+      "blobId": "d32e57501e7c363c80b131140dc5a66ae077d7ce",
+      "size": 9892
+    },
+    {
+      "rfilename": "checkpoints/mrt3_base.safetensors",
+      "blobId": "ac3e1daf78155a4d24bf2fb4c9786253971e0154",
+      "size": 9473004112,
+      "lfs": {
+        "sha256": "7cf961f6b16a21e51ed10832051a9a7f7147e0d869d54d16d040edb411ab1b96",
+        "size": 9473004112,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "models/mrt3_base/mrt3_base.mlxfn",
+      "blobId": "4c83e5238586a69dd51acbfca231e064496bfb99",
+      "size": 2686966539,
+      "lfs": {
+        "sha256": "a03e8611f1ac79c47970868c54566ed11bc0dfac205003028e3b390c8016edb1",
+        "size": 2686966539,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "models/mrt3_base/mrt3_base_state.safetensors",
+      "blobId": "3ea842fc1926f50a82d48219203c932ab2be9240",
+      "size": 23084305,
+      "lfs": {
+        "sha256": "52fb8edcf2005bc1b559d6f6e8332f1240ee1097ba80cb807aa8245b6aaebb1c",
+        "size": 23084305,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "resources/musiccoca/audio_preprocessor.tflite",
+      "blobId": "aa72c626553e9234fd4ef1e2dad7ee18fb51330b",
+      "size": 8729640,
+      "lfs": {
+        "sha256": "656ca4c358451c2b85932e66efcfd2ba62492f4435953d775bfc1d3c08329a30",
+        "size": 8729640,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "resources/musiccoca/mapper.tflite",
+      "blobId": "6e8d4c65a082b31fb8e6d1a7692eb2aa5116f054",
+      "size": 86166664,
+      "lfs": {
+        "sha256": "2f9743cc8f121a588b69c7f4d79a2a4111ce81864cbde8830054cd5e97f3d717",
+        "size": 86166664,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "resources/musiccoca/music_encoder.tflite",
+      "blobId": "52f6b1e4a5a0fe8f299d42c8727ba64a98729600",
+      "size": 370935584,
+      "lfs": {
+        "sha256": "0d4501af799834e383d904c34ee826c61eb53c69682bf15a981a46c1bb32793a",
+        "size": 370935584,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "resources/musiccoca/pretrained_vector_quantizer.tflite",
+      "blobId": "1267568b6c745886e8340cc9562618b7fd8373e9",
+      "size": 72422108,
+      "lfs": {
+        "sha256": "7a8a19e2119ad405818eae84a331a970f1a582b3389d4bfd27814f75b455a444",
+        "size": 72422108,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "resources/musiccoca/spm.model",
+      "blobId": "f8ba0354848d4b70038123c942dc229df3e7aacd",
+      "size": 517448,
+      "lfs": {
+        "sha256": "ff325a99b61ba5726cf6437cde6eefbb633dbaa363a684f7a97ed99b55202cca",
+        "size": 517448,
+        "pointerSize": 131
+      }
+    },
+    {
+      "rfilename": "resources/musiccoca/text_encoder.tflite",
+      "blobId": "5f5f1aa89b26dd7e758e6f1181a32610e6253ea0",
+      "size": 418674324,
+      "lfs": {
+        "sha256": "e1222e3418cbe8cc2623939571bae8e9ab6f0d511404b0d83da69f4e6e11b272",
+        "size": 418674324,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "resources/spectrostream/decoder.safetensors",
+      "blobId": "3f71c71f7e22b27e8d0f9cc86613cb5f94cd7cf8",
+      "size": 209853216,
+      "lfs": {
+        "sha256": "0ac6f100a24945fb434783fde6acd7902ceaa8bca492ca317edfc75dd51c42dd",
+        "size": 209853216,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "resources/spectrostream/encoder.safetensors",
+      "blobId": "8a035147029a274da5dbe50ef06d0b93eab4f11b",
+      "size": 37013392,
+      "lfs": {
+        "sha256": "f20c197ddcbb9cd43e1a97f9bee0d07d211f79966cd3862d9830a32885090f72",
+        "size": 37013392,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "resources/spectrostream/quantizer.safetensors",
+      "blobId": "c92752f0058d5546dc12775a5f1da9b29578d2bb",
+      "size": 67108984,
+      "lfs": {
+        "sha256": "0ba89dcb85344bb14f4f34b8f597c0d6adaa560002d4fd88879a2944c98a20f0",
+        "size": 67108984,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "resources/spectrostream/spectrostream_encoder.mlxfn",
+      "blobId": "3904debf42ee569429e0fc452d5c22d10b2d1ce0",
+      "size": 104319887,
+      "lfs": {
+        "sha256": "ed495afd8c1b40df8ff8479e7d72becbe67d1a9b7e4725acbef5b0409271d8ba",
+        "size": 104319887,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "resources/spectrostream/spectrostream_encoder_step.mlxfn",
+      "blobId": "0e5d89e057289d3b678944b976006fc22cdee274",
+      "size": 104484907,
+      "lfs": {
+        "sha256": "a44a3feed1f727072180be7124382163738fbf66973aedc50fea94e7502f4961",
+        "size": 104484907,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "resources/spectrostream/spectrostream_encoder_step_state.safetensors",
+      "blobId": "280116736f37074cd37353d33ba88a7189264263",
+      "size": 1650941,
+      "lfs": {
+        "sha256": "7bfe9ad28fe12e1b227f868712e8bdfa84ebab27b25d710f326018e0723b7997",
+        "size": 1650941,
+        "pointerSize": 132
+      }
+    }
+  ],
+  "spaces": [
+    "magenta-community/magenta-rt3",
+    "akhaliq/magenta-realtime-3",
+    "VIDraft/AI-Model-Market"
+  ],
+  "createdAt": "2026-12-07T16:20:48.000Z",
+  "usedStorage": 13664932051
+}

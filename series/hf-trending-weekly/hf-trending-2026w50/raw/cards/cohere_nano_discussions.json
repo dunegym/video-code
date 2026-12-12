@@ -1,0 +1,107 @@
+{
+  "discussions": [
+    {
+      "num": 3,
+      "author": {
+        "_id": "6a3db77d1b5a2c25fba64419",
+        "avatarUrl": "/avatars/111aed1e655df5c7b6917206c9dd4b8d.svg",
+        "fullname": "Joe Leaver",
+        "name": "joeleaver",
+        "type": "user",
+        "isPro": false,
+        "isHf": false,
+        "isHfAdmin": false,
+        "isMod": false,
+        "isUserFollowing": false
+      },
+      "repo": {
+        "name": "CohereLabs/cohere-transcribe-2.0-nano",
+        "type": "model"
+      },
+      "title": "int8 ONNX export",
+      "status": "open",
+      "createdAt": "2026-12-11T20:08:54.000Z",
+      "isPullRequest": false,
+      "numComments": 1,
+      "topReactions": [],
+      "numReactionUsers": 0,
+      "pinned": false,
+      "repoOwner": {
+        "name": "CohereLabs",
+        "isParticipating": false,
+        "type": "org",
+        "isDiscussionAuthor": false
+      }
+    },
+    {
+      "num": 2,
+      "author": {
+        "_id": "6a327a49250ef1ba75fddb61",
+        "avatarUrl": "/avatars/ab69b9f81a9636eb9c0c29ae51e6e223.svg",
+        "fullname": "Ray Huang",
+        "name": "ray-wispr",
+        "type": "user",
+        "isPro": false,
+        "isHf": false,
+        "isHfAdmin": false,
+        "isMod": false,
+        "isUserFollowing": false
+      },
+      "repo": {
+        "name": "CohereLabs/cohere-transcribe-2.0-nano",
+        "type": "model"
+      },
+      "title": "cohere-transcribe-2.0-nano: CTC timestamp head has one degenerate output class (8834) that dominates every frame",
+      "status": "open",
+      "createdAt": "2026-12-08T05:54:24.000Z",
+      "isPullRequest": false,
+      "numComments": 1,
+      "topReactions": [],
+      "numReactionUsers": 0,
+      "pinned": false,
+      "repoOwner": {
+        "name": "CohereLabs",
+        "isParticipating": false,
+        "type": "org",
+        "isDiscussionAuthor": false
+      }
+    },
+    {
+      "num": 1,
+      "author": {
+        "_id": "6384db7fb2906edaf835a91d",
+        "avatarUrl": "https://cdn-avatars.huggingface.co/v1/production/uploads/6384db7fb2906edaf835a91d/MOTXxaOmjlTZ8wONYifnD.jpeg",
+        "fullname": "Eric Bezzam",
+        "name": "bezzam",
+        "type": "user",
+        "isPro": true,
+        "isHf": true,
+        "isHfAdmin": false,
+        "isMod": false,
+        "followerCount": 172,
+        "isUserFollowing": false
+      },
+      "repo": {
+        "name": "CohereLabs/cohere-transcribe-2.0-nano",
+        "type": "model"
+      },
+      "title": "Update install instructions for transformers v5.27.0",
+      "status": "closed",
+      "createdAt": "2026-12-07T17:17:39.000Z",
+      "isPullRequest": true,
+      "numComments": 2,
+      "topReactions": [],
+      "numReactionUsers": 0,
+      "pinned": false,
+      "repoOwner": {
+        "name": "CohereLabs",
+        "isParticipating": true,
+        "type": "org",
+        "isDiscussionAuthor": false
+      }
+    }
+  ],
+  "count": 3,
+  "start": 0,
+  "numClosedDiscussions": 1
+}

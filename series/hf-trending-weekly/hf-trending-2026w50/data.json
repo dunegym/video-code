@@ -1,0 +1,77 @@
+{
+  "_meta": {
+    "week": "2026w50",
+    "date_cn": "2026 年 12 月 12 日",
+    "date_short": "2026 第 50 周 · 12 月 12 日",
+    "snapshot_bj": "2026-12-12 17:02:16 +0800",
+    "snapshot_pst": "2026-12-12 01:02:16 -0800",
+    "source_url": "https://huggingface.co/api/models?sort=trendingScore&limit=40&full=true"
+  },
+  "items": {
+    "ideogram": {
+      "rank": 1,
+      "raw_rank": 5,
+      "repo": "ideogram-ai/Ideogram-4.6-dev",
+      "owner": "ideogram-ai",
+      "name": "Ideogram-4.6-dev",
+      "likes": 856,
+      "downloads": 3749,
+      "trendingScore": 659.0,
+      "pipeline_tag": "image-to-image",
+      "short": "9.3B 单流 DiT 文生图与多轮编辑",
+      "note": ""
+    },
+    "cohere": {
+      "rank": 2,
+      "raw_rank": 6,
+      "repo": "CohereLabs/cohere-transcribe-2.0",
+      "owner": "CohereLabs",
+      "name": "cohere-transcribe-2.0",
+      "likes": 884,
+      "downloads": 18559,
+      "trendingScore": 590.0,
+      "pipeline_tag": "automatic-speech-recognition",
+      "short": "2B 14 语语音识别与 10ms 词级对齐",
+      "note": ""
+    },
+    "nanbeige": {
+      "rank": 3,
+      "raw_rank": 8,
+      "repo": "Nanbeige/Nanbeige4.3-3B",
+      "owner": "Nanbeige",
+      "name": "Nanbeige4.3-3B",
+      "likes": 1167,
+      "downloads": 5992,
+      "trendingScore": 502.0,
+      "pipeline_tag": "text-generation",
+      "short": "3B 循环 Transformer 本地智能体模型",
+      "note": ""
+    },
+    "vidu": {
+      "rank": 4,
+      "raw_rank": 12,
+      "repo": "GensPI/Vidu-S3",
+      "owner": "GensPI",
+      "name": "Vidu-S3",
+      "likes": 601,
+      "downloads": 0,
+      "trendingScore": 324.0,
+      "pipeline_tag": "image-to-video",
+      "short": "实时 1080p 交互数字人与视频编辑",
+      "note": ""
+    },
+    "acemusic": {
+      "rank": 5,
+      "raw_rank": 18,
+      "repo": "ACE-Music/ACE-Music-V1-Flash",
+      "owner": "ACE-Music",
+      "name": "ACE-Music-V1-Flash",
+      "likes": 280,
+      "downloads": 35,
+      "trendingScore": 238.0,
+      "pipeline_tag": "text-to-audio",
+      "short": "循环 Transformer 48kHz 流式整曲生成",
+      "note": ""
+    }
+  }
+}

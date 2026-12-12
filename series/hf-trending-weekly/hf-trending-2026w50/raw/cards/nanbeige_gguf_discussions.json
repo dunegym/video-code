@@ -1,0 +1,75 @@
+{
+  "discussions": [
+    {
+      "num": 2,
+      "author": {
+        "_id": "6968294f859bd78ccf06deec",
+        "avatarUrl": "https://cdn-avatars.huggingface.co/v1/production/uploads/6968294f859bd78ccf06deec/kENkFOnfTyRk9KTslqVEl.jpeg",
+        "fullname": "Grant Williams",
+        "name": "grantwilliams-ai",
+        "type": "user",
+        "isPro": false,
+        "isHf": false,
+        "isHfAdmin": false,
+        "isMod": false,
+        "followerCount": 1,
+        "isUserFollowing": false
+      },
+      "repo": {
+        "name": "Nanbeige/Nanbeige4.3-3B-GGUF",
+        "type": "model"
+      },
+      "title": "Tip for 4 GB graphics cards: KV q5_1 and all layers on the card",
+      "status": "open",
+      "createdAt": "2026-12-11T15:54:07.000Z",
+      "isPullRequest": false,
+      "numComments": 1,
+      "topReactions": [],
+      "numReactionUsers": 0,
+      "pinned": false,
+      "repoOwner": {
+        "name": "Nanbeige",
+        "isParticipating": false,
+        "type": "org",
+        "isDiscussionAuthor": false
+      }
+    },
+    {
+      "num": 1,
+      "author": {
+        "_id": "636762b64e7a848a18851b21",
+        "avatarUrl": "https://cdn-avatars.huggingface.co/v1/production/uploads/636762b64e7a848a18851b21/nM5vAust2-iiKb8kNbbMq.png",
+        "fullname": "Aj | LLM-salad",
+        "name": "aj9o9",
+        "type": "user",
+        "isPro": false,
+        "isHf": false,
+        "isHfAdmin": false,
+        "isMod": false,
+        "followerCount": 67,
+        "isUserFollowing": false
+      },
+      "repo": {
+        "name": "Nanbeige/Nanbeige4.3-3B-GGUF",
+        "type": "model"
+      },
+      "title": "Here are the dflash2 ggufs.",
+      "status": "open",
+      "createdAt": "2026-12-09T11:55:54.000Z",
+      "isPullRequest": false,
+      "numComments": 4,
+      "topReactions": [],
+      "numReactionUsers": 0,
+      "pinned": false,
+      "repoOwner": {
+        "name": "Nanbeige",
+        "isParticipating": false,
+        "type": "org",
+        "isDiscussionAuthor": false
+      }
+    }
+  ],
+  "count": 2,
+  "start": 0,
+  "numClosedDiscussions": 0
+}

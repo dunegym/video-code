@@ -1,0 +1,114 @@
+{
+  "discussions": [
+    {
+      "num": 3,
+      "author": {
+        "_id": "624bebf604abc7ebb01789af",
+        "avatarUrl": "https://cdn-avatars.huggingface.co/v1/production/uploads/1649143001781-624bebf604abc7ebb01789af.jpeg",
+        "fullname": "Apolinário from multimodal AI art",
+        "name": "multimodalart",
+        "type": "user",
+        "isPro": true,
+        "isHf": true,
+        "isHfAdmin": false,
+        "isMod": false,
+        "followerCount": 6055,
+        "isUserFollowing": false
+      },
+      "repo": {
+        "name": "ideogram-ai/Ideogram-4.6-dev",
+        "type": "model"
+      },
+      "title": "Add Diffusers usage snippet",
+      "status": "merged",
+      "createdAt": "2026-12-09T18:09:54.000Z",
+      "isPullRequest": true,
+      "numComments": 1,
+      "topReactions": [
+        {
+          "count": 1,
+          "reaction": "🚀"
+        }
+      ],
+      "numReactionUsers": 1,
+      "pinned": false,
+      "repoOwner": {
+        "name": "ideogram-ai",
+        "isParticipating": true,
+        "type": "org",
+        "isDiscussionAuthor": true
+      }
+    },
+    {
+      "num": 2,
+      "author": {
+        "_id": "6543bd3f11c7629f1fdafb6b",
+        "avatarUrl": "/avatars/e0e1ec09066cc50878c446e625bff4aa.svg",
+        "fullname": "Jin Li",
+        "name": "JinLiIdeogramAI",
+        "type": "user",
+        "isPro": false,
+        "isHf": false,
+        "isHfAdmin": false,
+        "isMod": false,
+        "followerCount": 5,
+        "isUserFollowing": false
+      },
+      "repo": {
+        "name": "ideogram-ai/Ideogram-4.6-dev",
+        "type": "model"
+      },
+      "title": "Refresh Rapidata Multi-step Image Edit chart to 9 Dec 2026",
+      "status": "merged",
+      "createdAt": "2026-12-09T03:50:46.000Z",
+      "isPullRequest": true,
+      "numComments": 2,
+      "topReactions": [],
+      "numReactionUsers": 0,
+      "pinned": false,
+      "repoOwner": {
+        "name": "ideogram-ai",
+        "isParticipating": true,
+        "type": "org",
+        "isDiscussionAuthor": true
+      }
+    },
+    {
+      "num": 1,
+      "author": {
+        "_id": "6543bd3f11c7629f1fdafb6b",
+        "avatarUrl": "/avatars/e0e1ec09066cc50878c446e625bff4aa.svg",
+        "fullname": "Jin Li",
+        "name": "JinLiIdeogramAI",
+        "type": "user",
+        "isPro": false,
+        "isHf": false,
+        "isHfAdmin": false,
+        "isMod": false,
+        "followerCount": 5,
+        "isUserFollowing": false
+      },
+      "repo": {
+        "name": "ideogram-ai/Ideogram-4.6-dev",
+        "type": "model"
+      },
+      "title": "Fix license notice link; add sales contact to README",
+      "status": "merged",
+      "createdAt": "2026-12-08T19:50:30.000Z",
+      "isPullRequest": true,
+      "numComments": 2,
+      "topReactions": [],
+      "numReactionUsers": 0,
+      "pinned": false,
+      "repoOwner": {
+        "name": "ideogram-ai",
+        "isParticipating": true,
+        "type": "org",
+        "isDiscussionAuthor": true
+      }
+    }
+  ],
+  "count": 3,
+  "start": 0,
+  "numClosedDiscussions": 3
+}

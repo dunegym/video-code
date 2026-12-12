@@ -1,0 +1,1957 @@
+{
+  "_id": "6b0fb5ca9932ec62e0669ef9",
+  "id": "GensPI/Vidu-S3",
+  "private": false,
+  "pipeline_tag": "image-to-video",
+  "library_name": "vidu-s3",
+  "tags": [
+    "vidu-s3",
+    "safetensors",
+    "avatar",
+    "video-editing",
+    "video-to-video",
+    "audio-to-video",
+    "video-generation",
+    "real-time",
+    "image-to-video",
+    "arxiv:2612.05429",
+    "arxiv:2609.11638",
+    "arxiv:2607.03118",
+    "license:other",
+    "region:us"
+  ],
+  "downloads": 0,
+  "likes": 601,
+  "modelId": "GensPI/Vidu-S3",
+  "author": "GensPI",
+  "sha": "5d05d01b66e3b75620781a2152bafa1824c0dd00",
+  "lastModified": "2026-12-10T12:51:39.000Z",
+  "gated": false,
+  "disabled": false,
+  "model-index": null,
+  "config": {},
+  "cardData": {
+    "library_name": "vidu-s3",
+    "pipeline_tag": "image-to-video",
+    "license": "other",
+    "license_name": "vidu-s3-community-model-license-agreement",
+    "license_link": "https://huggingface.co/GensPI/Vidu-S3/blob/main/LICENSE",
+    "tags": [
+      "avatar",
+      "video-editing",
+      "video-to-video",
+      "audio-to-video",
+      "video-generation",
+      "real-time"
+    ]
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes",
+      "blobId": "a3dc7620155e8d2322533c779a1a58bd0e6faf41",
+      "size": 1769
+    },
+    {
+      "rfilename": ".gitignore",
+      "blobId": "478c5bb96ab3032d01155f065995d1c964d44889",
+      "size": 121
+    },
+    {
+      "rfilename": "LICENSE",
+      "blobId": "18a5fd3520c8690c39234721d524a3f11040c7c3",
+      "size": 20249
+    },
+    {
+      "rfilename": "NOTICE",
+      "blobId": "dcda34852c7386d0da2657eb771cd25e8bbf911b",
+      "size": 1822
+    },
+    {
+      "rfilename": "README.md",
+      "blobId": "23e001470648ab689a44494ef93fde0172b5ee0d",
+      "size": 8020
+    },
+    {
+      "rfilename": "THIRD_PARTY_NOTICES.md",
+      "blobId": "88f1d43ca195b5d6e79e07184fca0ed273fa96d3",
+      "size": 1954
+    },
+    {
+      "rfilename": "audio_vae/LICENSE",
+      "blobId": "54a41c8baccfa0fdf27be56f654001ec520f63d0",
+      "size": 1506
+    },
+    {
+      "rfilename": "audio_vae/LICENSE.DAC-MIT",
+      "blobId": "8356bd6f68a2bdacfb37a4d0deaf42e446025279",
+      "size": 1074
+    },
+    {
+      "rfilename": "audio_vae/NOTICE",
+      "blobId": "97a054ddade5c8469b5768632dc091eab897425a",
+      "size": 1016
+    },
+    {
+      "rfilename": "audio_vae/README.md",
+      "blobId": "06e9cd7478f5a70eedae158605c97f99a1205404",
+      "size": 1010
+    },
+    {
+      "rfilename": "audio_vae/config.json",
+      "blobId": "a9f55d556772673cf9d74aae6790f9e4212654b5",
+      "size": 2160
+    },
+    {
+      "rfilename": "audio_vae/model.safetensors",
+      "blobId": "69bd4a2f91f6c78d9c75c7edfdd1cce4e085b02f",
+      "size": 522284624,
+      "lfs": {
+        "sha256": "f65e789d3af60900cdba691495afaf7fd1d9cabe5048095e341c353220385cc7",
+        "size": 522284624,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "avatar-mini/backbone/bf16/config.json",
+      "blobId": "56ecf42121d49ff0bf2b3486a0d3eda9d4e98204",
+      "size": 344
+    },
+    {
+      "rfilename": "avatar-mini/backbone/bf16/export_manifest.json",
+      "blobId": "935e091ac9b38fb401d957ae397cd841098f8599",
+      "size": 972
+    },
+    {
+      "rfilename": "avatar-mini/backbone/bf16/model-00001-of-00005.safetensors",
+      "blobId": "242175719775eba9d4f9ebb41851b2f25a7b711f",
+      "size": 7906068096,
+      "lfs": {
+        "sha256": "cf1a161a07368d8fb79d329f74155397a72c4b6c827931a842b72a8550649558",
+        "size": 7906068096,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "avatar-mini/backbone/bf16/model-00002-of-00005.safetensors",
+      "blobId": "a3edf625fed7da48bb3fb3592cad7f4474524426",
+      "size": 7903641728,
+      "lfs": {
+        "sha256": "fc5a1880fdd545311fc1fbe155853d16d3943603685ed94cd67a1fece8215451",
+        "size": 7903641728,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "avatar-mini/backbone/bf16/model-00003-of-00005.safetensors",
+      "blobId": "bbc2db8db08596284e31bd68f6beac980a68bd2d",
+      "size": 7937163248,
+      "lfs": {
+        "sha256": "e52f8484325075591bf8ddbc979e2e3b4a455f7eacf455f7d5211fd198c501f1",
+        "size": 7937163248,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "avatar-mini/backbone/bf16/model-00004-of-00005.safetensors",
+      "blobId": "06a431b411bb1715bc791af666d46f68e472ffdc",
+      "size": 7971831984,
+      "lfs": {
+        "sha256": "bf5458a21aa7ac8c0f9984d1c5e5c7972e36328e9f7c9d7ff891341ab11491d7",
+        "size": 7971831984,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "avatar-mini/backbone/bf16/model-00005-of-00005.safetensors",
+      "blobId": "56881afa61a41e32c8f9c74891b693dc5d30485b",
+      "size": 6697674680,
+      "lfs": {
+        "sha256": "5fc146b2edc4567817e5041ef35815562d0def374ecacd7f62bf89795a531438",
+        "size": 6697674680,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "avatar-mini/backbone/bf16/model.safetensors.index.json",
+      "blobId": "91a59c87fb04fe2c0f4ed4a627860c745dc2bda6",
+      "size": 53062
+    },
+    {
+      "rfilename": "avatar-mini/backbone/quantized/config.json",
+      "blobId": "a04691e109e5b754bfa48d6ee696a531bc45a13a",
+      "size": 344
+    },
+    {
+      "rfilename": "avatar-mini/backbone/quantized/export_manifest.json",
+      "blobId": "ac26e65db163f5e21c8b4a6a20e0eddd5c9bc533",
+      "size": 953
+    },
+    {
+      "rfilename": "avatar-mini/backbone/quantized/model-00001-of-00004.safetensors",
+      "blobId": "09b69473c920aaa5f6ec838dc5cf972f118fb673",
+      "size": 7951473680,
+      "lfs": {
+        "sha256": "0c6014ca1b550e5649425cf5493fc178cf88b0f087838481884a7d6f8037f903",
+        "size": 7951473680,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "avatar-mini/backbone/quantized/model-00002-of-00004.safetensors",
+      "blobId": "8ab3685da819034fd3c2ecb0041928e2c99051b7",
+      "size": 7955142432,
+      "lfs": {
+        "sha256": "c980636069a62bc3065002620105006cff5f2899c1b766aea394129b870e9250",
+        "size": 7955142432,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "avatar-mini/backbone/quantized/model-00003-of-00004.safetensors",
+      "blobId": "491319317ce4ab928c7f3a2d27aa65bebad6caf8",
+      "size": 7924935136,
+      "lfs": {
+        "sha256": "3d5b91c1da92702cf1a71c352e364aa80376592aee26d6bf6bbf6531890bc3b1",
+        "size": 7924935136,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "avatar-mini/backbone/quantized/model-00004-of-00004.safetensors",
+      "blobId": "c5a4513f2c59155cc4f930f9207e2b6ccf4b9938",
+      "size": 2468232864,
+      "lfs": {
+        "sha256": "c3d355da32682cc291c1889c469573975210e92e0c47ee8adb2a331c338f93b7",
+        "size": 2468232864,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "avatar-mini/backbone/quantized/model.safetensors.index.json",
+      "blobId": "b45988137a7b2868e8e2fe580af482a9ba52e423",
+      "size": 74338
+    },
+    {
+      "rfilename": "avatar-mini/model_index.json",
+      "blobId": "c41a53139ed3375ac4513b706e5ce0a2a5b2e945",
+      "size": 561
+    },
+    {
+      "rfilename": "avatar-pro/backbone/bf16/config.json",
+      "blobId": "6b1bf51be2eae9d0a651d07f8419bf8d28ae5e6d",
+      "size": 448
+    },
+    {
+      "rfilename": "avatar-pro/backbone/bf16/export_manifest.json",
+      "blobId": "4d6a12a15a0f5db0893f39c87006a2080321768d",
+      "size": 2975
+    },
+    {
+      "rfilename": "avatar-pro/backbone/bf16/model-00001-of-00056.safetensors",
+      "blobId": "c7bafd959ea129b9549fea0386211ff3876930b1",
+      "size": 7274510816,
+      "lfs": {
+        "sha256": "18b8d3fceb6994c53cac69b10b5264149f08436b51b45d0dcc642e09ba55498a",
+        "size": 7274510816,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "avatar-pro/backbone/bf16/model-00002-of-00056.safetensors",
+      "blobId": "1c4a118011128fde46b2f33081f9f57523670706",
+      "size": 5402369752,
+      "lfs": {
+        "sha256": "614bc3b2f3c77480d9988c864f0ab5969a4d2d4574b11a066623f6467b63f9ea",
+        "size": 5402369752,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "avatar-pro/backbone/bf16/model-00003-of-00056.safetensors",
+      "blobId": "053b1803eecd9dd7720e6e61eeee3ee946d2160c",
+      "size": 4026532008,
+      "lfs": {
+        "sha256": "948f4bf1c63d63c3a5859866ede8a04d65455804b754829364d9faf0977ea4d9",
+        "size": 4026532008,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "avatar-pro/backbone/bf16/model-00004-of-00056.safetensors",
+      "blobId": "b01ef24337b69033ddbec1e7b5b97922ae82b7b1",
+      "size": 5402369760,
+      "lfs": {
+        "sha256": "693647c3a5a0f59cb369bac8387366e38bae86415ce7517291dec63552fb867d",
+        "size": 5402369760,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "avatar-pro/backbone/bf16/model-00005-of-00056.safetensors",
+      "blobId": "027974f391b085e76e062e6b1b38cb5697db2f4b",
+      "size": 4026532008,
+      "lfs": {
+        "sha256": "a934d462fdf56cfac15c9ff16640c09363a3e955054b1e814c2de22f6c404c8d",
+        "size": 4026532008,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "avatar-pro/backbone/bf16/model-00006-of-00056.safetensors",
+      "blobId": "ae18a5a01edf0742c01dd3b8c2b1c8fa7dabf10b",
+      "size": 5402369760,
+      "lfs": {
+        "sha256": "1ed74f77585b7af24cd846854552f437a94a3d77547a749c1c68b8132c3accd9",
+        "size": 5402369760,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "avatar-pro/backbone/bf16/model-00007-of-00056.safetensors",
+      "blobId": "e69152a022595d6f2c1ad1adb69dcc743e3b5c9e",
+      "size": 4026532008,
+      "lfs": {
+        "sha256": "0391f2d8a3b74fb7ae0c2988c133fca5254d4fa8b5a9c05735c368c57739c2e2",
+        "size": 4026532008,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "avatar-pro/backbone/bf16/model-00008-of-00056.safetensors",
+      "blobId": "2e13a7bc56db0c2fa65c0beb0dec8541f76a885b",
+      "size": 5402369760,
+      "lfs": {
+        "sha256": "049973dcd9e2a4deb589fbc1f6bfc40d84c99f843147d0cf7a030dca1b3d23a5",
+        "size": 5402369760,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "avatar-pro/backbone/bf16/model-00009-of-00056.safetensors",
+      "blobId": "1f6529955147e0d5bce7714235320208d3fe3829",
+      "size": 4026532008,
+      "lfs": {
+        "sha256": "a8a61913a2edcddc6935783009399952e0ad86f362a9879310f8d1714a679fe8",
+        "size": 4026532008,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "avatar-pro/backbone/bf16/model-00010-of-00056.safetensors",
+      "blobId": "082d1715720397146bf17064bac1903ab425cc4c",
+      "size": 5402369760,
+      "lfs": {
+        "sha256": "3e95cf6a8cf66b968fd2152a27a0c91c9675c53e7d2654c10976987133b98492",
+        "size": 5402369760,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "avatar-pro/backbone/bf16/model-00011-of-00056.safetensors",
+      "blobId": "1c97cd6bfdfd631d7c79922f7f4657bbecfd6d09",
+      "size": 4026532008,
+      "lfs": {
+        "sha256": "d2469cff362ce3d0534d5c42d7bf0316b13ef4fb32b405f7b4bdf7f198434954",
+        "size": 4026532008,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "avatar-pro/backbone/bf16/model-00012-of-00056.safetensors",
+      "blobId": "602ef95f864f8627b7f228c7fba85ab2d5a561de",
+      "size": 5402369760,
+      "lfs": {
+        "sha256": "f46040a27f351fc9ce6a19c5e3a13b0dcb7d62a4d56ace707e31b5055b690c43",
+        "size": 5402369760,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "avatar-pro/backbone/bf16/model-00013-of-00056.safetensors",
+      "blobId": "f8c2b8a7d648c19800d084d2f460d17d76bb84c3",
+      "size": 4026532008,
+      "lfs": {
+        "sha256": "577d02b41f56825d7288befaf3c2cf9003436d429585ec65a06215e193afe099",
+        "size": 4026532008,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "avatar-pro/backbone/bf16/model-00014-of-00056.safetensors",
+      "blobId": "3bc1e4bc2cfc2963ddbbfe740d80cc3ef97fa77c",
+      "size": 5402369760,
+      "lfs": {
+        "sha256": "be6cf7b3de5e86fadd319be5cb96cc5333bdab24fa5a22b782981c56323c95d8",
+        "size": 5402369760,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "avatar-pro/backbone/bf16/model-00015-of-00056.safetensors",
+      "blobId": "51782caabf1ace81e3eee2eb2bfd0bfc0f5ff715",
+      "size": 4026532008,
+      "lfs": {
+        "sha256": "cd8e33e312d0be48e2b211e9ce441de6d53c7b0b836992b504c47a35e24087e1",
+        "size": 4026532008,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "avatar-pro/backbone/bf16/model-00016-of-00056.safetensors",
+      "blobId": "61389de97ebca4a4cc28d867510b95488069f2e9",
+      "size": 5402369760,
+      "lfs": {
+        "sha256": "478f9afb1d91493cd64c7e793370f91b5a2fcc382da339caa184ad59f27ea7a2",
+        "size": 5402369760,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "avatar-pro/backbone/bf16/model-00017-of-00056.safetensors",
+      "blobId": "fec2ebca8f64f10e6b2518b9fe0e6cc131ca4d8a",
+      "size": 4026532008,
+      "lfs": {
+        "sha256": "aee58d0bf1f5ab84c33f0310d2e1d8b5c060055b94c10f8132d665a1d7a0c7fa",
+        "size": 4026532008,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "avatar-pro/backbone/bf16/model-00018-of-00056.safetensors",
+      "blobId": "c2622e3c57f32d1525f5b77f4c074d8d5a484530",
+      "size": 5402369760,
+      "lfs": {
+        "sha256": "6bd256b22d9d8f01ebffeaaafb550a7f0b72769d3cda4ae3c3c48c0a05269410",
+        "size": 5402369760,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "avatar-pro/backbone/bf16/model-00019-of-00056.safetensors",
+      "blobId": "511103f85c8771d2150404308c61ac2341493b6e",
+      "size": 4026532008,
+      "lfs": {
+        "sha256": "d2d7076a42ff2067fffbe1fecc27a129b8b1bb8315c7ecb0458568f29a1188a9",
+        "size": 4026532008,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "avatar-pro/backbone/bf16/model-00020-of-00056.safetensors",
+      "blobId": "b945ea602e94b4b5c1be846b6f352f30ca96bb4f",
+      "size": 5402369760,
+      "lfs": {
+        "sha256": "50681a79713374577ad22f6b9e86f84d59450be6284f8bacafecd0027af3d265",
+        "size": 5402369760,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "avatar-pro/backbone/bf16/model-00021-of-00056.safetensors",
+      "blobId": "80b2caae840c47a718d0674c792fb0b84c3b703f",
+      "size": 4026532008,
+      "lfs": {
+        "sha256": "396fad6084844d4efcc494bb21f09116275caf5745fbd6fae1fa00c2d1e92bdc",
+        "size": 4026532008,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "avatar-pro/backbone/bf16/model-00022-of-00056.safetensors",
+      "blobId": "32dcd966d1b75ca1b339cb8c342710197170d3bc",
+      "size": 5402369736,
+      "lfs": {
+        "sha256": "27c479bf5a6157f17c037f1cd9c288411af20784220534461177cbe9709da1ff",
+        "size": 5402369736,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "avatar-pro/backbone/bf16/model-00023-of-00056.safetensors",
+      "blobId": "eb2b25194edfbc8d7f4a6bb9419d40e5888a3087",
+      "size": 4026532000,
+      "lfs": {
+        "sha256": "9845c421f2c22500fb3c21f069b0b675ec3afc4a252344130faf5d67839acf7d",
+        "size": 4026532000,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "avatar-pro/backbone/bf16/model-00024-of-00056.safetensors",
+      "blobId": "1a8c80d6d4e09fae0417afba0d246fa69b544dd5",
+      "size": 5402369752,
+      "lfs": {
+        "sha256": "dbaac3e59e127f3c812955a61efa4c18678c662af7a28aa577dd06154b994da1",
+        "size": 5402369752,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "avatar-pro/backbone/bf16/model-00025-of-00056.safetensors",
+      "blobId": "78f04613858fdea6b633fc5e83eb6271ab3c8581",
+      "size": 4026532008,
+      "lfs": {
+        "sha256": "59c9f526b9c01369b49d9150ce2e879e488bc55219e2a42d82d1207b6824aa9b",
+        "size": 4026532008,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "avatar-pro/backbone/bf16/model-00026-of-00056.safetensors",
+      "blobId": "8cd98bd3e415cbe23090d191407000f8ad8ec10c",
+      "size": 5402369760,
+      "lfs": {
+        "sha256": "4225fcbb40d850ae69db1487b1da59e902355441111a2adf032bb75cd116e3e5",
+        "size": 5402369760,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "avatar-pro/backbone/bf16/model-00027-of-00056.safetensors",
+      "blobId": "0b5fcc178eba6f29f985fa366dc9021b02350a70",
+      "size": 4026532008,
+      "lfs": {
+        "sha256": "3b069b905c27ce5ac93181a63e0c6415598112213ff45faa483db9d9756a154d",
+        "size": 4026532008,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "avatar-pro/backbone/bf16/model-00028-of-00056.safetensors",
+      "blobId": "0946e118b03cd11d1ea3cc53336fa26b31d2319f",
+      "size": 5402369760,
+      "lfs": {
+        "sha256": "842a4c13f6c018a1231183fc8b5f7bf518b439459d06979b5fa640aacb9c3619",
+        "size": 5402369760,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "avatar-pro/backbone/bf16/model-00029-of-00056.safetensors",
+      "blobId": "6a50f6db861c44891ea9f22c4077ad489f12ff3b",
+      "size": 4026532008,
+      "lfs": {
+        "sha256": "fa87cf6d7723006be8b47f0d7129f1e8c2dec1eeb03c36c084e49f52a0ea3dbd",
+        "size": 4026532008,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "avatar-pro/backbone/bf16/model-00030-of-00056.safetensors",
+      "blobId": "e5133c3096d7a6db2eb56a5caefd8670fa3e103e",
+      "size": 5402369760,
+      "lfs": {
+        "sha256": "29e8aeecd38992fe482b57a9b5e1099bb3676279f2fd6100ebb15d549c824f9b",
+        "size": 5402369760,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "avatar-pro/backbone/bf16/model-00031-of-00056.safetensors",
+      "blobId": "7842d2ca662fc20c0bd4dff60e713d1b88b59ca2",
+      "size": 4026532008,
+      "lfs": {
+        "sha256": "0c80a81a4184ee5b05e637268ac1f96d2a790e31ec90cdf140fb3114dcd14b85",
+        "size": 4026532008,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "avatar-pro/backbone/bf16/model-00032-of-00056.safetensors",
+      "blobId": "9636cfbe0e48f0ddb3b0997e7542feab1fc83c01",
+      "size": 5402369760,
+      "lfs": {
+        "sha256": "55b408d44f6583a16061ff7d52b5296d2a19415b8504080d44348cedc1a087ab",
+        "size": 5402369760,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "avatar-pro/backbone/bf16/model-00033-of-00056.safetensors",
+      "blobId": "db854b4574e5687f50b5bf8e8d85cffe6d3b81bb",
+      "size": 4026532008,
+      "lfs": {
+        "sha256": "340d52065570fe0683240aeb62d66acae8d426ef057853c9bcf4d5090c7d9adc",
+        "size": 4026532008,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "avatar-pro/backbone/bf16/model-00034-of-00056.safetensors",
+      "blobId": "1736c8add546550caf6528027d6db47533d12958",
+      "size": 5402369760,
+      "lfs": {
+        "sha256": "559aaeea6976a394d645329a411a8bbe32dd466007afddeb20e5bf8c9c741d6a",
+        "size": 5402369760,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "avatar-pro/backbone/bf16/model-00035-of-00056.safetensors",
+      "blobId": "5ef754baf951175f81978359f5e7e927d2bc375a",
+      "size": 4026532008,
+      "lfs": {
+        "sha256": "705ad218c17f671ff606ea71215944862bd3721b37ced6aa79a763c736215651",
+        "size": 4026532008,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "avatar-pro/backbone/bf16/model-00036-of-00056.safetensors",
+      "blobId": "b82b48c59ad9219eee2025c94ff1510f95dfaa6d",
+      "size": 5402369760,
+      "lfs": {
+        "sha256": "922362399192dc803f80433798e12a70a3d4cdad1833c15063f2da1c694be8c3",
+        "size": 5402369760,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "avatar-pro/backbone/bf16/model-00037-of-00056.safetensors",
+      "blobId": "f14bbbc6a418d0c2b8f833d5af4a15519eefaacd",
+      "size": 4026532008,
+      "lfs": {
+        "sha256": "2e1ec2766ea1036bfaebc1fe481f0ffae93764755faab2e54b2a27c18d83af26",
+        "size": 4026532008,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "avatar-pro/backbone/bf16/model-00038-of-00056.safetensors",
+      "blobId": "eaa6f92b7ef7b5708286a0d934d6cd8e2dee4ee1",
+      "size": 5402369760,
+      "lfs": {
+        "sha256": "1c438eb9803eec34703d986a1dddcf5f62bb20e403d6c0bbb8baa419582f1e89",
+        "size": 5402369760,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "avatar-pro/backbone/bf16/model-00039-of-00056.safetensors",
+      "blobId": "6c1e97beea1c28ba8e8bd6c993d67d96dc509e40",
+      "size": 4026532008,
+      "lfs": {
+        "sha256": "9578bef1616d3b85a9c02490c46d554a2a8f91296020e7ef6ae8a2b5628caaa3",
+        "size": 4026532008,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "avatar-pro/backbone/bf16/model-00040-of-00056.safetensors",
+      "blobId": "7a77ea71a61fb7748ce46fab0d4061bc617ac650",
+      "size": 5101428080,
+      "lfs": {
+        "sha256": "e7aa79980cf665bf1731f78aebb99bdb74d3e568cb5dbedf09131da894733b3f",
+        "size": 5101428080,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "avatar-pro/backbone/bf16/model-00041-of-00056.safetensors",
+      "blobId": "b3378763101a5e403ca4e2977af6c14253aecf69",
+      "size": 4026532008,
+      "lfs": {
+        "sha256": "909ea9a73afcd9e64616ff985f67658614b1e2c14df1915e2319d4b99d459bb4",
+        "size": 4026532008,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "avatar-pro/backbone/bf16/model-00042-of-00056.safetensors",
+      "blobId": "4ad5e9faf7ebbc8dc07c05250875b29d500d4b37",
+      "size": 5402369736,
+      "lfs": {
+        "sha256": "291d8487a6ae9e3d534eb03c1acb82fa4aed7a1f0c90b599bfedb4b1487e0bc0",
+        "size": 5402369736,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "avatar-pro/backbone/bf16/model-00043-of-00056.safetensors",
+      "blobId": "56b688f62d3f50a2ef6999254b913289d6c979f8",
+      "size": 4026532000,
+      "lfs": {
+        "sha256": "aac68d1c7fc12af599008597176d1e74f3d38eea28c4c5e9dc47dd298caf1e3b",
+        "size": 4026532000,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "avatar-pro/backbone/bf16/model-00044-of-00056.safetensors",
+      "blobId": "dcdd156c7f9a101e23adcbcb751963e6c70a0f5e",
+      "size": 5402369728,
+      "lfs": {
+        "sha256": "ce1c4eca9ce27f9fcd4e6a58b3da8ccecbb5ad624bfd83c7975e7f92f0b4f3c5",
+        "size": 5402369728,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "avatar-pro/backbone/bf16/model-00045-of-00056.safetensors",
+      "blobId": "36dd00af069437d630f3a6e0e6c97efdd84a828f",
+      "size": 4026532000,
+      "lfs": {
+        "sha256": "c4cef726656c45fda98f9c18b9ce19b51086effb62edb12ef9811700ce7e5768",
+        "size": 4026532000,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "avatar-pro/backbone/bf16/model-00046-of-00056.safetensors",
+      "blobId": "20ba6fee47c9932adb8a29511427de58b962a7f6",
+      "size": 5402369728,
+      "lfs": {
+        "sha256": "e946c1155fa3472a1dc0377ce68a9f09fa49de5e528d1fc1459f4e4bb6470a84",
+        "size": 5402369728,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "avatar-pro/backbone/bf16/model-00047-of-00056.safetensors",
+      "blobId": "632b4aa30319f03b1b2361dc2d8a835df36246ca",
+      "size": 4026532000,
+      "lfs": {
+        "sha256": "8be7ac3f4017b429edcad4c080879613d58943c5176a03c92434e17e47ead45a",
+        "size": 4026532000,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "avatar-pro/backbone/bf16/model-00048-of-00056.safetensors",
+      "blobId": "13e83598b1cd17de58a6440228c99902bceff626",
+      "size": 5402369728,
+      "lfs": {
+        "sha256": "b840fe2883f4583556a7aac6a6b16fe1d52ed9b6f36461d8597ff63be1dff847",
+        "size": 5402369728,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "avatar-pro/backbone/bf16/model-00049-of-00056.safetensors",
+      "blobId": "19f6000361678720a2cfcfebc4426b1e22f28550",
+      "size": 4026532000,
+      "lfs": {
+        "sha256": "b210bf7574c4883e16b41b891b49ef6bc305409ba2fc7d01f3f0cc9f3eac89ec",
+        "size": 4026532000,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "avatar-pro/backbone/bf16/model-00050-of-00056.safetensors",
+      "blobId": "c326d12c9d90237d80c7d43acdae503b3407f70a",
+      "size": 5402369728,
+      "lfs": {
+        "sha256": "9afcbee23b16384ad6d1ae9d519db92131458893d90e05567b3a833802f48ab4",
+        "size": 5402369728,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "avatar-pro/backbone/bf16/model-00051-of-00056.safetensors",
+      "blobId": "816833541d77b7faaa42ab7738f00f8e76d0e927",
+      "size": 4026532000,
+      "lfs": {
+        "sha256": "2f85fef225841a27cdb4e87c91ca75f3f45d484517a81d802b80352e968d6e14",
+        "size": 4026532000,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "avatar-pro/backbone/bf16/model-00052-of-00056.safetensors",
+      "blobId": "980f3300256e5d2000b89c73f66aefd3fe143c90",
+      "size": 5402369728,
+      "lfs": {
+        "sha256": "466587311db795b7973e21e8d5d10de577684131f43a96044029ad1265f721cf",
+        "size": 5402369728,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "avatar-pro/backbone/bf16/model-00053-of-00056.safetensors",
+      "blobId": "57c8fccb9dc99cd4308d387e65b8c0b687def5cb",
+      "size": 4026532000,
+      "lfs": {
+        "sha256": "fbf25ce5f7645d38973e2864fe5bbeff9f3b24820c9d31a76ef001118b752319",
+        "size": 4026532000,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "avatar-pro/backbone/bf16/model-00054-of-00056.safetensors",
+      "blobId": "756102c77eda2868e3275517b9a8832b9877e144",
+      "size": 5402369728,
+      "lfs": {
+        "sha256": "3a1248fbeac5bbf4dacd3123cc61f3fab304593ce850b1f15ce529d6d2965c14",
+        "size": 5402369728,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "avatar-pro/backbone/bf16/model-00055-of-00056.safetensors",
+      "blobId": "9488f65f963a1e0c0d7c73fe6220e2bda2f0627d",
+      "size": 4026532000,
+      "lfs": {
+        "sha256": "207ef78a4f7d02ac12e3118e4f5d904c6c5f6f71bab2cbd03869b88bd6cf1db7",
+        "size": 4026532000,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "avatar-pro/backbone/bf16/model-00056-of-00056.safetensors",
+      "blobId": "fe1d2210435496d083d6ed6c728663c433df4b5a",
+      "size": 4062184944,
+      "lfs": {
+        "sha256": "4856ab89d1ff887442e676c3d1ec0438da0d5602c38a37ac72b1a8867273f326",
+        "size": 4062184944,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "avatar-pro/backbone/bf16/model.safetensors.index.json",
+      "blobId": "f37c552bcedbba91a4efedd251908fb11b9e2259",
+      "size": 71361
+    },
+    {
+      "rfilename": "avatar-pro/backbone/quantized/calibration_verification.json",
+      "blobId": "4c680ad0629442cfed6b08a3136d4d2d5f2d61f3",
+      "size": 3156
+    },
+    {
+      "rfilename": "avatar-pro/backbone/quantized/config.json",
+      "blobId": "00e1512f49aa0df74c7f8cfa7f006134a4f0572e",
+      "size": 448
+    },
+    {
+      "rfilename": "avatar-pro/backbone/quantized/export_manifest.json",
+      "blobId": "e7dc319287504159922605822dfaf8302dedcd09",
+      "size": 2306
+    },
+    {
+      "rfilename": "avatar-pro/backbone/quantized/model-00001-of-00012.safetensors",
+      "blobId": "bbc86b28b09bb6bcfc3b20d51983eb5fbce3e8ec",
+      "size": 7903246264,
+      "lfs": {
+        "sha256": "90df09f52365ed2c30bbbaa4d56e64f6f8534f75b296c055408177060aaefaf1",
+        "size": 7903246264,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "avatar-pro/backbone/quantized/model-00002-of-00012.safetensors",
+      "blobId": "0934c4c3b82f0fd1a36958d913f451c1599c9ac3",
+      "size": 7503372800,
+      "lfs": {
+        "sha256": "f395c7d3a1c06eaa723d6159b453013b543bfbc4b40e8620f7a1d3d94b7d6125",
+        "size": 7503372800,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "avatar-pro/backbone/quantized/model-00003-of-00012.safetensors",
+      "blobId": "b37f128194775f03442b1236c3d675a67a3eda8d",
+      "size": 7981053288,
+      "lfs": {
+        "sha256": "1a1d893be7857ab2548bfd8e46fd690bc15ac3eeeec1c9d8ab40e13c4267d207",
+        "size": 7981053288,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "avatar-pro/backbone/quantized/model-00004-of-00012.safetensors",
+      "blobId": "36540ac4f1ee61f2309799f6bf871590129e4ba2",
+      "size": 7741749880,
+      "lfs": {
+        "sha256": "ff88a4d384cacea0c6245afa983a1a8b60b1cbd6516b7d3c962c271407b19fd9",
+        "size": 7741749880,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "avatar-pro/backbone/quantized/model-00005-of-00012.safetensors",
+      "blobId": "d07f62f740222fd516a34dd17211b952078001e2",
+      "size": 7981053224,
+      "lfs": {
+        "sha256": "4c4c03b58f96d54933e7a87151691446c04d418f418c755646d488fe0d74a563",
+        "size": 7981053224,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "avatar-pro/backbone/quantized/model-00006-of-00012.safetensors",
+      "blobId": "1505a9a79e373846e4764b96c838e43fe76226a5",
+      "size": 7741749880,
+      "lfs": {
+        "sha256": "a2aabdcf1c64cf129518e7eb9aefbe0a6c4e501b218f528ac7d4ebfb10f1b0b9",
+        "size": 7741749880,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "avatar-pro/backbone/quantized/model-00007-of-00012.safetensors",
+      "blobId": "3441502b84ba6f3aa213a78321c1a83184c0e070",
+      "size": 7981053288,
+      "lfs": {
+        "sha256": "fd353e01b19706a2dc0e668aa12110f8d4c35f7a5f9b6065543df7cbcc983138",
+        "size": 7981053288,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "avatar-pro/backbone/quantized/model-00008-of-00012.safetensors",
+      "blobId": "5e6a863688ead00cb42abff55bf74b23b06e5ace",
+      "size": 7741749880,
+      "lfs": {
+        "sha256": "7d039fa4af25341c1cf76b38ab303cacc13b7feeeb3eec603ff5120a7115d3bd",
+        "size": 7741749880,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "avatar-pro/backbone/quantized/model-00009-of-00012.safetensors",
+      "blobId": "1a16139761b807fe61a6a8a368863aa51347d6d1",
+      "size": 7999981472,
+      "lfs": {
+        "sha256": "76701d6f63318bd509001be1f995ce1fd81e9eb581dc56f6f1f78171ab31e964",
+        "size": 7999981472,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "avatar-pro/backbone/quantized/model-00010-of-00012.safetensors",
+      "blobId": "bb61d5087eb7583ab66d11d13ad0f1860c08588f",
+      "size": 7637590528,
+      "lfs": {
+        "sha256": "78f720e279e5fa55248f3f5ebd2b23bb6722f4fe5fe67d2191b46a712a145506",
+        "size": 7637590528,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "avatar-pro/backbone/quantized/model-00011-of-00012.safetensors",
+      "blobId": "c709624b229020998e9b0720aeb38c84775e3c58",
+      "size": 7981053128,
+      "lfs": {
+        "sha256": "64a2069e62209f94d0d8e563b7754c50cdeedd0adcbb55a1d87c706eff2aed0b",
+        "size": 7981053128,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "avatar-pro/backbone/quantized/model-00012-of-00012.safetensors",
+      "blobId": "6d2fcb27fc90088b43ac54a70a36b38f29635fb8",
+      "size": 2715115944,
+      "lfs": {
+        "sha256": "265590fc02387a6264d68737d0529452ed8b69c24aaebdb2a1bd0bc669bee497",
+        "size": 2715115944,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "avatar-pro/backbone/quantized/model.safetensors.index.json",
+      "blobId": "2e1b15807e799841024b4a0600ff7b9aa087197a",
+      "size": 165068
+    },
+    {
+      "rfilename": "avatar-pro/model_index.json",
+      "blobId": "001a21b42a1d7a075b8a85ce3b389635abd85d55",
+      "size": 558
+    },
+    {
+      "rfilename": "editing-mini/backbone/bf16/config.json",
+      "blobId": "4052e8e9f9107d991ae25487317bd38657261f42",
+      "size": 220
+    },
+    {
+      "rfilename": "editing-mini/backbone/bf16/export_manifest.json",
+      "blobId": "5f0f72a5069635a55cfed9a7715dce5e3a56da11",
+      "size": 386
+    },
+    {
+      "rfilename": "editing-mini/backbone/bf16/model-00001-of-00004.safetensors",
+      "blobId": "5b4fd3b0764987d9ab3ef956052958fb48fda6dc",
+      "size": 7943264192,
+      "lfs": {
+        "sha256": "30aa4de8ad490f2b0619aa80bd42b4a3f0793546967ef925285814cf6ec135c1",
+        "size": 7943264192,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "editing-mini/backbone/bf16/model-00002-of-00004.safetensors",
+      "blobId": "4bbd9970826d632d0e4a95c5305e83d473e25fea",
+      "size": 7993809392,
+      "lfs": {
+        "sha256": "6bd3a290fddd921fbe6d2982d98dd5b0056327eac617f821c7db62c553f5cb3b",
+        "size": 7993809392,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "editing-mini/backbone/bf16/model-00003-of-00004.safetensors",
+      "blobId": "469aafd85247aced15a5e195978dcf6e3b64fde8",
+      "size": 7903630664,
+      "lfs": {
+        "sha256": "120c386e59f481d7f1c7136f16d8f6eccf72668b4d115e5213476d9790f6b287",
+        "size": 7903630664,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "editing-mini/backbone/bf16/model-00004-of-00004.safetensors",
+      "blobId": "aec01463bf0abca14c0de2a03a9496665697e99e",
+      "size": 1708233144,
+      "lfs": {
+        "sha256": "514e9766b33bcf71bb79458e69a04b59053734277e389b9d78b74260a9bb016d",
+        "size": 1708233144,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "editing-mini/backbone/bf16/model.safetensors.index.json",
+      "blobId": "662dfeb39042b6ff7d6c6930fcadd50cf4c6489e",
+      "size": 34086
+    },
+    {
+      "rfilename": "editing-mini/backbone/quantized/config.json",
+      "blobId": "6216687fbb93ece1e4c0e66f756986cfbd38d671",
+      "size": 220
+    },
+    {
+      "rfilename": "editing-mini/backbone/quantized/export_manifest.json",
+      "blobId": "f80d850e1eaceee7bd83954aa486a619e8abb3e4",
+      "size": 366
+    },
+    {
+      "rfilename": "editing-mini/backbone/quantized/model-00001-of-00003.safetensors",
+      "blobId": "fc242dae4a02c31b4f7e86cf7146cc58eaaf2f7a",
+      "size": 7961369240,
+      "lfs": {
+        "sha256": "dac81f21ae04780f3f67b086d5aa92827ab5164a58301977ac29dc99806af1e6",
+        "size": 7961369240,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "editing-mini/backbone/quantized/model-00002-of-00003.safetensors",
+      "blobId": "378d51aff7377ad050ceeda2e974d04436230705",
+      "size": 7932450064,
+      "lfs": {
+        "sha256": "803074429bf0bdd5c79e4facf8055ef36fa9a089d2cb65f8fb855f8fc867b7bc",
+        "size": 7932450064,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "editing-mini/backbone/quantized/model-00003-of-00003.safetensors",
+      "blobId": "1b80826519dbe5c15b03c17c4c429fb9ee231d95",
+      "size": 2123409784,
+      "lfs": {
+        "sha256": "f353978115a1072bd25c870c18359eaf3c58f6c2437f69c01c0e017506f204d0",
+        "size": 2123409784,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "editing-mini/backbone/quantized/model.safetensors.index.json",
+      "blobId": "06692c281e4b8e4aeb886a8f253b3e9ce0160b4e",
+      "size": 46738
+    },
+    {
+      "rfilename": "editing-mini/model_index.json",
+      "blobId": "891071a6a664425e567d800ee50b6b9c13883417",
+      "size": 535
+    },
+    {
+      "rfilename": "editing-pro/backbone/bf16/config.json",
+      "blobId": "5c851240afcad6c5c1f295bc578e1a12e6c88051",
+      "size": 324
+    },
+    {
+      "rfilename": "editing-pro/backbone/bf16/export_manifest.json",
+      "blobId": "48f54226dcff41fa64719a44b3269c744f302a7e",
+      "size": 2443
+    },
+    {
+      "rfilename": "editing-pro/backbone/bf16/model-00001-of-00056.safetensors",
+      "blobId": "fac9460dad9199fd6b7c93eebe39b79cdbbe5d13",
+      "size": 6195960920,
+      "lfs": {
+        "sha256": "7f5597aa01f3b69c27d4c36fc09baed6275455ac3d81b3c0996fd26d46b80a79",
+        "size": 6195960920,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "editing-pro/backbone/bf16/model-00002-of-00056.safetensors",
+      "blobId": "97019f873848385a5f0a8354d9756e6d9dd11ec5",
+      "size": 4866511000,
+      "lfs": {
+        "sha256": "5ebcdf0340240f55380bf6f9f66fd67df70d8d1ccb745eebb882bc5b28e2fcc6",
+        "size": 4866511000,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "editing-pro/backbone/bf16/model-00003-of-00056.safetensors",
+      "blobId": "acacbac0e188d9812dda9c7bc0047eee8dc331d9",
+      "size": 4026532008,
+      "lfs": {
+        "sha256": "77631aaea7a896e50bec135c46943c4dded86ca64d5f5097715a737124f8dd4c",
+        "size": 4026532008,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "editing-pro/backbone/bf16/model-00004-of-00056.safetensors",
+      "blobId": "de9df4fa71eb2b3d579a0190928a49aa3167fd05",
+      "size": 4866511000,
+      "lfs": {
+        "sha256": "13609eec6b479a37692b116b2c84f34ef1d6675672d0c3a9cfbaca100074af4a",
+        "size": 4866511000,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "editing-pro/backbone/bf16/model-00005-of-00056.safetensors",
+      "blobId": "6024f06f4e2a09ed2afac50b1ae9d991ba67074e",
+      "size": 4026532008,
+      "lfs": {
+        "sha256": "78ca988c35743742ed13ad9235817285a7e2a73a970492da08e2c30aca01a75e",
+        "size": 4026532008,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "editing-pro/backbone/bf16/model-00006-of-00056.safetensors",
+      "blobId": "1925ac29dd16afa359aca7e4d3b709e80ccc4a53",
+      "size": 4866511000,
+      "lfs": {
+        "sha256": "c9bb87df8dafbaa4611a3d0fd35791be94a764206bb79891a7cfaea3daa2293b",
+        "size": 4866511000,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "editing-pro/backbone/bf16/model-00007-of-00056.safetensors",
+      "blobId": "5ca044eff0aabf66feb6bb58ce3cba862b9addf2",
+      "size": 4026532008,
+      "lfs": {
+        "sha256": "c1564f37d50e644806473455a881691b5018c237b3f66639c60c1ab72616d276",
+        "size": 4026532008,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "editing-pro/backbone/bf16/model-00008-of-00056.safetensors",
+      "blobId": "4ee1e73a69ba730576e1f1eacefa808c08b95e89",
+      "size": 4866511000,
+      "lfs": {
+        "sha256": "8b472ca2c7ca5203519af80aa3133f5b30c5c3393a47e5ec4367eb38d4c080c2",
+        "size": 4866511000,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "editing-pro/backbone/bf16/model-00009-of-00056.safetensors",
+      "blobId": "d1c5b24df56a77a43b0ecc74c2ddcbb6aef94ef9",
+      "size": 4026532008,
+      "lfs": {
+        "sha256": "117a8de77844d1858a8afb5995380edbddda19f8d70b286a9eab12d9cc68ec65",
+        "size": 4026532008,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "editing-pro/backbone/bf16/model-00010-of-00056.safetensors",
+      "blobId": "2130f0104bc53505fac4d12a3a1c8ea14c9642ba",
+      "size": 4866511000,
+      "lfs": {
+        "sha256": "f6b74c0522054cfa41af175fe48abddb2b3425eca6cfd011ab8021c26dec4eb5",
+        "size": 4866511000,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "editing-pro/backbone/bf16/model-00011-of-00056.safetensors",
+      "blobId": "dc11e3e33e07171fb391f058923c2935c64451f9",
+      "size": 4026532008,
+      "lfs": {
+        "sha256": "270cb5d72ec7ac5c4597d0f2e89d4a233d42d3325618f7d823984bc8b7ec8523",
+        "size": 4026532008,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "editing-pro/backbone/bf16/model-00012-of-00056.safetensors",
+      "blobId": "4b53b4808a011e9d61dcbbbddb0b60c5efc2c1bd",
+      "size": 4866511000,
+      "lfs": {
+        "sha256": "242cdc3359e0d756601ac258b92633a3b69eba92f2e8cb009e072647669a6b2b",
+        "size": 4866511000,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "editing-pro/backbone/bf16/model-00013-of-00056.safetensors",
+      "blobId": "69f8b246e8a702167c71a672e6516ed844d58efc",
+      "size": 4026532008,
+      "lfs": {
+        "sha256": "0217d38716aced91bf7c11685b85d1aaf4390aeaa5c939e1a64ecd19a4e70fa9",
+        "size": 4026532008,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "editing-pro/backbone/bf16/model-00014-of-00056.safetensors",
+      "blobId": "faaf9292c9e0ea7ee83aaddf741a4f7407387d8a",
+      "size": 4866511000,
+      "lfs": {
+        "sha256": "4a70e09ac798b1d98de10e081073ab258292b6b3d11e45efc2e7b4b5f3f234cb",
+        "size": 4866511000,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "editing-pro/backbone/bf16/model-00015-of-00056.safetensors",
+      "blobId": "5e4f510f508284238aa2d19d1daa8dba779408d8",
+      "size": 4026532008,
+      "lfs": {
+        "sha256": "746734ec84a0b69645f25fec2af02a26a6af9bdbf38fad4c886e66ff0ac42ed9",
+        "size": 4026532008,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "editing-pro/backbone/bf16/model-00016-of-00056.safetensors",
+      "blobId": "93225013124fd4455b6ad49962741ba857ecd40c",
+      "size": 4866511000,
+      "lfs": {
+        "sha256": "097fee66c3e782879ae7ec8749be6d885ba6351fd71b2417d8acc73a4f659afd",
+        "size": 4866511000,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "editing-pro/backbone/bf16/model-00017-of-00056.safetensors",
+      "blobId": "ad56de84f6d2adfa148b6885470bb006c24b3bfd",
+      "size": 4026532008,
+      "lfs": {
+        "sha256": "1c053292cab296940bebe85e795bcc763fd730e7a1ded1da7b8afefb650ea068",
+        "size": 4026532008,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "editing-pro/backbone/bf16/model-00018-of-00056.safetensors",
+      "blobId": "b0e5a611b959c75b99a82c337c1e5e71ebed6844",
+      "size": 4866511000,
+      "lfs": {
+        "sha256": "30cb1db1b76c29bd70557cdef9563799124bf3261692672696e036969daccc19",
+        "size": 4866511000,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "editing-pro/backbone/bf16/model-00019-of-00056.safetensors",
+      "blobId": "3f16c3b9a66c1d608a19ca7a887a2e9659273082",
+      "size": 4026532008,
+      "lfs": {
+        "sha256": "f10348e5bbb165c6679e67896d536ec017abcc123fede3a04ef7885d435a0b47",
+        "size": 4026532008,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "editing-pro/backbone/bf16/model-00020-of-00056.safetensors",
+      "blobId": "18d1f25bdc474b6492e3d89785b97d9c1165e583",
+      "size": 4866511000,
+      "lfs": {
+        "sha256": "91f27ae63f148d27479c0f626cc848cf6a829750a911f4acdedcf5299697ab47",
+        "size": 4866511000,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "editing-pro/backbone/bf16/model-00021-of-00056.safetensors",
+      "blobId": "8b011e26bae09e36f6b8461e2b0a63cf4e4ae024",
+      "size": 4026532008,
+      "lfs": {
+        "sha256": "f2711920c01da502719d522d00ec3265e7435d7753a92a33386b6c2f2c304a0e",
+        "size": 4026532008,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "editing-pro/backbone/bf16/model-00022-of-00056.safetensors",
+      "blobId": "d295e744aa234ec4fe8ef0e18446a40569df3444",
+      "size": 4866510984,
+      "lfs": {
+        "sha256": "1b33584e359748675433b6f828a9e22bae0ead4e8f1321998a4a2d1449604fd4",
+        "size": 4866510984,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "editing-pro/backbone/bf16/model-00023-of-00056.safetensors",
+      "blobId": "b5a727f5afa0c9b995321c80597cc9f27adea2f3",
+      "size": 4026532000,
+      "lfs": {
+        "sha256": "edf02ab4cc5e90d358921bd4f8d291f55942e292144cfa5aa66c90f5be7b0f95",
+        "size": 4026532000,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "editing-pro/backbone/bf16/model-00024-of-00056.safetensors",
+      "blobId": "d4ed53dff59b6bad7815d0e9203fca963f0acccf",
+      "size": 4866511000,
+      "lfs": {
+        "sha256": "08715f42129acfa6acc5730f768a510241dc8625440cc71eaed51cc7edee0dd0",
+        "size": 4866511000,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "editing-pro/backbone/bf16/model-00025-of-00056.safetensors",
+      "blobId": "8f9e346afce145aa22ef8f4278d90b3dd21985e9",
+      "size": 4026532008,
+      "lfs": {
+        "sha256": "bb9f05b672867c00eb32fca18ac9906296a812fde9dba0eb42c4bc42eff3bd1c",
+        "size": 4026532008,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "editing-pro/backbone/bf16/model-00026-of-00056.safetensors",
+      "blobId": "860f46bfc17df5406254a75771b4850cb6a89099",
+      "size": 4866511000,
+      "lfs": {
+        "sha256": "e98e6a64d67e6380d51dbc4d3a1a66324458284611326361662ffed722c05ab7",
+        "size": 4866511000,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "editing-pro/backbone/bf16/model-00027-of-00056.safetensors",
+      "blobId": "a817f26ab3aa886e421d11e4c8ba09521084b57b",
+      "size": 4026532008,
+      "lfs": {
+        "sha256": "26258f40de4abaaeba4602c740b9809c2699d6cd840a60b3460d860d454b33a9",
+        "size": 4026532008,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "editing-pro/backbone/bf16/model-00028-of-00056.safetensors",
+      "blobId": "3c41819fb3eaf8c444a1eea6bc741dab817c2075",
+      "size": 4866511000,
+      "lfs": {
+        "sha256": "09c8225df55cd7944ed5c100a18178553e469b37b134c1becf38351a82732811",
+        "size": 4866511000,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "editing-pro/backbone/bf16/model-00029-of-00056.safetensors",
+      "blobId": "e458ffa41bdc2783302c66a594e009475168ceef",
+      "size": 4026532008,
+      "lfs": {
+        "sha256": "671328d5cff35a377d31612dbcf51cb006de28fe2379d8d25c0b7f716a46b881",
+        "size": 4026532008,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "editing-pro/backbone/bf16/model-00030-of-00056.safetensors",
+      "blobId": "3537a71c621b8c815a9ef7539ab8ff06ff2f8148",
+      "size": 4866511000,
+      "lfs": {
+        "sha256": "2f49a0adcce69205c48f8ee98ad99d718105215872a12d50f71400cb82963413",
+        "size": 4866511000,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "editing-pro/backbone/bf16/model-00031-of-00056.safetensors",
+      "blobId": "b1fa5bfaf6de3ed15651facd848b47bab8512210",
+      "size": 4026532008,
+      "lfs": {
+        "sha256": "57dd408e9020e3cc8d85b7a600679bd81f51da941a43d6414b0d81d6831bcdcc",
+        "size": 4026532008,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "editing-pro/backbone/bf16/model-00032-of-00056.safetensors",
+      "blobId": "a354d9a536c3377177efef92da80220a584a9eea",
+      "size": 4866511000,
+      "lfs": {
+        "sha256": "74aea472867c4a6df1f9626e3aa61d548f5077c488085b26aa8d5f0a2e335090",
+        "size": 4866511000,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "editing-pro/backbone/bf16/model-00033-of-00056.safetensors",
+      "blobId": "c37dafe036bd345d12e6456cc3e0f59fad04e0b3",
+      "size": 4026532008,
+      "lfs": {
+        "sha256": "8048201c3845bfd0e707b57a2d683f7bd2e4627f2b5a33efb75f9cff54c994ef",
+        "size": 4026532008,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "editing-pro/backbone/bf16/model-00034-of-00056.safetensors",
+      "blobId": "e23f0cc2ee6fca0cacf01b4bc6b6ec83c370804c",
+      "size": 4866511000,
+      "lfs": {
+        "sha256": "5f8786add57dd0288c7dd2f9ffac48f22a9d7ca3784536887df5d299feed2e7c",
+        "size": 4866511000,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "editing-pro/backbone/bf16/model-00035-of-00056.safetensors",
+      "blobId": "01c063e270fc7aa71b5cbf3e1b6dc8cc8191d33b",
+      "size": 4026532008,
+      "lfs": {
+        "sha256": "1a68c3fb3f757608c5b14c40bac3a2445bcb90ae1d0815bf34219825cadf28b8",
+        "size": 4026532008,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "editing-pro/backbone/bf16/model-00036-of-00056.safetensors",
+      "blobId": "cd0cb73036203a09d66e1aec4fce422ff628ca51",
+      "size": 4866511000,
+      "lfs": {
+        "sha256": "54447c7de9df27be324b0a5b3d6fb4d5cb6d40d3824d1cb51793a1d0c52cb143",
+        "size": 4866511000,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "editing-pro/backbone/bf16/model-00037-of-00056.safetensors",
+      "blobId": "19c44813b53ca80d81e8697941c216b9abae3757",
+      "size": 4026532008,
+      "lfs": {
+        "sha256": "af03225321194f255ae944e20c930bf4c348ee67c7f19f4c8a117392fa09e14d",
+        "size": 4026532008,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "editing-pro/backbone/bf16/model-00038-of-00056.safetensors",
+      "blobId": "82d25cbeeecbff9002033a1fc8b9d529e046ce55",
+      "size": 4866511000,
+      "lfs": {
+        "sha256": "a25e351bae4cb112f4b5279a1ab40ac807948a812bdbd42cae34ee51be4732d8",
+        "size": 4866511000,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "editing-pro/backbone/bf16/model-00039-of-00056.safetensors",
+      "blobId": "f90d5c501a243745dc3855c645c9b1240362cfed",
+      "size": 4026532008,
+      "lfs": {
+        "sha256": "1a6edb582be3bebe1d225cc4a09e56b50d184862a250eca2807f20d87f431acc",
+        "size": 4026532008,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "editing-pro/backbone/bf16/model-00040-of-00056.safetensors",
+      "blobId": "0c308422345ae9ff908c9d827736919916be806a",
+      "size": 4565569328,
+      "lfs": {
+        "sha256": "979368456b92ba687cc6cda48a78d789e6f53d88abc22e4e90ba2e77134c9178",
+        "size": 4565569328,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "editing-pro/backbone/bf16/model-00041-of-00056.safetensors",
+      "blobId": "342c40fb34008d77662ebec5ae4fdd95d533cb8c",
+      "size": 4026532008,
+      "lfs": {
+        "sha256": "f75943cbd040e7686cc98e28fd8ced3204b13189e82d64ef5ce64359fe009ae7",
+        "size": 4026532008,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "editing-pro/backbone/bf16/model-00042-of-00056.safetensors",
+      "blobId": "24f9de06dd59554c3b61973c9d91c2dee9515259",
+      "size": 4866510984,
+      "lfs": {
+        "sha256": "37c53218d378c049ea1ec2b7e8d9baae168770c41a7387259584fd8fb076c10b",
+        "size": 4866510984,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "editing-pro/backbone/bf16/model-00043-of-00056.safetensors",
+      "blobId": "e026ddc1bcc71822da4e89c91491f31a529e7c61",
+      "size": 4026532000,
+      "lfs": {
+        "sha256": "824a01efbbeeffcba64a533defce51d65fe3ac983b5e528b93005069226f2f78",
+        "size": 4026532000,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "editing-pro/backbone/bf16/model-00044-of-00056.safetensors",
+      "blobId": "4692d2b2e71181866011f0ecb6a983ab65bb3bc2",
+      "size": 4866510984,
+      "lfs": {
+        "sha256": "e037d83bbc2000c46bb26c2234dbcd8c9401562e9e083c4f81cfcece52606d7e",
+        "size": 4866510984,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "editing-pro/backbone/bf16/model-00045-of-00056.safetensors",
+      "blobId": "cf987a23f531de91598deb8739814a53ba16dcc2",
+      "size": 4026532000,
+      "lfs": {
+        "sha256": "8a5b4af4e83bc3aa9a7f947d4e7f6ab6bb7c943ad3add8801d741c2919327f92",
+        "size": 4026532000,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "editing-pro/backbone/bf16/model-00046-of-00056.safetensors",
+      "blobId": "86b10113bcb74b4aa1fc812d327a1dc58cee8641",
+      "size": 4866510984,
+      "lfs": {
+        "sha256": "816af223f383383dca6c7195894315e14e8d2dee5d9faf4981d7cab817cb8b4c",
+        "size": 4866510984,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "editing-pro/backbone/bf16/model-00047-of-00056.safetensors",
+      "blobId": "bc3c61cca7a477f69751e7c58346f4882bd81127",
+      "size": 4026532000,
+      "lfs": {
+        "sha256": "31fe02524b0c3eacbb656b9feb7bdff154ddb23c30cbc305946a7b278ded4a36",
+        "size": 4026532000,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "editing-pro/backbone/bf16/model-00048-of-00056.safetensors",
+      "blobId": "9cc6cc82349685a5aa8595c7780b099bf9798c54",
+      "size": 4866510984,
+      "lfs": {
+        "sha256": "d30e458106e59e52b3f71033e1751b7a5b540b6bc51d12ebff480a85b59c0222",
+        "size": 4866510984,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "editing-pro/backbone/bf16/model-00049-of-00056.safetensors",
+      "blobId": "93718d7b211665c7efb8dcbfeb27151d553a5191",
+      "size": 4026532000,
+      "lfs": {
+        "sha256": "46a98762f9a8854501771cd9458b6b7dfe1c5b2f4e4cda64f2f80b801e9e6e88",
+        "size": 4026532000,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "editing-pro/backbone/bf16/model-00050-of-00056.safetensors",
+      "blobId": "0c3aa7092d3415e3ade6441a184dd907084fbaa7",
+      "size": 4866510984,
+      "lfs": {
+        "sha256": "274e26155f21aad698b2b574389edaeeedc8cf6ab42839cc82f11d7c9b294550",
+        "size": 4866510984,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "editing-pro/backbone/bf16/model-00051-of-00056.safetensors",
+      "blobId": "30bce5dddff8aed16ef7678d1c3d0ff5d586d547",
+      "size": 4026532000,
+      "lfs": {
+        "sha256": "41e1f9623d06432ba7bd8031f53c5b74fcd5b607b8711d74155f94e6f588152a",
+        "size": 4026532000,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "editing-pro/backbone/bf16/model-00052-of-00056.safetensors",
+      "blobId": "9ef9265b90acf2fc211e923d950d240a5899c48d",
+      "size": 4866510984,
+      "lfs": {
+        "sha256": "c54105fa41a2105ff3d798df2e4064a80b103a8e334076ad46ca50b3f65e4bda",
+        "size": 4866510984,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "editing-pro/backbone/bf16/model-00053-of-00056.safetensors",
+      "blobId": "6673694263596e60088ee00319d1dca8bfd7b892",
+      "size": 4026532000,
+      "lfs": {
+        "sha256": "f7d91cf7f84cc0fcd8ff9f1ca28074eeb2dfffe8a3d776305b140037f009a8b7",
+        "size": 4026532000,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "editing-pro/backbone/bf16/model-00054-of-00056.safetensors",
+      "blobId": "52d2b0e9f64c75ea65657c734beb0b3618ed607d",
+      "size": 4866510984,
+      "lfs": {
+        "sha256": "a92acd6cb9dfcb4c3dcfb5360ad0b706fecfa5a02276b804edc0f32052b9473d",
+        "size": 4866510984,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "editing-pro/backbone/bf16/model-00055-of-00056.safetensors",
+      "blobId": "1efb5dc529a55b042b71ea6db1876150ef7c3c8a",
+      "size": 4026532000,
+      "lfs": {
+        "sha256": "8db45a8ce2a85910baf7e4461049661a44fcdf5b343e43c66c0006e786c1aff4",
+        "size": 4026532000,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "editing-pro/backbone/bf16/model-00056-of-00056.safetensors",
+      "blobId": "e3f792c02bcb173ab517a3e1d9b9af933d69c974",
+      "size": 4062184944,
+      "lfs": {
+        "sha256": "f695136d707b804fc7a373395c9069fdcebc06f1f002f3d4f3179e245a10db38",
+        "size": 4062184944,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "editing-pro/backbone/bf16/model.safetensors.index.json",
+      "blobId": "59f61341ce24d720cda90169dc540005bf328c3a",
+      "size": 48450
+    },
+    {
+      "rfilename": "editing-pro/backbone/quantized/calibration_verification.json",
+      "blobId": "b9d78aee5b779ab01a395e8c937267b267286cf9",
+      "size": 2557
+    },
+    {
+      "rfilename": "editing-pro/backbone/quantized/config.json",
+      "blobId": "7791b6f15ebcc047e6d4dadba688a820289bf104",
+      "size": 324
+    },
+    {
+      "rfilename": "editing-pro/backbone/quantized/export_manifest.json",
+      "blobId": "298b0f58dd997b8d45ea1184ae3a5e72b18c2e27",
+      "size": 14294
+    },
+    {
+      "rfilename": "editing-pro/backbone/quantized/model-00001-of-00012.safetensors",
+      "blobId": "464ab16abebc8f1726cc53e4888bd3e76fb52400",
+      "size": 7978461192,
+      "lfs": {
+        "sha256": "43cd64f651105b087bfd26e23245d68a7100ea250ef1bcd492c5683c19766416",
+        "size": 7978461192,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "editing-pro/backbone/quantized/model-00002-of-00012.safetensors",
+      "blobId": "ed97549fa3d6f705ed5b929172a7c45efb79dfc0",
+      "size": 7616205872,
+      "lfs": {
+        "sha256": "98a71fdebc85219cd9615b8124508c338a48ea53fa21a2ac58e88c17485e07e6",
+        "size": 7616205872,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "editing-pro/backbone/quantized/model-00003-of-00012.safetensors",
+      "blobId": "3dfb7495b5f346af16b6bf87082138d0323ee173",
+      "size": 7007550072,
+      "lfs": {
+        "sha256": "58bcf414ee723489dda53cab94b94e937bfec6fe60f38ce4252c8a4d77402408",
+        "size": 7007550072,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "editing-pro/backbone/quantized/model-00004-of-00012.safetensors",
+      "blobId": "bdae68fdfc2ff51f8026e957631f20d0294697ba",
+      "size": 7475696312,
+      "lfs": {
+        "sha256": "8ff074e62e70ec6b8fa76b28ecc35e2280c8b1acf34bbf10956bfa195fb4da43",
+        "size": 7475696312,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "editing-pro/backbone/quantized/model-00005-of-00012.safetensors",
+      "blobId": "62b8bbacd5e2ea1845b33019efadb4b959253e3d",
+      "size": 7007550032,
+      "lfs": {
+        "sha256": "1335261d024787bc9c28310d32e37bdcd4768eb6c624daeb46fd38c1c92a6652",
+        "size": 7007550032,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "editing-pro/backbone/quantized/model-00006-of-00012.safetensors",
+      "blobId": "cce92b57e3092f0991731cf69f82577db3448e89",
+      "size": 7475696312,
+      "lfs": {
+        "sha256": "95ae89036297e8af8ce819ebb1a2c284ba7f23a83044bd30e59ed2a679e10384",
+        "size": 7475696312,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "editing-pro/backbone/quantized/model-00007-of-00012.safetensors",
+      "blobId": "b1fe798bdb8e0101d97306f925ff7aa614cd94b5",
+      "size": 7007550072,
+      "lfs": {
+        "sha256": "dd38f6c4e95034b2736f3fb13641581d1a13bd7231e19db9e192267677aebdb3",
+        "size": 7007550072,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "editing-pro/backbone/quantized/model-00008-of-00012.safetensors",
+      "blobId": "2bb419691f669898c01c34be7d34009240a413a2",
+      "size": 7390514488,
+      "lfs": {
+        "sha256": "c8bd02a8edecf978ebf1ca116a1df44bbea646df7bb4038d3e4c180a50f1bfe0",
+        "size": 7390514488,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "editing-pro/backbone/quantized/model-00009-of-00012.safetensors",
+      "blobId": "a44ca3073a88d41773e56c1350e9e0442772232f",
+      "size": 7007549992,
+      "lfs": {
+        "sha256": "a9aba8963f3f88acdf3e3047090204f3cd7fc55632423fbe7e0e4836c6a946b7",
+        "size": 7007549992,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "editing-pro/backbone/quantized/model-00010-of-00012.safetensors",
+      "blobId": "0aa078b55df0ff92294382340ae98dadec3472ae",
+      "size": 7475696184,
+      "lfs": {
+        "sha256": "e393e1d2a6d81bc174b112157ecb6cfb71c7f40f8222cec23d72b62b6fb3efd6",
+        "size": 7475696184,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "editing-pro/backbone/quantized/model-00011-of-00012.safetensors",
+      "blobId": "fa470435b57afed3f00916cd5b7d496c1a25ff27",
+      "size": 7007549984,
+      "lfs": {
+        "sha256": "7617c59355455cf2ad586ba75ea30efcb853f6dc6a07f6c6fe71be23008776c5",
+        "size": 7007549984,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "editing-pro/backbone/quantized/model-00012-of-00012.safetensors",
+      "blobId": "319884c7bb0c0de6a611f0c31dc3fb21e9e5a6e2",
+      "size": 1262487400,
+      "lfs": {
+        "sha256": "afcc95cad5d5dcfd77807f006d7b20b2a5aa0f9a4bfa11beae592a2ecfaabbe0",
+        "size": 1262487400,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "editing-pro/backbone/quantized/model.safetensors.index.json",
+      "blobId": "7fb329af213bf7bc5325a52611cbdeae9fe6bde9",
+      "size": 111102
+    },
+    {
+      "rfilename": "editing-pro/model_index.json",
+      "blobId": "7876570e6379384ed8a60af7b73e763e5873e5a2",
+      "size": 532
+    },
+    {
+      "rfilename": "lightvae/LICENSE.Wan-Apache-2.0",
+      "blobId": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "size": 11357
+    },
+    {
+      "rfilename": "lightvae/NOTICE",
+      "blobId": "47e9a64d068b4f9293598cba14681af55e0956a6",
+      "size": 579
+    },
+    {
+      "rfilename": "lightvae/README.md",
+      "blobId": "fdcf144325750de3e4e62603477f62213411eda2",
+      "size": 1056
+    },
+    {
+      "rfilename": "lightvae/config.json",
+      "blobId": "31123c0f26425547f7b0672812b1b7fca5cbf94b",
+      "size": 174
+    },
+    {
+      "rfilename": "lightvae/decoder.safetensors",
+      "blobId": "bd7eaa4f829952f09608fc833cef374ec95947b6",
+      "size": 279772064,
+      "lfs": {
+        "sha256": "83108f552805ea308633aab5c11d3c8a675452f35e3da1d6e410405ed04a88ec",
+        "size": 279772064,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "media/discord-invite.png",
+      "blobId": "a1853e21b2cb45d0d6c6acf0fbc5a15c26f3fb4c",
+      "size": 6718
+    },
+    {
+      "rfilename": "media/reddit-community.png",
+      "blobId": "40381a93069b53bab1a9d8fc984fe41e99ee65d2",
+      "size": 6654
+    },
+    {
+      "rfilename": "media/vidu-s3-orca.png",
+      "blobId": "8bcb9599edee4ad0ade082b4871c3a2c990d7cfc",
+      "size": 1424085,
+      "lfs": {
+        "sha256": "287628692c39c50523b5f9fd182c1ea2fc3b8f108fefd8e851669ac8d4320690",
+        "size": 1424085,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "media/vidu-s3-overview.png",
+      "blobId": "85049b4a2adb5bd2467726ceabc0f3f0c547dd87",
+      "size": 1122517,
+      "lfs": {
+        "sha256": "e6f8222fedb1ac121fa59a01fde992b6decb218180711a10aebbfb7045487d93",
+        "size": 1122517,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "media/wechat-group.jpg",
+      "blobId": "24bcf74040764c9a41639753e7fcdf70c9a6d73f",
+      "size": 183267,
+      "lfs": {
+        "sha256": "2c0316c1ac3ec23b64cf622943a83ae9456e536d94c641c1df3b4e60327302a6",
+        "size": 183267,
+        "pointerSize": 131
+      }
+    },
+    {
+      "rfilename": "model_index.json",
+      "blobId": "38bb20d8664f8a17b1094bcf1d06a518c7a00194",
+      "size": 1106
+    },
+    {
+      "rfilename": "refiner/avatar/bf16/README.md",
+      "blobId": "ec6233ad57d004dae2a7d7f4a0bc5ed52b08c692",
+      "size": 93
+    },
+    {
+      "rfilename": "refiner/avatar/quantized/config.json",
+      "blobId": "e92f929d3ce560c328b8ab9d4b6df62e2045918e",
+      "size": 295
+    },
+    {
+      "rfilename": "refiner/avatar/quantized/export_manifest.json",
+      "blobId": "96be6c3ae33eba2de64f764b65f0b0df327d3d73",
+      "size": 342
+    },
+    {
+      "rfilename": "refiner/avatar/quantized/model-00001-of-00003.safetensors",
+      "blobId": "ea98b1f9fa770a50a573c22152dec9eb8a6e01ea",
+      "size": 7916259776,
+      "lfs": {
+        "sha256": "4844bbb255bd0addc2a14eecefad0b315e23cefdcc1e0302864e509897e4d51e",
+        "size": 7916259776,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "refiner/avatar/quantized/model-00002-of-00003.safetensors",
+      "blobId": "84260b4f07aae284dbb57ae6a9845b36e6770933",
+      "size": 7867937488,
+      "lfs": {
+        "sha256": "becfc7eae456aae126025ce3fd0fd5560f2bcd4e528720e8b14b587402ba86ad",
+        "size": 7867937488,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "refiner/avatar/quantized/model-00003-of-00003.safetensors",
+      "blobId": "9a252fb0d6293729505a5e18de351d85c9e39ce1",
+      "size": 963121496,
+      "lfs": {
+        "sha256": "eab20de310dc62c59014706835d5bb66c8fc51953aa8f735f3730290fc6e7115",
+        "size": 963121496,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "refiner/avatar/quantized/model.safetensors.index.json",
+      "blobId": "bb5fd74a8503e70a35285ac9b4432d69b2a53e96",
+      "size": 57516
+    },
+    {
+      "rfilename": "refiner/editing/bf16/README.md",
+      "blobId": "c9ad6886535a8209b428d94e59e468c788a18b8d",
+      "size": 94
+    },
+    {
+      "rfilename": "refiner/editing/quantized/config.json",
+      "blobId": "abf24b676c76276032103f21f18fe8b0fab52dd2",
+      "size": 226
+    },
+    {
+      "rfilename": "refiner/editing/quantized/export_manifest.json",
+      "blobId": "9c8c8ebc7b76e064c064214d09a2107d5283a0b1",
+      "size": 302
+    },
+    {
+      "rfilename": "refiner/editing/quantized/model-00001-of-00002.safetensors",
+      "blobId": "0f0632aa93d0d5ee208e1693c69cfb235f4a4735",
+      "size": 7987023144,
+      "lfs": {
+        "sha256": "12b1087f54d2f2dc07d53b313868215600664324b3c1430ce33fcd1a66c09a83",
+        "size": 7987023144,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "refiner/editing/quantized/model-00002-of-00002.safetensors",
+      "blobId": "b55edc1f42749b2113e92f82b091fc88177b7370",
+      "size": 484084056,
+      "lfs": {
+        "sha256": "2c59fc1c06f0f62aba9bb6387cbb42c2b8fa22c7e8bd4817e921d2764da265e0",
+        "size": 484084056,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "refiner/editing/quantized/model.safetensors.index.json",
+      "blobId": "e66d8ea0c902a541abea88d110bd471d9f763e72",
+      "size": 32017
+    }
+  ],
+  "spaces": [
+    "hugging-apps/vidu-s3-avatar",
+    "townbox/vidu-s3-mini",
+    "VIDraft/AI-Model-Market"
+  ],
+  "createdAt": "2026-12-02T06:08:10.000Z",
+  "usedStorage": 820612287045
+}

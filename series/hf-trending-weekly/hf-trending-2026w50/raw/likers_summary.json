@@ -1,0 +1,32 @@
+{
+  "ideogram": {
+    "repo": "ideogram-ai/Ideogram-4.6-dev",
+    "count": 856,
+    "recent_since_2026_09": 232,
+    "recent_pct": 27.1
+  },
+  "cohere": {
+    "repo": "CohereLabs/cohere-transcribe-2.0",
+    "count": 884,
+    "recent_since_2026_09": 324,
+    "recent_pct": 36.7
+  },
+  "nanbeige": {
+    "repo": "Nanbeige/Nanbeige4.3-3B",
+    "count": 1167,
+    "recent_since_2026_09": 637,
+    "recent_pct": 54.6
+  },
+  "vidu": {
+    "repo": "GensPI/Vidu-S3",
+    "count": 601,
+    "recent_since_2026_09": 279,
+    "recent_pct": 46.4
+  },
+  "acemusic": {
+    "repo": "ACE-Music/ACE-Music-V1-Flash",
+    "count": 280,
+    "recent_since_2026_09": 50,
+    "recent_pct": 17.9
+  }
+}

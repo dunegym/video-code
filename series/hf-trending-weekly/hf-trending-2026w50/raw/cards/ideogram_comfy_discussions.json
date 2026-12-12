@@ -1,0 +1,329 @@
+{
+  "discussions": [
+    {
+      "num": 9,
+      "author": {
+        "_id": "69275c60e1a818c9ad5a28a0",
+        "avatarUrl": "/avatars/84c819e4bd16c963f9ec0e3bfa77a46a.svg",
+        "fullname": "o",
+        "name": "lolsniper",
+        "type": "user",
+        "isPro": false,
+        "isHf": false,
+        "isHfAdmin": false,
+        "isMod": false,
+        "isUserFollowing": false
+      },
+      "repo": {
+        "name": "ideogram-ai/Ideogram-4.6-dev-Comfy",
+        "type": "model"
+      },
+      "title": "Precise edit or an equivalent",
+      "status": "open",
+      "createdAt": "2026-12-10T19:05:10.000Z",
+      "isPullRequest": false,
+      "numComments": 1,
+      "topReactions": [],
+      "numReactionUsers": 0,
+      "pinned": false,
+      "repoOwner": {
+        "name": "ideogram-ai",
+        "isParticipating": false,
+        "type": "org",
+        "isDiscussionAuthor": false
+      }
+    },
+    {
+      "num": 8,
+      "author": {
+        "_id": "6330687dbc39fc78a4c541d5",
+        "avatarUrl": "https://cdn-avatars.huggingface.co/v1/production/uploads/6330687dbc39fc78a4c541d5/dgHk8oWPOaYlvcQPdIJfW.jpeg",
+        "fullname": "Nota Fraud",
+        "name": "notafraud",
+        "type": "user",
+        "isPro": false,
+        "isHf": false,
+        "isHfAdmin": false,
+        "isMod": false,
+        "followerCount": 3,
+        "isUserFollowing": false
+      },
+      "repo": {
+        "name": "ideogram-ai/Ideogram-4.6-dev-Comfy",
+        "type": "model"
+      },
+      "title": "Large size for poor quality?",
+      "status": "open",
+      "createdAt": "2026-12-10T08:32:24.000Z",
+      "isPullRequest": false,
+      "numComments": 7,
+      "topReactions": [
+        {
+          "count": 1,
+          "reaction": "🔥"
+        },
+        {
+          "count": 2,
+          "reaction": "😔"
+        }
+      ],
+      "numReactionUsers": 3,
+      "pinned": false,
+      "repoOwner": {
+        "name": "ideogram-ai",
+        "isParticipating": true,
+        "type": "org",
+        "isDiscussionAuthor": false
+      }
+    },
+    {
+      "num": 7,
+      "author": {
+        "_id": "66ae973bc7b16df48d982d39",
+        "avatarUrl": "/avatars/a9c9d95254b2ef42ed808bb78e6cc234.svg",
+        "fullname": "po vaj",
+        "name": "poppya1",
+        "type": "user",
+        "isPro": false,
+        "isHf": false,
+        "isHfAdmin": false,
+        "isMod": false,
+        "isUserFollowing": false
+      },
+      "repo": {
+        "name": "ideogram-ai/Ideogram-4.6-dev-Comfy",
+        "type": "model"
+      },
+      "title": "User issue? how are people getting high quality images out of this?",
+      "status": "open",
+      "createdAt": "2026-12-10T06:30:45.000Z",
+      "isPullRequest": false,
+      "numComments": 2,
+      "topReactions": [],
+      "numReactionUsers": 0,
+      "pinned": false,
+      "repoOwner": {
+        "name": "ideogram-ai",
+        "isParticipating": false,
+        "type": "org",
+        "isDiscussionAuthor": false
+      }
+    },
+    {
+      "num": 6,
+      "author": {
+        "_id": "6416010c107962562e9a8f73",
+        "avatarUrl": "https://cdn-avatars.huggingface.co/v1/production/uploads/no-auth/mQ05RmZZlzd58mZWP21ku.png",
+        "fullname": "Wesker Albert",
+        "name": "Job0115",
+        "type": "user",
+        "isPro": false,
+        "isHf": false,
+        "isHfAdmin": false,
+        "isMod": false,
+        "followerCount": 3,
+        "isUserFollowing": false
+      },
+      "repo": {
+        "name": "ideogram-ai/Ideogram-4.6-dev-Comfy",
+        "type": "model"
+      },
+      "title": "i get this error!!",
+      "status": "open",
+      "createdAt": "2026-12-09T19:48:49.000Z",
+      "isPullRequest": false,
+      "numComments": 6,
+      "topReactions": [],
+      "numReactionUsers": 0,
+      "pinned": false,
+      "repoOwner": {
+        "name": "ideogram-ai",
+        "isParticipating": true,
+        "type": "org",
+        "isDiscussionAuthor": false
+      }
+    },
+    {
+      "num": 5,
+      "author": {
+        "_id": "67e35ed98ac89c4c54917500",
+        "avatarUrl": "https://cdn-avatars.huggingface.co/v1/production/uploads/67e35ed98ac89c4c54917500/IkvzlMZnY5P6ZsFMvhE1j.png",
+        "fullname": "Daxiong (Lin)",
+        "name": "ComfyUI-Wiki",
+        "type": "user",
+        "isPro": false,
+        "isHf": false,
+        "isHfAdmin": false,
+        "isMod": false,
+        "followerCount": 115,
+        "isUserFollowing": false
+      },
+      "repo": {
+        "name": "ideogram-ai/Ideogram-4.6-dev-Comfy",
+        "type": "model"
+      },
+      "title": "Add ComfyUI workflow template links",
+      "status": "merged",
+      "createdAt": "2026-12-09T18:10:06.000Z",
+      "isPullRequest": true,
+      "numComments": 1,
+      "topReactions": [],
+      "numReactionUsers": 0,
+      "pinned": false,
+      "repoOwner": {
+        "name": "ideogram-ai",
+        "isParticipating": true,
+        "type": "org",
+        "isDiscussionAuthor": true
+      }
+    },
+    {
+      "num": 4,
+      "author": {
+        "_id": "67e35ed98ac89c4c54917500",
+        "avatarUrl": "https://cdn-avatars.huggingface.co/v1/production/uploads/67e35ed98ac89c4c54917500/IkvzlMZnY5P6ZsFMvhE1j.png",
+        "fullname": "Daxiong (Lin)",
+        "name": "ComfyUI-Wiki",
+        "type": "user",
+        "isPro": false,
+        "isHf": false,
+        "isHfAdmin": false,
+        "isMod": false,
+        "followerCount": 115,
+        "isUserFollowing": false
+      },
+      "repo": {
+        "name": "ideogram-ai/Ideogram-4.6-dev-Comfy",
+        "type": "model"
+      },
+      "title": "Add ComfyUI workflow templates for Ideogram 4.6",
+      "status": "closed",
+      "createdAt": "2026-12-09T18:07:34.000Z",
+      "isPullRequest": true,
+      "numComments": 2,
+      "topReactions": [],
+      "numReactionUsers": 0,
+      "pinned": false,
+      "repoOwner": {
+        "name": "ideogram-ai",
+        "isParticipating": true,
+        "type": "org",
+        "isDiscussionAuthor": true
+      }
+    },
+    {
+      "num": 3,
+      "author": {
+        "_id": "66bd67dbdc1c1a0600914037",
+        "avatarUrl": "/avatars/274de4e8650f8c3a6282e228d5405167.svg",
+        "fullname": "Tim Hunter",
+        "name": "ionstorm66",
+        "type": "user",
+        "isPro": false,
+        "isHf": false,
+        "isHfAdmin": false,
+        "isMod": false,
+        "isUserFollowing": false
+      },
+      "repo": {
+        "name": "ideogram-ai/Ideogram-4.6-dev-Comfy",
+        "type": "model"
+      },
+      "title": "No example workflow?",
+      "status": "open",
+      "createdAt": "2026-12-09T17:40:01.000Z",
+      "isPullRequest": false,
+      "numComments": 4,
+      "topReactions": [
+        {
+          "count": 3,
+          "reaction": "❤️"
+        }
+      ],
+      "numReactionUsers": 3,
+      "pinned": false,
+      "repoOwner": {
+        "name": "ideogram-ai",
+        "isParticipating": true,
+        "type": "org",
+        "isDiscussionAuthor": false
+      }
+    },
+    {
+      "num": 2,
+      "author": {
+        "_id": "6788d6af0107f1ec81722d15",
+        "avatarUrl": "/avatars/6495feaf14a7cedf495614e5ee9f1bf7.svg",
+        "fullname": "Носок Судьбы",
+        "name": "nosok12313",
+        "type": "user",
+        "isPro": false,
+        "isHf": false,
+        "isHfAdmin": false,
+        "isMod": false,
+        "followerCount": 3,
+        "isUserFollowing": false
+      },
+      "repo": {
+        "name": "ideogram-ai/Ideogram-4.6-dev-Comfy",
+        "type": "model"
+      },
+      "title": "bf16 model from ideogram? am i dreaming?",
+      "status": "open",
+      "createdAt": "2026-12-09T17:37:56.000Z",
+      "isPullRequest": false,
+      "numComments": 1,
+      "topReactions": [
+        {
+          "count": 2,
+          "reaction": "➕"
+        }
+      ],
+      "numReactionUsers": 2,
+      "pinned": false,
+      "repoOwner": {
+        "name": "ideogram-ai",
+        "isParticipating": false,
+        "type": "org",
+        "isDiscussionAuthor": false
+      }
+    },
+    {
+      "num": 1,
+      "author": {
+        "_id": "6543bd3f11c7629f1fdafb6b",
+        "avatarUrl": "/avatars/e0e1ec09066cc50878c446e625bff4aa.svg",
+        "fullname": "Jin Li",
+        "name": "JinLiIdeogramAI",
+        "type": "user",
+        "isPro": false,
+        "isHf": false,
+        "isHfAdmin": false,
+        "isMod": false,
+        "followerCount": 5,
+        "isUserFollowing": false
+      },
+      "repo": {
+        "name": "ideogram-ai/Ideogram-4.6-dev-Comfy",
+        "type": "model"
+      },
+      "title": "Fix license notice link; add sales contact to README",
+      "status": "merged",
+      "createdAt": "2026-12-08T19:50:36.000Z",
+      "isPullRequest": true,
+      "numComments": 2,
+      "topReactions": [],
+      "numReactionUsers": 0,
+      "pinned": false,
+      "repoOwner": {
+        "name": "ideogram-ai",
+        "isParticipating": true,
+        "type": "org",
+        "isDiscussionAuthor": true
+      }
+    }
+  ],
+  "count": 9,
+  "start": 0,
+  "numClosedDiscussions": 3
+}

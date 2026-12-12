@@ -1,0 +1,25 @@
+{
+  "brand": "Hugging Face",
+  "title_suffix": "本周热榜",
+  "top": "Top 5",
+  "date": "2026 · 第 50 周 · 12月12日",
+  "sub1": "Ideogram 4.6开源 · Cohere 2B语音 · Nanbeige 3B循环 · Vidu S3实时视频 · ACE流式音乐",
+  "sub2": "跳过 Qwen4 等已讲熟面孔，拆解五大模态全新上榜模型架构与评测",
+  "metric": "likes",
+  "metric_label": "点赞",
+  "metric_prefix": "",
+  "descs": {
+    "ideogram": "9.3B 单流 DiT · 12 步无 CFG 编辑",
+    "cohere": "2B 14 语 ASR · 10ms 词级对齐",
+    "nanbeige": "3B 循环 Transformer · 512K 智能体",
+    "vidu": "实时 1080p 数字人与视频编辑",
+    "acemusic": "循环 LM + DiT · 48kHz 流式整曲"
+  },
+  "avatars": {
+    "ideogram": "assets/proc/av_ideogram.png",
+    "cohere": "assets/proc/av_cohere.png",
+    "nanbeige": "assets/proc/av_nanbeige.png",
+    "vidu": "assets/proc/av_vidu.png",
+    "acemusic": "assets/proc/av_acemusic.png"
+  }
+}

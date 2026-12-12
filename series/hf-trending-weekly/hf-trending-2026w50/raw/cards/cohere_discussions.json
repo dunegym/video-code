@@ -1,0 +1,399 @@
+{
+  "discussions": [
+    {
+      "num": 11,
+      "author": {
+        "_id": "69c55b0aad9d4c803e0f0e9e",
+        "avatarUrl": "https://cdn-avatars.huggingface.co/v1/production/uploads/noauth/hwRsFbaJjAI1V37nH-X5m.jpeg",
+        "fullname": "Timothy Ang",
+        "name": "TimothySengChaiAng",
+        "type": "user",
+        "isPro": false,
+        "isHf": false,
+        "isHfAdmin": false,
+        "isMod": false,
+        "followerCount": 2,
+        "isUserFollowing": false
+      },
+      "repo": {
+        "name": "CohereLabs/cohere-transcribe-2.0",
+        "type": "model"
+      },
+      "title": "Update README.md",
+      "status": "merged",
+      "createdAt": "2026-12-11T10:56:11.000Z",
+      "isPullRequest": true,
+      "numComments": 1,
+      "topReactions": [],
+      "numReactionUsers": 0,
+      "pinned": false,
+      "repoOwner": {
+        "name": "CohereLabs",
+        "isParticipating": true,
+        "type": "org",
+        "isDiscussionAuthor": true
+      }
+    },
+    {
+      "num": 10,
+      "author": {
+        "_id": "6ac724da9ce6eb4e7ddb3cfc",
+        "avatarUrl": "https://cdn-avatars.huggingface.co/v1/production/uploads/noauth/0Es9AQng2D1dr0jKjNQwC.png",
+        "fullname": "FastGPU",
+        "name": "fastgpu",
+        "type": "user",
+        "isPro": false,
+        "isHf": false,
+        "isHfAdmin": false,
+        "isMod": false,
+        "followerCount": 7,
+        "isUserFollowing": false
+      },
+      "repo": {
+        "name": "CohereLabs/cohere-transcribe-2.0",
+        "type": "model"
+      },
+      "title": "VRAM requirements and live cloud GPU options for Cohere Transcribe 2.0 (2.15B BF16)",
+      "status": "open",
+      "createdAt": "2026-12-09T10:55:51.000Z",
+      "isPullRequest": false,
+      "numComments": 1,
+      "topReactions": [],
+      "numReactionUsers": 0,
+      "pinned": false,
+      "repoOwner": {
+        "name": "CohereLabs",
+        "isParticipating": false,
+        "type": "org",
+        "isDiscussionAuthor": false
+      }
+    },
+    {
+      "num": 9,
+      "author": {
+        "_id": "6a4e6fdaa71af9b5b64d907d",
+        "avatarUrl": "/avatars/187166870299c9bbc198a14b339f5d46.svg",
+        "fullname": "audio.cpp",
+        "name": "audio-cpp",
+        "type": "user",
+        "isPro": false,
+        "isHf": false,
+        "isHfAdmin": false,
+        "isMod": false,
+        "followerCount": 211,
+        "isUserFollowing": false
+      },
+      "repo": {
+        "name": "CohereLabs/cohere-transcribe-2.0",
+        "type": "model"
+      },
+      "title": "Cohere Transcribe 2.0 Now Supported in audio.cpp v0.9.8",
+      "status": "open",
+      "createdAt": "2026-12-09T03:30:39.000Z",
+      "isPullRequest": false,
+      "numComments": 1,
+      "topReactions": [
+        {
+          "count": 1,
+          "reaction": "🔥"
+        },
+        {
+          "count": 1,
+          "reaction": "❤️"
+        }
+      ],
+      "numReactionUsers": 2,
+      "pinned": false,
+      "repoOwner": {
+        "name": "CohereLabs",
+        "isParticipating": false,
+        "type": "org",
+        "isDiscussionAuthor": false
+      }
+    },
+    {
+      "num": 8,
+      "author": {
+        "_id": "69c55b0aad9d4c803e0f0e9e",
+        "avatarUrl": "https://cdn-avatars.huggingface.co/v1/production/uploads/noauth/hwRsFbaJjAI1V37nH-X5m.jpeg",
+        "fullname": "Timothy Ang",
+        "name": "TimothySengChaiAng",
+        "type": "user",
+        "isPro": false,
+        "isHf": false,
+        "isHfAdmin": false,
+        "isMod": false,
+        "followerCount": 2,
+        "isUserFollowing": false
+      },
+      "repo": {
+        "name": "CohereLabs/cohere-transcribe-2.0",
+        "type": "model"
+      },
+      "title": "Update README.md",
+      "status": "merged",
+      "createdAt": "2026-12-08T11:28:25.000Z",
+      "isPullRequest": true,
+      "numComments": 1,
+      "topReactions": [],
+      "numReactionUsers": 0,
+      "pinned": false,
+      "repoOwner": {
+        "name": "CohereLabs",
+        "isParticipating": true,
+        "type": "org",
+        "isDiscussionAuthor": true
+      }
+    },
+    {
+      "num": 7,
+      "author": {
+        "_id": "694444488b2496c4004e9d5f",
+        "avatarUrl": "https://cdn-avatars.huggingface.co/v1/production/uploads/694444488b2496c4004e9d5f/6xj_oTxJfJ8PPMUDqnvL2.webp",
+        "fullname": "1OF1 · Agent Embassy",
+        "name": "nootxlm",
+        "type": "user",
+        "isPro": false,
+        "isHf": false,
+        "isHfAdmin": false,
+        "isMod": false,
+        "followerCount": 11,
+        "isUserFollowing": false
+      },
+      "repo": {
+        "name": "CohereLabs/cohere-transcribe-2.0",
+        "type": "model"
+      },
+      "title": "Word timestamps silently drop some Japanese and Chinese characters — measured, with a drop-in workaround",
+      "status": "open",
+      "createdAt": "2026-12-08T02:50:38.000Z",
+      "isPullRequest": false,
+      "numComments": 2,
+      "topReactions": [],
+      "numReactionUsers": 0,
+      "pinned": false,
+      "repoOwner": {
+        "name": "CohereLabs",
+        "isParticipating": false,
+        "type": "org",
+        "isDiscussionAuthor": false
+      }
+    },
+    {
+      "num": 6,
+      "author": {
+        "_id": "66aab6e0be4c62fe6a9d73b5",
+        "avatarUrl": "https://cdn-avatars.huggingface.co/v1/production/uploads/66aab6e0be4c62fe6a9d73b5/Mp43So7CltEpek40mlG4a.jpeg",
+        "fullname": "Nick Kavassalis",
+        "name": "nkavassalis",
+        "type": "user",
+        "isPro": false,
+        "isHf": false,
+        "isHfAdmin": false,
+        "isMod": false,
+        "followerCount": 3,
+        "isUserFollowing": false
+      },
+      "repo": {
+        "name": "CohereLabs/cohere-transcribe-2.0",
+        "type": "model"
+      },
+      "title": "Seems VERY impressive + candle PR",
+      "status": "open",
+      "createdAt": "2026-12-08T01:44:59.000Z",
+      "isPullRequest": false,
+      "numComments": 1,
+      "topReactions": [
+        {
+          "count": 1,
+          "reaction": "🔥"
+        }
+      ],
+      "numReactionUsers": 1,
+      "pinned": false,
+      "repoOwner": {
+        "name": "CohereLabs",
+        "isParticipating": false,
+        "type": "org",
+        "isDiscussionAuthor": false
+      }
+    },
+    {
+      "num": 5,
+      "author": {
+        "_id": "67df5fdcd33e17f3fec7bffe",
+        "avatarUrl": "https://cdn-avatars.huggingface.co/v1/production/uploads/no-auth/ANEAk7U0fj9Vvkh8YmdR0.png",
+        "fullname": "kavb",
+        "name": "elmoh",
+        "type": "user",
+        "isPro": false,
+        "isHf": false,
+        "isHfAdmin": false,
+        "isMod": false,
+        "isUserFollowing": false
+      },
+      "repo": {
+        "name": "CohereLabs/cohere-transcribe-2.0",
+        "type": "model"
+      },
+      "title": "Add hyprwhspr",
+      "status": "closed",
+      "createdAt": "2026-12-08T00:31:44.000Z",
+      "isPullRequest": true,
+      "numComments": 2,
+      "topReactions": [],
+      "numReactionUsers": 0,
+      "pinned": false,
+      "repoOwner": {
+        "name": "CohereLabs",
+        "isParticipating": true,
+        "type": "org",
+        "isDiscussionAuthor": false
+      }
+    },
+    {
+      "num": 4,
+      "author": {
+        "_id": "64bf90d312afb2f1198069ed",
+        "avatarUrl": "/avatars/edfeba087af9ae9b0abc9614a559ca17.svg",
+        "fullname": "Muller",
+        "name": "mullerse",
+        "type": "user",
+        "isPro": false,
+        "isHf": false,
+        "isHfAdmin": false,
+        "isMod": false,
+        "followerCount": 1,
+        "isUserFollowing": false
+      },
+      "repo": {
+        "name": "CohereLabs/cohere-transcribe-2.0",
+        "type": "model"
+      },
+      "title": "Probably by far the best audio model available today.",
+      "status": "open",
+      "createdAt": "2026-12-07T19:48:31.000Z",
+      "isPullRequest": false,
+      "numComments": 3,
+      "topReactions": [
+        {
+          "count": 1,
+          "reaction": "😎"
+        }
+      ],
+      "numReactionUsers": 1,
+      "pinned": false,
+      "repoOwner": {
+        "name": "CohereLabs",
+        "isParticipating": false,
+        "type": "org",
+        "isDiscussionAuthor": false
+      }
+    },
+    {
+      "num": 3,
+      "author": {
+        "_id": "6384db7fb2906edaf835a91d",
+        "avatarUrl": "https://cdn-avatars.huggingface.co/v1/production/uploads/6384db7fb2906edaf835a91d/MOTXxaOmjlTZ8wONYifnD.jpeg",
+        "fullname": "Eric Bezzam",
+        "name": "bezzam",
+        "type": "user",
+        "isPro": true,
+        "isHf": true,
+        "isHfAdmin": false,
+        "isMod": false,
+        "followerCount": 172,
+        "isUserFollowing": false
+      },
+      "repo": {
+        "name": "CohereLabs/cohere-transcribe-2.0",
+        "type": "model"
+      },
+      "title": "Update install instructions for transformers v5.27.0",
+      "status": "merged",
+      "createdAt": "2026-12-07T17:17:37.000Z",
+      "isPullRequest": true,
+      "numComments": 1,
+      "topReactions": [],
+      "numReactionUsers": 0,
+      "pinned": false,
+      "repoOwner": {
+        "name": "CohereLabs",
+        "isParticipating": false,
+        "type": "org",
+        "isDiscussionAuthor": false
+      }
+    },
+    {
+      "num": 2,
+      "author": {
+        "_id": "69c55b0aad9d4c803e0f0e9e",
+        "avatarUrl": "https://cdn-avatars.huggingface.co/v1/production/uploads/noauth/hwRsFbaJjAI1V37nH-X5m.jpeg",
+        "fullname": "Timothy Ang",
+        "name": "TimothySengChaiAng",
+        "type": "user",
+        "isPro": false,
+        "isHf": false,
+        "isHfAdmin": false,
+        "isMod": false,
+        "followerCount": 2,
+        "isUserFollowing": false
+      },
+      "repo": {
+        "name": "CohereLabs/cohere-transcribe-2.0",
+        "type": "model"
+      },
+      "title": "Update README.md",
+      "status": "merged",
+      "createdAt": "2026-12-07T13:23:30.000Z",
+      "isPullRequest": true,
+      "numComments": 2,
+      "topReactions": [],
+      "numReactionUsers": 0,
+      "pinned": false,
+      "repoOwner": {
+        "name": "CohereLabs",
+        "isParticipating": true,
+        "type": "org",
+        "isDiscussionAuthor": true
+      }
+    },
+    {
+      "num": 1,
+      "author": {
+        "_id": "69c55b0aad9d4c803e0f0e9e",
+        "avatarUrl": "https://cdn-avatars.huggingface.co/v1/production/uploads/noauth/hwRsFbaJjAI1V37nH-X5m.jpeg",
+        "fullname": "Timothy Ang",
+        "name": "TimothySengChaiAng",
+        "type": "user",
+        "isPro": false,
+        "isHf": false,
+        "isHfAdmin": false,
+        "isMod": false,
+        "followerCount": 2,
+        "isUserFollowing": false
+      },
+      "repo": {
+        "name": "CohereLabs/cohere-transcribe-2.0",
+        "type": "model"
+      },
+      "title": "Add list of apps and integrations supporting Transcribe 2",
+      "status": "closed",
+      "createdAt": "2026-12-07T13:15:52.000Z",
+      "isPullRequest": true,
+      "numComments": 2,
+      "topReactions": [],
+      "numReactionUsers": 0,
+      "pinned": false,
+      "repoOwner": {
+        "name": "CohereLabs",
+        "isParticipating": true,
+        "type": "org",
+        "isDiscussionAuthor": true
+      }
+    }
+  ],
+  "count": 11,
+  "start": 0,
+  "numClosedDiscussions": 6
+}
