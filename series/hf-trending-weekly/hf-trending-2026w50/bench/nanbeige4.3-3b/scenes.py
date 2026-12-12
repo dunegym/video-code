@@ -206,7 +206,7 @@ class S03_Params128K(Base):
 
         self.W(self.cue(1) - 0.1)
         self.P(FadeIn(t_l), FadeIn(b_l, shift=RIGHT * 0.12), FadeIn(c_l, shift=UP * 0.1), rt=0.8)
-        self.W(self.cue(3) - 0.1)
+        self.W(self.cue(4) - 0.1)
         self.P(FadeIn(t_r), FadeIn(b_r, shift=RIGHT * 0.12), FadeIn(c_r, shift=UP * 0.1), rt=0.8)
         self.finish()
 

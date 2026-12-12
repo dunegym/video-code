@@ -89,7 +89,7 @@ TONES_ALL = [
     "压测/(ya1)(ce4)", "占比/(zhan4)(bi3)", "占了/(zhan4)(le5)",
     "量化/(liang4)(hua4)", "分片/(fen1)(pian4)", "切分/(qie1)(fen1)",
     "长程/(chang2)(cheng2)", "准确率/(zhun3)(que4)(lv4)", "落到/(luo4)(dao4)",
-    "显存占用/(xian3)(cun2)(zhan4)(yong4)", "CUDA/(ku1)(da5)",
+    "显存占用/(xian3)(cun2)(zhan4)(yong4)", "空上下文/(kong1)(shang4)(xia4)(wen2)", "CUDA/(ku1)(da5)",
     "GB/G B", "MB/M B", "KB/K B", "TB/T B",
 ]
 
