@@ -1,6 +1,6 @@
 {
  "S01_Intro": {
-  "total": 52.15,
+  "total": 46.91,
   "cues": [
    {
     "text": "今天是 2026 年 12 月 12 日，我们带来第 50 周 Hugging Face 热榜模型的上机实测：CohereLabs/cohere-transcribe-2.0，并同步拉上它的 450M 兄弟版 Nano 一起跑分。",
@@ -18,9 +18,9 @@
     "end": 28.33
    },
    {
-    "text": "本次实测环境采用单张 NVIDIA L4 显卡，Ada Lovelace 架构、24 GB 显存、72 瓦 TDP、300 GB/s 显存带宽，搭配十二核 Xeon 处理器、53 GB 内存，系统为 Ubuntu 24.04.5 LTS，CUDA 13.0，PyTorch 2.14.1 与 Transformers 5.27.1。",
+    "text": "本次实测环境采用单张 NVIDIA L4 显卡（24 GB 显存），搭配十二核 Xeon 处理器、53 GB 内存，系统为 Ubuntu 24.04.5 LTS，CUDA 13.0，PyTorch 2.14.1 与 Transformers 5.27.1。",
     "start": 28.71,
-    "end": 51.5
+    "end": 46.26
    }
   ],
   "subs": [
@@ -70,34 +70,24 @@
     "end": 28.71
    },
    {
-    "text": "本次实测环境采用单张 NVIDIA L4 显卡",
+    "text": "本次实测环境采用单张 NVIDIA L4 显卡（24 GB 显存）",
     "start": 28.71,
-    "end": 32.763
-   },
-   {
-    "text": "Ada Lovelace 架构、24 GB 显存、",
-    "start": 32.763,
-    "end": 36.203
-   },
-   {
-    "text": "72 瓦 TDP、300 GB/s 显存带宽",
-    "start": 36.203,
-    "end": 38.752
+    "end": 34.062
    },
    {
     "text": "搭配十二核 Xeon 处理器、53 GB 内存",
-    "start": 38.752,
-    "end": 43.102
+    "start": 34.062,
+    "end": 37.933
    },
    {
     "text": "系统为 Ubuntu 24.04.5 LTS，CUDA 13.0",
-    "start": 43.102,
-    "end": 47.453
+    "start": 37.933,
+    "end": 41.953
    },
    {
     "text": "PyTorch 2.14.1 与 Transformers 5.27.1",
-    "start": 47.453,
-    "end": 51.5
+    "start": 41.953,
+    "end": 46.26
    }
   ],
   "tones": [

@@ -124,7 +124,7 @@ class S01_Intro(Base):
         self.W(self.cue(3) - 0.1)
         hw_title = T("实测硬件与软件环境", 22, YELLOW, weight=BOLD).move_to(UP * 0.28)
         hw = VGroup(
-            stat_card("NVIDIA L4", "Ada Lovelace · 24 GB", w=3.15, h=1.35, col=GREEN, bsize=28, note="300 GB/s 带宽 · 72W TDP"),
+            stat_card("NVIDIA L4", "24 GB 显存", w=3.15, h=1.35, col=GREEN, bsize=28, note="单卡实测 GPU"),
             stat_card("12 核 Xeon", "53.0 GB 系统内存", w=3.15, h=1.35, col=BLUE, bsize=28, note="同步测纯 CPU FP32 实时率"),
             stat_card("Ubuntu 24.04", "CUDA 13.0 · 驱动 580.82", w=3.15, h=1.35, col=PURPLE, bsize=26, note="PyTorch 2.14.1 · Transformers 5.27.1"),
             stat_card("2B vs 450M", "双模型全维度对照", w=3.15, h=1.35, col=HF, bsize=28, note="BF16 / FP16 / CPU / 10ms 对齐"),

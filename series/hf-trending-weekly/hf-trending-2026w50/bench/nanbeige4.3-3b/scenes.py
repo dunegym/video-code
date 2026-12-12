@@ -123,7 +123,7 @@ class S01_Intro(Base):
         self.W(self.cue(3) - 0.1)
         hw_title = T("实测硬件与引擎环境", 22, YELLOW, weight=BOLD).move_to(UP * 0.25)
         hw = VGroup(
-            stat_card("NVIDIA L4", "Ada Lovelace · 24 GB", w=3.15, h=1.35, col=GREEN, bsize=28, note="300 GB/s 带宽 · 72W TDP"),
+            stat_card("NVIDIA L4", "24 GB 显存", w=3.15, h=1.35, col=GREEN, bsize=28, note="单卡实测 GPU"),
             stat_card("llama.cpp", "源码编译 CUDA sm_89", w=3.15, h=1.35, col=BLUE, bsize=26, note="rev a4b2f3b · 官方四档 GGUF"),
             stat_card("Ubuntu 24.04", "CUDA 13.0 · 驱动 580.82", w=3.15, h=1.35, col=PURPLE, bsize=26, note="12 核 Xeon · 53 GB RAM"),
             stat_card("0 → 128K", "长上下文 + KV 量化", w=3.15, h=1.35, col=HF, bsize=28, note="含 Thinking / Non-Thinking 抽检"),

@@ -7,7 +7,7 @@ SCENES = {
         "今天是 2026 年 12 月 12 日，我们带来第 50 周 Hugging Face 热榜模型的上机实测：Nanbeige/Nanbeige4.3-3B。",
         "它是本周最受关注的小参数智能体模型，非词表参数只有 3B，却靠循环 Transformer 和在线蒸馏在多项基准上打平甚至反超 9 到 15B 模型。",
         "但循环 Transformer 在真实消费级显卡上到底要付出什么速度代价？把上下文拉到 128K 又会吃掉多少显存？",
-        "本次实测在单张 NVIDIA L4 显卡上进行，Ada Lovelace 架构、24 GB 显存、300 GB/s 带宽、72 瓦 TDP，十二核 Xeon 处理器加 53 GB 内存，Ubuntu 24.04.5 LTS，CUDA 13.0，使用最新源码编译的 llama.cpp 跑满官方四档 GGUF 权重。",
+        "本次实测在单张 NVIDIA L4 显卡（24 GB 显存）上进行，搭配十二核 Xeon 处理器加 53 GB 内存，Ubuntu 24.04.5 LTS，CUDA 13.0，使用最新源码编译的 llama.cpp 跑满官方四档 GGUF 权重。",
     ],
     "S02_QuantLoop": [
         "先看最让人意外的量化梯度实测。",

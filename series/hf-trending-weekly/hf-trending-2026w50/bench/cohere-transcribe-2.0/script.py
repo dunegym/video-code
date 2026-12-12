@@ -7,7 +7,7 @@ SCENES = {
         "今天是 2026 年 12 月 12 日，我们带来第 50 周 Hugging Face 热榜模型的上机实测：CohereLabs/cohere-transcribe-2.0，并同步拉上它的 450M 兄弟版 Nano 一起跑分。",
         "官方宣称它是 Open ASR 开源第一、H100 跑 vLLM 能到 4310 RTFx。",
         "那么换到普通消费级显卡，甚至没有独立显卡的纯 CPU 机器上，它的真实速度和显存占用到底怎么样？",
-        "本次实测环境采用单张 NVIDIA L4 显卡，Ada Lovelace 架构、24 GB 显存、72 瓦 TDP、300 GB/s 显存带宽，搭配十二核 Xeon 处理器、53 GB 内存，系统为 Ubuntu 24.04.5 LTS，CUDA 13.0，PyTorch 2.14.1 与 Transformers 5.27.1。",
+        "本次实测环境采用单张 NVIDIA L4 显卡（24 GB 显存），搭配十二核 Xeon 处理器、53 GB 内存，系统为 Ubuntu 24.04.5 LTS，CUDA 13.0，PyTorch 2.14.1 与 Transformers 5.27.1。",
     ],
     "S02_ArchPrecision": [
         "先看模型体量与精度对照。",

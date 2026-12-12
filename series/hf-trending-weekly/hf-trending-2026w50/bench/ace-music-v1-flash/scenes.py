@@ -123,7 +123,7 @@ class S01_Intro(Base):
         self.W(self.cue(3) - 0.1)
         hw_title = T("实测硬件与运行时环境", 22, YELLOW, weight=BOLD).move_to(UP * 0.25)
         hw = VGroup(
-            stat_card("NVIDIA L4", "Ada Lovelace · 24 GB", w=3.15, h=1.35, col=GREEN, bsize=28, note="300 GB/s 带宽 · 72W TDP"),
+            stat_card("NVIDIA L4", "24 GB 显存", w=3.15, h=1.35, col=GREEN, bsize=28, note="单卡实测 GPU"),
             stat_card("acemusic 0.1", "vLLM + 2B DiT 管线", w=3.15, h=1.35, col=PURPLE, bsize=26, note="Loop 2/3 · --staged 对照"),
             stat_card("Ubuntu 24.04", "CUDA 13.0 · 驱动 580.82", w=3.15, h=1.35, col=BLUE, bsize=26, note="12 核 Xeon · 53 GB RAM"),
             stat_card("48 kHz 立体声", "英 / 中 / 纯器乐实测", w=3.15, h=1.35, col=HF, bsize=26, note="实测生成耗时、RTFx 与净显存"),
@@ -191,9 +191,8 @@ class S03_LoopStaged(Base):
             ("16 GB 显卡首选 FP8 流式并行；8–12 GB 显卡才用 --staged 换显存", GREEN),
         ], w=12.8, col=BLUE, size=16, tsize=18).move_to(DOWN * 1.45)
 
-        self.W(self.cue(1) - 0.1)
         self.P(FadeIn(t_l), FadeIn(b_l, shift=RIGHT * 0.12), FadeIn(t_r), FadeIn(b_r, shift=RIGHT * 0.12), rt=0.85)
-        self.W(self.cue(3) - 0.1)
+        self.W(self.cue(4) - 0.1)
         self.P(FadeIn(take, shift=UP * 0.12), rt=0.7)
         self.finish()
 

@@ -1,6 +1,6 @@
 {
  "S01_Intro": {
-  "total": 53.72,
+  "total": 48.12,
   "cues": [
    {
     "text": "今天是 2026 年 12 月 12 日，我们带来第 50 周 Hugging Face 热榜模型的上机实测：Nanbeige/Nanbeige4.3-3B。",
@@ -18,9 +18,9 @@
     "end": 30.2
    },
    {
-    "text": "本次实测在单张 NVIDIA L4 显卡上进行，Ada Lovelace 架构、24 GB 显存、300 GB/s 带宽、72 瓦 TDP，十二核 Xeon 处理器加 53 GB 内存，Ubuntu 24.04.5 LTS，CUDA 13.0，使用最新源码编译的 llama.cpp 跑满官方四档 GGUF 权重。",
+    "text": "本次实测在单张 NVIDIA L4 显卡（24 GB 显存）上进行，搭配十二核 Xeon 处理器加 53 GB 内存，Ubuntu 24.04.5 LTS，CUDA 13.0，使用最新源码编译的 llama.cpp 跑满官方四档 GGUF 权重。",
     "start": 30.58,
-    "end": 53.07
+    "end": 47.47
    }
   ],
   "subs": [
@@ -70,29 +70,24 @@
     "end": 30.58
    },
    {
-    "text": "本次实测在单张 NVIDIA L4 显卡上进行",
+    "text": "本次实测在单张 NVIDIA L4 显卡（24 GB 显存）上进行",
     "start": 30.58,
-    "end": 34.282
+    "end": 35.102
    },
    {
-    "text": "Ada Lovelace 架构、24 GB 显存、300 GB/s 带宽、72 瓦 TDP",
-    "start": 34.282,
-    "end": 40.332
-   },
-   {
-    "text": "十二核 Xeon 处理器加 53 GB 内存",
-    "start": 40.332,
-    "end": 44.072
+    "text": "搭配十二核 Xeon 处理器加 53 GB 内存",
+    "start": 35.102,
+    "end": 39.052
    },
    {
     "text": "Ubuntu 24.04.5 LTS，CUDA 13.0",
-    "start": 44.072,
-    "end": 47.483
+    "start": 39.052,
+    "end": 42.322
    },
    {
     "text": "使用最新源码编译的 llama.cpp 跑满官方四档 GGUF 权重",
-    "start": 47.483,
-    "end": 53.07
+    "start": 42.322,
+    "end": 47.47
    }
   ],
   "tones": [
@@ -371,7 +366,7 @@
   ]
  },
  "S04_VRAMRedline": {
-  "total": 77.7,
+  "total": 77.69,
   "cues": [
    {
     "text": "接下来是用 nvidia-smi 逐一测出来的消费级显存红线，这一步直接帮你避开 OOM 踩坑。",
@@ -401,7 +396,7 @@
    {
     "text": "16 GB 显卡如 RTX 4060 Ti 16G 或 5060 Ti 16G，选 Q6_K 配 128K 加 q8_0/q5_1 KV，实测总显存 14.24 GB，开 4 并发槽位总显存也稳定在 14.15 GB，是官方最均衡的甜点配置；24 GB 显卡则可直接上 Q8_0 配 128K（16.62 GB）。",
     "start": 52.53,
-    "end": 77.05
+    "end": 77.04
    }
   ],
   "subs": [
@@ -478,32 +473,32 @@
    {
     "text": "16 GB 显卡如 RTX 4060 Ti 16G 或 5060 Ti 16G",
     "start": 52.53,
-    "end": 58.103
+    "end": 57.973
    },
    {
     "text": "选 Q6_K 配 128K 加 q8_0/q5_1 KV",
-    "start": 58.103,
-    "end": 61.953
+    "start": 57.973,
+    "end": 62.273
    },
    {
     "text": "实测总显存 14.24 GB",
-    "start": 61.953,
-    "end": 64.953
+    "start": 62.273,
+    "end": 64.713
    },
    {
     "text": "开 4 并发槽位总显存也稳定在 14.15 GB",
-    "start": 64.953,
-    "end": 68.973
+    "start": 64.713,
+    "end": 68.953
    },
    {
     "text": "是官方最均衡的甜点配置",
-    "start": 68.973,
-    "end": 71.493
+    "start": 68.953,
+    "end": 71.513
    },
    {
     "text": "24 GB 显卡则可直接上 Q8_0 配 128K（16.62 GB）",
-    "start": 71.493,
-    "end": 77.05
+    "start": 71.513,
+    "end": 77.04
    }
   ],
   "tones": [
