@@ -1,0 +1,13 @@
+{
+  "pill": "HF 周榜本地实测 · 2026 第 50 周",
+  "avatar": "../../assets/proc/av_nanbeige.png",
+  "title1": "Nanbeige4.3-3B",
+  "title2": "循环架构与 128K 全压测",
+  "sub": "12GB 显卡塞进 128K · 揭秘 3B 循环层真实带宽代价与显存红线",
+  "metrics": [
+    ["52.2", "Q4_K_M 解码 tok/s", "Q6_K 40.4 · BF16 18.6", "#3FB950"],
+    ["11.77 GB", "128K 最低显存", "Q4+q5_1 · Q6+q8/q5 14.24G", "#FFD21E"],
+    ["3.2 tok/s", "128K 满载解码", "32K 11.1 · 0K 38.9 tok/s", "#2F81F7"]
+  ],
+  "footer": "实测硬件：NVIDIA L4 (24 GB, 300 GB/s) · Ubuntu 24.04 · CUDA 13.0 · llama.cpp (rev a4b2f3b)"
+}

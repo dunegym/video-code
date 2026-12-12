@@ -1,0 +1,11 @@
+消费级显卡能跑 128K 循环大模型吗？Nanbeige/Nanbeige4.3-3B 推理性能全实测（2026 年 12 月 12 日）
+
+从本周 Hugging Face 热榜（2026 年第 50 周）挑选适合本地部署的 Nanbeige/Nanbeige4.3-3B（含官方 GGUF 四档权重），在 NVIDIA L4（24 GB 显存、Ada Lovelace、300 GB/s 带宽、72W TDP）/ 12 核 Xeon（53 GB 内存）/ Ubuntu 24.04.5 LTS / CUDA 13.0 上完成部署与系统化推理压测。
+
+实测亮点：
+- 量化梯度与循环代价：Q4_K_M 52.2 / Q6_K 40.4 / Q8_0 32.9 / BF16 18.6 tok/s，揭示循环 Transformer 用 3B 体积换 6B–8B 等效带宽读取的物理取舍
+- 参数调优与 128K 长上下文：Flash Attention 预填充提速 +23.9%，官方配对 KV q8_0/q5_1 解码仅降 3.5%；Q6_K 从 0K 的 38.9 tok/s 衰减至 32K 11.1 / 64K 6.3 / 128K 3.2 tok/s
+- 消费级显存红线：Q6_K + 128K 默认 f16 KV 在 24 GB 卡直接 OOM；开启 KV 量化后 8 GB 卡稳跑 Q4+32K（5.11 GB）、12 GB 卡塞进 Q4+128K（11.77 GB）、16 GB 卡甜点 Q6_K+128K（14.24 GB）
+- 效果抽检：数学题 Non-Thinking 耗时砍半仍准确答对；PowerShell 5.1 管道命令可用；编码题暴露输出偏啰嗦与冗余 import；记录 Transformers 5.27.1 远程代码加载报错
+
+模型地址：https://huggingface.co/Nanbeige/Nanbeige4.3-3B

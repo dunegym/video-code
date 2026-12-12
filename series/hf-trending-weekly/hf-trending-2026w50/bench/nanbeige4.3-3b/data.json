@@ -1,0 +1,211 @@
+{
+  "hardware": {
+    "gpu": "NVIDIA L4, 23034 MiB, 580.82.07",
+    "cuda": "Cuda compilation tools, release 13.0, V13.0.88",
+    "os": "Ubuntu 24.04.5 LTS",
+    "cpu": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+    "cpu_cores": 12,
+    "ram_gb": 53.0,
+    "python": "3.13.18",
+    "llama_cpp_rev": "a4b2f3b"
+  },
+  "gguf_files": {
+    "Q4_K_M": {
+      "filename": "Nanbeige4.3-3B-Q4_K_M.gguf",
+      "size_gb": 2.79
+    },
+    "Q6_K": {
+      "filename": "Nanbeige4.3-3B-Q6_K.gguf",
+      "size_gb": 3.72
+    },
+    "Q8_0": {
+      "filename": "Nanbeige4.3-3B-Q8_0.gguf",
+      "size_gb": 4.43
+    },
+    "BF16": {
+      "filename": "Nanbeige4.3-3B-BF16.gguf",
+      "size_gb": 8.34
+    }
+  },
+  "quant_ladder": {
+    "Q4_K_M": {
+      "size_gb": 2.79,
+      "pp512_tps": 3257.45,
+      "tg128_tps": 52.19
+    },
+    "Q6_K": {
+      "size_gb": 3.72,
+      "pp512_tps": 2923.93,
+      "tg128_tps": 40.38
+    },
+    "Q8_0": {
+      "size_gb": 4.43,
+      "pp512_tps": 3340.87,
+      "tg128_tps": 32.91
+    },
+    "BF16": {
+      "size_gb": 8.34,
+      "pp512_tps": 2880.37,
+      "tg128_tps": 18.65
+    }
+  },
+  "param_ablation": {
+    "fa_off_f16": {
+      "pp512_tps": 2315.35,
+      "tg128_tps": 38.31
+    },
+    "fa_on_f16": {
+      "pp512_tps": 2868.41,
+      "tg128_tps": 40.19
+    },
+    "fa_on_q8_q5": {
+      "pp512_tps": 2736.33,
+      "tg128_tps": 38.82
+    },
+    "fa_on_q8_q8": {
+      "pp512_tps": 2746.49,
+      "tg128_tps": 39.5
+    },
+    "fa_on_q4_q4": {
+      "pp512_tps": 2762.48,
+      "tg128_tps": 39.51
+    },
+    "fa_on_b512": {
+      "pp512_tps": 2614.1,
+      "tg128_tps": 40.26
+    }
+  },
+  "context_scaling": {
+    "0": {
+      "pp512_tps": 2750.67,
+      "tg64_tps": 38.86
+    },
+    "4096": {
+      "pp512_tps": 2052.09,
+      "tg64_tps": 29.4
+    },
+    "16384": {
+      "pp512_tps": 1071.52,
+      "tg64_tps": 18.34
+    },
+    "32768": {
+      "pp512_tps": 660.27,
+      "tg64_tps": 11.14
+    },
+    "65536": {
+      "pp512_tps": 365.75,
+      "tg64_tps": 6.25
+    },
+    "131072": {
+      "pp512_tps": 192.32,
+      "tg64_tps": 3.25
+    }
+  },
+  "vram_matrix": {
+    "Q4_K_M_32K_q5": {
+      "ctx": 32768,
+      "ctk": "q5_1",
+      "ctv": "q5_1",
+      "np": 1,
+      "ok": true,
+      "vram_mb": 5234,
+      "vram_gb": 5.11
+    },
+    "Q4_K_M_128K_q5": {
+      "ctx": 131072,
+      "ctk": "q5_1",
+      "ctv": "q5_1",
+      "np": 1,
+      "ok": true,
+      "vram_mb": 12050,
+      "vram_gb": 11.77
+    },
+    "Q6_K_32K_f16": {
+      "ctx": 32768,
+      "ctk": "f16",
+      "ctv": "f16",
+      "np": 1,
+      "ok": true,
+      "vram_mb": 9418,
+      "vram_gb": 9.2
+    },
+    "Q6_K_128K_f16": {
+      "ctx": 131072,
+      "ctk": "f16",
+      "ctv": "f16",
+      "np": 1,
+      "ok": false,
+      "vram_mb": -1,
+      "vram_gb": null
+    },
+    "Q6_K_128K_q8q5": {
+      "ctx": 131072,
+      "ctk": "q8_0",
+      "ctv": "q5_1",
+      "np": 1,
+      "ok": true,
+      "vram_mb": 14578,
+      "vram_gb": 14.24
+    },
+    "Q6_K_128K_q8q5_np4": {
+      "ctx": 131072,
+      "ctk": "q8_0",
+      "ctv": "q5_1",
+      "np": 4,
+      "ok": true,
+      "vram_mb": 14486,
+      "vram_gb": 14.15
+    },
+    "Q8_0_128K_q8": {
+      "ctx": 131072,
+      "ctk": "q8_0",
+      "ctv": "q8_0",
+      "np": 1,
+      "ok": true,
+      "vram_mb": 17018,
+      "vram_gb": 16.62
+    },
+    "BF16_128K_f16": {
+      "ctx": 131072,
+      "ctk": "f16",
+      "ctv": "f16",
+      "np": 1,
+      "ok": false,
+      "vram_mb": -1,
+      "vram_gb": null
+    }
+  },
+  "transformers_compare": {
+    "error": ""
+  },
+  "qualitative": {
+    "math_thinking": {
+      "elapsed_s": 17.72,
+      "prompt_tokens": 79,
+      "completion_tokens": 657,
+      "reasoning": "We need answer Chinese. Need solve. Need be careful interpretation. Problem: water pool has inlet and outlet pipes. Single open inlet fills in 6 hours; single open outlet empties in 9 hours. If both pipes simultaneously open, how many hours to fill/empty pool? Need concise steps and final number.\n\nClassic work rate. Let capacity =1. Inlet rate = 1/6 per hour. Outflow rate = 1/9 per hour (taking ou",
+      "content": "**简明步骤：**\n\n设水池容量为 \\(1\\) 单位。\n\n1. **单开进水管注满时间**：6小时  \n   进水管速率：\n   \\[\n   r_{\\text{进}}=\\frac{1}{6}\\ \\text{池/小时}\n   \\]\n\n2. **单开出水管放空时间**：9小时  \n   出水管速率：\n   \\[\n   r_{\\text{出}}=\\frac{1}{9}\\ \\text{池/小时}\n   \\]\n\n3. **两管同时打开时的净注水量速率**：\n   \\[\n   r_{\\text{净}}=r_{\\text{进}}-r_{\\text{出}}\n   =\\frac{1}{6}-\\frac{1}{9}\n   =\\frac{3-2}{18}\n   =\\frac{1}{18}\\ \\text{池/小时}\n   \\]\n\n4. **注满所需时间**：\n   \\[\n   t=\\frac{1}{r_{\\text{净}}}\n   =\\frac{1}{1/18}\n   =18\\ \\text{小时}\n   \\]\n\n**最终答案：**  \n两管同时打开时，需要 **18 小时** 注满空池。\n\n> 注：按常规假设，进、出水速率恒定，且初始池为空。"
+    },
+    "math_nonthinking": {
+      "elapsed_s": 9.02,
+      "prompt_tokens": 83,
+      "completion_tokens": 336,
+      "reasoning": "",
+      "content": "这是一个典型的**工程/流水问题**，我们可以通过“单位工作效率”的方法简明求解。\n\n---\n\n### **简明步骤：**\n\n1. **计算单开进水管的工作效率**  \n   进水管单独注满水池需要 $6$ 小时，则进水效率为：  \n   $$\\text{进水效率} = \\frac{1}{6}\\text{ 池/小时}$$\n\n2. **计算单开出水管的工作效率**  \n   出水管单独放空水池需要 $9$ 小时，则出水效率为：  \n   $$\\text{出水效率} = -\\frac{1}{9}\\text{ 池/小时}$$  \n   *(注：出水效率取负值表示消耗池中的水量)*\n\n3. **计算两管同时打开的综合效率**  \n   两管同时工作时，净注水量为进水效率减去出水效率：  \n   $$\\text{综合效率} = \\frac{1}{6} - \\frac{1}{9} = \\frac{3}{18} - \\frac{2}{18} = \\frac{1}{18}\\text{ 池/小时}$$\n\n4. **计算注满所需总时间**  \n   所需时间 $t$ 为：  \n   $$t = \\frac{\\text{池总量}}{\\text{综合效率}} = \\frac{1}{\\frac{1}{18}} = 18\\text{ 小时}$$\n\n---\n\n### **最终数字：**\n**两管同时打开，需要 "
+    },
+    "code_python": {
+      "elapsed_s": 28.0,
+      "prompt_tokens": 67,
+      "completion_tokens": 1024,
+      "reasoning": "",
+      "content": "下面是用 Python 实现一个 **支持 O(1) get/put 的 LRU Cache**，不使用 `functools.lru_cache`，并附带 2 行核心测试。\n\n---\n\n## 实现思路\n\nLRU Cache 的 O(1) 操作依赖两个结构：\n1. **哈希表（字典）**：`key → value`，实现 O(1) 的查找与插入。\n2. **双向链表（手写）**：维护键的最近使用顺序，头部为最新访问，尾部为最久未使用；插入/删除节点均为 O(1)。\n\n> 为简化代码，这里用 `collections.OrderedDict` 的底层思想（实际它是双向链表+dict），但为了满足“不使用 `functools.lru_cache`”的要求，我们**手写链表节点与缓存逻辑**，确保原理清晰。\n\n---\n\n## 代码实现\n\n```python\nfrom collections import OrderedDict\n\nclass Node:\n    \"\"\"LRU 缓存节点\"\"\"\n    def __init__(self, key: int, value: any):\n        self.key = key\n        self.value = value\n        self.prev = None\n        self.next = None\n\ncla"
+    },
+    "powershell_cmd": {
+      "elapsed_s": 9.55,
+      "prompt_tokens": 78,
+      "completion_tokens": 357,
+      "reasoning": "",
+      "content": "## 可直接运行的命令（Windows PowerShell 5.1）\n\n```powershell\nGet-ChildItem -Recurse -File -Filter *.mp4 -ErrorAction SilentlyContinue |\n  Where-Object { $_.Length -gt 50MB } |\n  Sort-Object -Property Length -Descending |\n  Select-Object -First 5 Name, Length, @{Name='Size(MB)';Expression={[math]::Round($_.Length / 1MB, 2)}}\n```\n\n### 简短解释\n\n1. **`Get-ChildItem -Recurse -File`** → 递归遍历当前目录下所有 `.mp4` 文件。\n2. **`-Filter *.mp4 -ErrorAction SilentlyContinue`** → 仅匹配 `.mp4` 文件，忽略无权限/不可访问目录等异常（避免中断）。\n3. **`Where-Object { $_.Length -gt 50MB }`** → 筛选体积 **大于 50MB** 的文件（`Length` 为字节，`50MB` 为 50MB 大小比较）。\n4. **`Sort-O"
+    }
+  }
+}
