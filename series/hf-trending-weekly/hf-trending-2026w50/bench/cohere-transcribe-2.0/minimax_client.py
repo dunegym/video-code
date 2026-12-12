@@ -26,6 +26,7 @@ TTS_REPLACEMENTS = [
     ("CUDA 13.0", "CUDA 十三点零"),
     ("NVIDIA L4", "NVIDIA L四"),
     ("L4", "L四"),
+    ("RTX 30、40、50", "R T X 三零、四零、五零"),
     ("RTX 4060", "R T X 四零六零"),
     ("RTX 4070", "R T X 四零七零"),
     ("RTX 5060", "R T X 五零六零"),
@@ -83,6 +84,7 @@ TONES_ALL = [
     "压测/(ya1)(ce4)", "占比/(zhan4)(bi3)", "占了/(zhan4)(le5)",
     "量化/(liang4)(hua4)", "分片/(fen1)(pian4)", "切分/(qie1)(fen1)",
     "长程/(chang2)(cheng2)", "准确率/(zhun3)(que4)(lv4)", "落到/(luo4)(dao4)",
+    "显存占用/(xian3)(cun2)(zhan4)(yong4)", "CUDA/(ku1)(da5)",
     "GB/G B", "MB/M B", "KB/K B", "TB/T B",
 ]
 

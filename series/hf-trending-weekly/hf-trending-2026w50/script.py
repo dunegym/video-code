@@ -57,6 +57,6 @@ SCENES = {
         "回顾本周五款新上榜模型：第五名 ACE-Music-V1-Flash 把循环架构带进流式整曲生成，第四名 Vidu-S3 开源实时 1080p 数字人与视频编辑，第三名 Nanbeige4.3-3B 靠循环层和在线蒸馏在小参数上打穿智能体基准，第二名 Cohere Transcribe 2 拿下开源语音识别与对齐双榜首，第一名 Ideogram-4.6-dev 把多轮编辑与单流 DiT 推向开源工作流。",
         "顺延榜外还有 Google Magenta Realtime 3 和 MiniCPM5-15B-A2.5B 紧随其后；上周其余两款垂类模型 Kandinsky-ImageSR 2.0 与 Granite Docling V2 2B 本周已退出前四十，但点赞和下载仍在稳步增长。",
         "接下来，我们将按实测队列依次对 Cohere Transcribe 2、Nanbeige4.3-3B 和 ACE-Music-V1-Flash 三款适合消费级单卡的模型做独立上机压测与视频交付。",
-        "所有原始榜单、来源出处与完整数据表都整理在仓库说明里，我们下期实测见。",
+        "以上就是本周热门模型的全部拆解，我们下期见。",
     ],
 }

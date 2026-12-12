@@ -150,7 +150,7 @@ class S02_ArchPrecision(Base):
         self.W(self.cue(1) - 0.1)
         self.P(LaggedStart(*[FadeIn(c, shift=UP * 0.12) for c in cards[:2]], lag_ratio=0.15), rt=0.7)
 
-        self.W(self.cue(2) - 0.1)
+        self.W(self.cue(3) - 0.1)
         b_title = T("精度与设备吞吐对照（RTFx 实时倍率，越高越快 · L4 实测）", 21, YELLOW, weight=BOLD).move_to(UP * 0.85)
         bars = hbars([
             ("2B · BF16 · Batch 8 (240s)", 117.1, GREEN),
@@ -162,7 +162,7 @@ class S02_ArchPrecision(Base):
         ], maxv=130, bw=6.2, lw=3.8, size=17, h=0.34, gap=0.16, fmt="{:.1f}×").move_to(DOWN * 0.95)
         self.P(FadeIn(b_title), FadeIn(bars, shift=RIGHT * 0.12), rt=0.8)
 
-        self.W(self.cue(5) - 0.1)
+        self.W(self.cue(6) - 0.1)
         self.P(LaggedStart(*[FadeIn(c, shift=UP * 0.12) for c in cards[2:]], lag_ratio=0.15), rt=0.7)
         self.finish()
 
@@ -244,7 +244,7 @@ class S04_AlignVRAM(Base):
         self.P(FadeIn(t_l), FadeIn(b_l, shift=RIGHT * 0.12), rt=0.8)
         self.W(self.cue(3) - 0.1)
         self.P(FadeIn(bug_card, shift=UP * 0.12), rt=0.65)
-        self.W(self.cue(4) - 0.1)
+        self.W(self.cue(5) - 0.1)
         self.P(FadeIn(t_r), FadeIn(b_r, shift=RIGHT * 0.12), FadeIn(v_card, shift=UP * 0.12), rt=0.8)
         self.finish()
 
