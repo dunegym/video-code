@@ -11,6 +11,9 @@ SPEED = 1.1
 
 # Ordered replacements applied ONLY to TTS input text; burned-in subtitles keep original Arabic digits & repo names.
 TTS_REPLACEMENTS = [
+    ("2026 年", "二零二六年"),
+    ("2026年", "二零二六年"),
+    ("2026", "二零二六"),
     ("Qwen4-35B-A3B", "千问四 三十五B A三B"),
     ("Qwen3-VL-8B-Instruct", "千问三 V L 八B Instruct"),
     ("Qwen3-VL-8B", "千问三 V L 八B"),

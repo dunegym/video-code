@@ -10,6 +10,9 @@ VOICE = "male-qn-jingying"
 SPEED = 1.1
 
 TTS_REPLACEMENTS = [
+    ("2026 年", "二零二六年"),
+    ("2026年", "二零二六年"),
+    ("2026", "二零二六"),
     ("Cohere Transcribe 2.0 Nano", "Cohere Transcribe 二点零 Nano"),
     ("Cohere Transcribe 2.0", "Cohere Transcribe 二点零"),
     ("Cohere Transcribe 2 Nano", "Cohere Transcribe 二 Nano"),

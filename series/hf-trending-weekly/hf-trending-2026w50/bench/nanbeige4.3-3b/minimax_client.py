@@ -10,6 +10,9 @@ VOICE = "male-qn-jingying"
 SPEED = 1.1
 
 TTS_REPLACEMENTS = [
+    ("2026 年", "二零二六年"),
+    ("2026年", "二零二六年"),
+    ("2026", "二零二六"),
     ("Nanbeige4.3-33B", "南北阁四点三 三十三B"),
     ("Nanbeige4.3-3B-GGUF", "南北阁四点三 三B G G U F"),
     ("Nanbeige4.3-3B", "南北阁四点三 三B"),
