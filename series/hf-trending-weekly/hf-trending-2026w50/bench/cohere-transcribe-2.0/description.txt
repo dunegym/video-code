@@ -1,0 +1,11 @@
+消费级显卡甚至纯 CPU 能跑 Cohere Transcribe 2 吗？CohereLabs/cohere-transcribe-2.0（+ 450M Nano）推理性能全实测（2026 年 12 月 12 日）
+
+从本周 Hugging Face 热榜（2026 年第 50 周）挑选适合本地部署的 CohereLabs/cohere-transcribe-2.0（含 450M 兄弟版 Nano），在 NVIDIA L4（24 GB 显存、Ada Lovelace、72W TDP）/ 12 核 Xeon（53 GB 内存）/ Ubuntu 24.04.5 LTS / CUDA 13.0 上完成部署与系统化推理压测。
+
+实测亮点：
+- 精度与设备对比：2B BF16 稳胜 FP16（Batch 8 下 117.1 vs 99.9 RTFx）；无独显纯 CPU（FP32）下 450M Nano 达 16.7 RTFx、2B 达 5.9 RTFx
+- Batch 扩展与对齐加速：8 路并行吞吐翻 5–6 倍（2B 117.1 RTFx / Nano 217.2 RTFx）；10ms 词级时间戳仅增 16% 耗时，仅编码器强制对齐飙至 280.4 / 340.9 RTFx
+- 消费级显存容量验证：2B 满载 8 路并发仅 6.45 GB（8 GB 显卡稳跑），Nano 满载仅 3.00 GB（4 GB 入门卡稳跑）
+- 效果抽检：英文逐字/干净模式、10 秒纯静音零幻觉、西语自动识别与真实中英混读音频（含 10ms 中文词级对齐零漏字）全部通过；记录 Transformers 5.27.1 下 80ms CTC 参数报错
+
+模型地址：https://huggingface.co/CohereLabs/cohere-transcribe-2.0

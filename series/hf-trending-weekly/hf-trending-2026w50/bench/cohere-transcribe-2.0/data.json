@@ -1,0 +1,462 @@
+{
+  "hardware": {
+    "gpu": "NVIDIA L4, 23034 MiB, 580.82.07",
+    "cuda": "Cuda compilation tools, release 13.0, V13.0.88",
+    "os": "Ubuntu 24.04.5 LTS",
+    "cpu": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+    "cpu_cores": 12,
+    "ram_gb": 53.0,
+    "python": "3.13.18",
+    "torch": "2.14.1+cu130",
+    "transformers": "5.27.1"
+  },
+  "models": {
+    "2b_bf16_gpu": {
+      "model_id": "CohereLabs/cohere-transcribe-2.0",
+      "device": "cuda",
+      "dtype": "bfloat16",
+      "params_m": 2147.1,
+      "load_s": 30.93,
+      "idle_vram_mb": 4594,
+      "throughput": {
+        "b1_30s": {
+          "audio_s": 30,
+          "batch": 1,
+          "elapsed_s": 1.565,
+          "rtfx": 19.2,
+          "peak_alloc_mb": 4240,
+          "smi_vram_mb": 4856
+        },
+        "b1_60s": {
+          "audio_s": 60,
+          "batch": 1,
+          "elapsed_s": 1.683,
+          "rtfx": 35.7,
+          "peak_alloc_mb": 4349,
+          "smi_vram_mb": 5058
+        },
+        "b1_180s": {
+          "audio_s": 180,
+          "batch": 1,
+          "elapsed_s": 2.213,
+          "rtfx": 81.3,
+          "peak_alloc_mb": 4792,
+          "smi_vram_mb": 5694
+        },
+        "b4_30s": {
+          "audio_s": 120,
+          "batch": 4,
+          "elapsed_s": 1.686,
+          "rtfx": 71.2,
+          "peak_alloc_mb": 4527,
+          "smi_vram_mb": 5694
+        },
+        "b8_30s": {
+          "audio_s": 240,
+          "batch": 8,
+          "elapsed_s": 2.05,
+          "rtfx": 117.1,
+          "peak_alloc_mb": 4909,
+          "smi_vram_mb": 6446
+        }
+      },
+      "modes": {
+        "ts_10ms_60s": {
+          "elapsed_s": 1.961,
+          "rtfx": 30.6,
+          "words": 100
+        },
+        "ts_80ms_60s": {
+          "error": "'CohereAsrV2GenerateOutput' object has no attribute 'word_timestamp_logits'"
+        },
+        "forced_align_60s": {
+          "elapsed_s": 0.214,
+          "rtfx": 280.4,
+          "words": 100
+        }
+      }
+    },
+    "2b_fp16_gpu": {
+      "model_id": "CohereLabs/cohere-transcribe-2.0",
+      "device": "cuda",
+      "dtype": "float16",
+      "params_m": 2147.1,
+      "load_s": 3.69,
+      "idle_vram_mb": 4652,
+      "throughput": {
+        "b1_30s": {
+          "audio_s": 30,
+          "batch": 1,
+          "elapsed_s": 1.821,
+          "rtfx": 16.5,
+          "peak_alloc_mb": 4242,
+          "smi_vram_mb": 4872
+        },
+        "b1_60s": {
+          "audio_s": 60,
+          "batch": 1,
+          "elapsed_s": 1.983,
+          "rtfx": 30.3,
+          "peak_alloc_mb": 4350,
+          "smi_vram_mb": 5072
+        },
+        "b1_180s": {
+          "audio_s": 180,
+          "batch": 1,
+          "elapsed_s": 2.438,
+          "rtfx": 73.8,
+          "peak_alloc_mb": 4793,
+          "smi_vram_mb": 5708
+        },
+        "b4_30s": {
+          "audio_s": 120,
+          "batch": 4,
+          "elapsed_s": 2.003,
+          "rtfx": 59.9,
+          "peak_alloc_mb": 4527,
+          "smi_vram_mb": 5708
+        },
+        "b8_30s": {
+          "audio_s": 240,
+          "batch": 8,
+          "elapsed_s": 2.402,
+          "rtfx": 99.9,
+          "peak_alloc_mb": 4910,
+          "smi_vram_mb": 6460
+        }
+      },
+      "modes": {
+        "ts_10ms_60s": {
+          "elapsed_s": 1.744,
+          "rtfx": 34.4,
+          "words": 100
+        },
+        "ts_80ms_60s": {
+          "error": "'CohereAsrV2GenerateOutput' object has no attribute 'word_timestamp_logits'"
+        },
+        "forced_align_60s": {
+          "elapsed_s": 0.238,
+          "rtfx": 252.5,
+          "words": 100
+        }
+      }
+    },
+    "nano_bf16_gpu": {
+      "model_id": "CohereLabs/cohere-transcribe-2.0-nano",
+      "device": "cuda",
+      "dtype": "bfloat16",
+      "params_m": 455.9,
+      "load_s": 7.58,
+      "idle_vram_mb": 1214,
+      "throughput": {
+        "b1_30s": {
+          "audio_s": 30,
+          "batch": 1,
+          "elapsed_s": 0.817,
+          "rtfx": 36.7,
+          "peak_alloc_mb": 1030,
+          "smi_vram_mb": 1414
+        },
+        "b1_60s": {
+          "audio_s": 60,
+          "batch": 1,
+          "elapsed_s": 0.932,
+          "rtfx": 64.4,
+          "peak_alloc_mb": 1137,
+          "smi_vram_mb": 1614
+        },
+        "b1_180s": {
+          "audio_s": 180,
+          "batch": 1,
+          "elapsed_s": 1.181,
+          "rtfx": 152.4,
+          "peak_alloc_mb": 1580,
+          "smi_vram_mb": 2250
+        },
+        "b4_30s": {
+          "audio_s": 120,
+          "batch": 4,
+          "elapsed_s": 0.954,
+          "rtfx": 125.8,
+          "peak_alloc_mb": 1315,
+          "smi_vram_mb": 2250
+        },
+        "b8_30s": {
+          "audio_s": 240,
+          "batch": 8,
+          "elapsed_s": 1.105,
+          "rtfx": 217.2,
+          "peak_alloc_mb": 1699,
+          "smi_vram_mb": 3002
+        }
+      },
+      "modes": {
+        "ts_10ms_60s": {
+          "elapsed_s": 0.975,
+          "rtfx": 61.6,
+          "words": 100
+        },
+        "ts_80ms_60s": {
+          "error": "'CohereAsrV2GenerateOutput' object has no attribute 'word_timestamp_logits'"
+        },
+        "forced_align_60s": {
+          "elapsed_s": 0.176,
+          "rtfx": 340.9,
+          "words": 100
+        }
+      }
+    },
+    "nano_fp32_cpu": {
+      "model_id": "CohereLabs/cohere-transcribe-2.0-nano",
+      "device": "cpu",
+      "dtype": "float32",
+      "params_m": 455.9,
+      "load_s": 1.54,
+      "idle_vram_mb": 406,
+      "throughput": {
+        "b1_30s": {
+          "audio_s": 30,
+          "batch": 1,
+          "elapsed_s": 1.799,
+          "rtfx": 16.7,
+          "peak_alloc_mb": 0,
+          "smi_vram_mb": 0
+        }
+      },
+      "modes": {}
+    },
+    "2b_fp32_cpu": {
+      "model_id": "CohereLabs/cohere-transcribe-2.0",
+      "device": "cpu",
+      "dtype": "float32",
+      "params_m": 2147.1,
+      "load_s": 2.35,
+      "idle_vram_mb": 406,
+      "throughput": {
+        "b1_30s": {
+          "audio_s": 30,
+          "batch": 1,
+          "elapsed_s": 5.111,
+          "rtfx": 5.9,
+          "peak_alloc_mb": 0,
+          "smi_vram_mb": 0
+        }
+      },
+      "modes": {}
+    }
+  },
+  "qualitative": {
+    "2b_bf16_gpu": {
+      "en_weather_verbatim": "Yesterday it was, uh, 35 degrees in Barcelona, but today the temperature will go go down to minus, uh, 20 degrees.",
+      "en_weather_clean": "Yesterday it was 35 degrees in Barcelona, but today the temperature will go down to minus 20 degrees.",
+      "silence_10s": "",
+      "es_auto": "Esto parece tener sentido, ya que en la Tierra no se percibe su movimiento, ¿cierto?",
+      "zh_explicit": {
+        "transcript": "今天是2026年12月12日,我们来看2026第50周Hugging Face热门模型TOP5",
+        "ts_chunk_count": 34,
+        "ts_joined": "今天是2026年12月12日我们来看2026第50周HuggingFace热门模型TOP5",
+        "unaligned": [],
+        "sample_chunks": [
+          {
+            "text": "今",
+            "timestamp": [
+              0.32,
+              0.48
+            ]
+          },
+          {
+            "text": "天",
+            "timestamp": [
+              0.48,
+              0.56
+            ]
+          },
+          {
+            "text": "是",
+            "timestamp": [
+              0.56,
+              0.72
+            ]
+          },
+          {
+            "text": "20",
+            "timestamp": [
+              0.72,
+              1.44
+            ]
+          },
+          {
+            "text": "2",
+            "timestamp": [
+              1.44,
+              1.52
+            ]
+          },
+          {
+            "text": "6",
+            "timestamp": [
+              1.52,
+              1.6
+            ]
+          }
+        ]
+      },
+      "zh_auto": {
+        "transcript": "今天是2026年12月12日,我们来看2026第50周Hugging Face热门模型TOP5",
+        "ts_chunk_count": 34,
+        "ts_joined": "今天是2026年12月12日我们来看2026第50周HuggingFace热门模型TOP5",
+        "unaligned": [],
+        "sample_chunks": [
+          {
+            "text": "今",
+            "timestamp": [
+              0.32,
+              0.48
+            ]
+          },
+          {
+            "text": "天",
+            "timestamp": [
+              0.48,
+              0.56
+            ]
+          },
+          {
+            "text": "是",
+            "timestamp": [
+              0.56,
+              0.72
+            ]
+          },
+          {
+            "text": "20",
+            "timestamp": [
+              0.72,
+              1.44
+            ]
+          },
+          {
+            "text": "2",
+            "timestamp": [
+              1.44,
+              1.52
+            ]
+          },
+          {
+            "text": "6",
+            "timestamp": [
+              1.52,
+              1.6
+            ]
+          }
+        ]
+      }
+    },
+    "nano_bf16_gpu": {
+      "en_weather_verbatim": "Yesterday it was, uh, 35 degrees in Barcelona, but today the temperature will go go down to minus, uh, 20 degrees.",
+      "en_weather_clean": "Yesterday it was 35 degrees in Barcelona, but today the temperature will go down to minus 20 degrees.",
+      "silence_10s": "",
+      "es_auto": "Esto parece tener sentido, ya que en la Tierra no se percibe su movimiento, ¿cierto?",
+      "zh_explicit": {
+        "transcript": "今天是2026年12月12日,我们来看2026第50周Hugging Face热门模型Top 5",
+        "ts_chunk_count": 33,
+        "ts_joined": "今天是2026年12月12日我们来看2026第50周HuggingFace热门模型Top5",
+        "unaligned": [],
+        "sample_chunks": [
+          {
+            "text": "今",
+            "timestamp": [
+              0.32,
+              0.48
+            ]
+          },
+          {
+            "text": "天",
+            "timestamp": [
+              0.48,
+              0.56
+            ]
+          },
+          {
+            "text": "是",
+            "timestamp": [
+              0.56,
+              0.72
+            ]
+          },
+          {
+            "text": "20",
+            "timestamp": [
+              0.72,
+              0.88
+            ]
+          },
+          {
+            "text": "2",
+            "timestamp": [
+              1.2,
+              1.44
+            ]
+          },
+          {
+            "text": "6",
+            "timestamp": [
+              1.44,
+              1.52
+            ]
+          }
+        ]
+      },
+      "zh_auto": {
+        "transcript": "今天是2026年12月12日,我们来看2026第50周Hugging Face热门模型Top 5",
+        "ts_chunk_count": 33,
+        "ts_joined": "今天是2026年12月12日我们来看2026第50周HuggingFace热门模型Top5",
+        "unaligned": [],
+        "sample_chunks": [
+          {
+            "text": "今",
+            "timestamp": [
+              0.32,
+              0.48
+            ]
+          },
+          {
+            "text": "天",
+            "timestamp": [
+              0.48,
+              0.56
+            ]
+          },
+          {
+            "text": "是",
+            "timestamp": [
+              0.56,
+              0.72
+            ]
+          },
+          {
+            "text": "20",
+            "timestamp": [
+              0.72,
+              0.88
+            ]
+          },
+          {
+            "text": "2",
+            "timestamp": [
+              1.2,
+              1.44
+            ]
+          },
+          {
+            "text": "6",
+            "timestamp": [
+              1.44,
+              1.52
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

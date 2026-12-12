@@ -1,0 +1,13 @@
+{
+  "pill": "HF 周榜本地实测 · 2026 第 50 周",
+  "avatar": "../../assets/proc/av_cohere.png",
+  "title1": "Cohere Transcribe 2.0",
+  "title2": "2B + 450M 实机全压测",
+  "sub": "8GB 显卡稳跑 117× 实时 · 无独显纯 CPU 也能 16.7× 实时",
+  "metrics": [
+    ["117.1×", "2B GPU Batch 8", "4 分钟音频仅 2.05 秒", "#3FB950"],
+    ["280.4×", "10ms 强制对齐", "跳过解码器提速近 8 倍", "#FFD21E"],
+    ["6.45 GB", "2B 满载显存", "Nano 仅 3.0 GB · CPU 16.7×", "#2F81F7"]
+  ],
+  "footer": "实测硬件：NVIDIA L4 (24 GB) · 12 核 Xeon (53 GB RAM) · Ubuntu 24.04 · CUDA 13.0 · Transformers 5.27.1"
+}
